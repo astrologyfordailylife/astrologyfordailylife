@@ -1,4 +1,11 @@
 @import "tailwindcss";
+@import "@fontsource/cormorant-garamond/latin-500.css";
+@import "@fontsource/cormorant-garamond/latin-600.css";
+@import "@fontsource/cormorant-garamond/latin-700.css";
+@import "@fontsource/plus-jakarta-sans/latin-400.css";
+@import "@fontsource/plus-jakarta-sans/latin-500.css";
+@import "@fontsource/plus-jakarta-sans/latin-600.css";
+@import "@fontsource/plus-jakarta-sans/latin-700.css";
 
 @theme {
   --color-alabaster: #fbf9f5;
@@ -15,8 +22,8 @@
   --color-slate-sage: #5b6b66;
   --color-border-warm: #dfd7c8;
 
-  --font-serif: var(--font-cormorant), Georgia, "Times New Roman", serif;
-  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
 }
 
 @layer base {
@@ -27,7 +34,7 @@
   }
 
   body {
-    font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
     background-color: #fbf9f5;
     color: #1f2927;
     -webkit-font-smoothing: antialiased;
@@ -40,7 +47,7 @@
   h3,
   h4,
   .font-display {
-    font-family: var(--font-cormorant), Georgia, "Times New Roman", serif;
+    font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
     letter-spacing: -0.015em;
   }
 
