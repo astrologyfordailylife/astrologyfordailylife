@@ -1,0 +1,1380 @@
+# PROJECT: ACHARYA SONU SHARMA JI – PREMIUM INTERNATIONAL VEDIC ASTROLOGY WEBSITE
+
+## 1. PROJECT OVERVIEW
+
+Build a premium, modern, visually impressive, fully responsive and SEO-focused astrology consultation website for:
+
+**Brand Name:** Acharya Sonu Sharma Ji  
+**Website Positioning:** Vedic Astrologer & Online Astrology Consultation  
+**Primary Business:** Astrology consultation and personalised spiritual guidance  
+**Target Audience:** India and international clients  
+**Target Countries:** India, Canada, Australia, United Kingdom, United States and New Zealand.
+
+The website must look like a professionally designed premium brand, not a generic AI-generated website or an old-fashioned astrology template.
+
+The final design should feel elegant, sophisticated, spiritually inspired, trustworthy, modern and user-friendly.
+
+The website must be developed using:
+
+- Next.js – latest stable version available at implementation time.
+- Next.js App Router.
+- TypeScript with strict type checking.
+- Tailwind CSS – latest stable compatible version.
+- React – compatible stable version.
+- Lucide React for icons.
+- Next.js Server Components wherever possible.
+- Next.js Metadata API for SEO.
+- JSON/TypeScript-based structured content management.
+- Next.js Image optimization.
+
+Do not use outdated dependencies or unnecessary libraries. Maintain a clean, scalable and production-ready architecture.
+
+**IMPORTANT:** Do not simply create a visual prototype. Develop a complete, working website with functional navigation, working links, responsive layouts, real page content, SEO implementation, forms and reusable components.
+
+---
+
+## 2. BRANDING AND WEBSITE IDENTITY
+
+The website brand must be:
+
+**Acharya Sonu Sharma Ji**
+
+Recommended website branding:
+
+**Acharya Sonu Sharma Ji | Vedic Astrologer & Astrology Consultation**
+
+Use the astrologer's name as the primary brand identity. Naturally incorporate relevant keywords such as Vedic Astrologer, Astrology Consultation, Online Astrologer and Astrology Guidance into SEO titles, descriptions and page content.
+
+Do not unnecessarily stuff keywords into the logo or every heading.
+
+Create a professional text-based logo/wordmark with a subtle spiritual identity.
+
+The logo should feel premium and memorable. A subtle celestial, zodiac or traditional Indian spiritual motif can be used, but avoid excessively complicated symbols.
+
+---
+
+## 3. UNIQUE UI/UX DESIGN DIRECTION
+
+Create an original design system from scratch.
+
+Do not directly copy the layouts of the competitor websites.
+
+### Visual Direction
+
+The overall visual direction should be:
+
+- Premium spiritual and editorial design.
+- Modern international consultancy-style layout.
+- Elegant typography.
+- Large, beautiful headings.
+- Carefully balanced white space.
+- Rich but subtle visual elements.
+- Sophisticated cards and section layouts.
+- Beautiful image compositions.
+- Smooth and lightweight interactions.
+- Excellent readability and accessibility.
+
+### Suggested Colour Palette
+
+Use this premium palette as the starting point:
+
+| Colour Role | Colour | Hex |
+|---|---|---|
+| Primary Background | Warm Ivory | #F8F6F0 |
+| Secondary Background | Pure White | #FFFFFF |
+| Primary Dark | Midnight Navy | #151D2D |
+| Secondary Dark | Deep Indigo | #222B43 |
+| Premium Accent | Antique Gold | #C5A36A |
+| Soft Accent | Muted Gold | #E7D9B7 |
+| Secondary Text | Slate Grey | #687386 |
+| Body Text | Charcoal | #303746 |
+| Soft Section | #F0ECE3 |
+| CTA Background | #A77B42 |
+
+Use gold sparingly for important highlights, borders, icons and premium details.
+
+Do not make the complete website golden or excessively dark.
+
+Maintain a balanced combination of ivory, navy, white and gold.
+
+### Typography
+
+Use a sophisticated typography combination:
+
+- Premium serif font for main headings.
+- Clean sans-serif font for body text.
+- Consistent font sizes and line heights.
+- Excellent mobile typography.
+
+Use next/font where appropriate.
+
+Suggested direction: Playfair Display or Cormorant Garamond for headings and Manrope or Inter for body text.
+
+### Avoid These Design Patterns
+
+- Generic AI-generated website layouts.
+- Excessive purple gradients.
+- Neon glowing effects.
+- Excessive glassmorphism.
+- Too many floating elements.
+- Unnecessary animations.
+- Repetitive service cards.
+- Overloaded backgrounds.
+- Random stock images.
+- Excessive zodiac symbols everywhere.
+
+The design should look like a genuine, carefully art-directed international brand.
+
+---
+
+## 4. HEADER AND NAVIGATION
+
+Create a premium responsive navigation system.
+
+### Desktop Header
+
+Left:
+- Acharya Sonu Sharma Ji logo.
+
+Center:
+- Home
+- About Acharya Ji
+- Services
+- Locations
+- Blog
+- Contact
+
+Right:
+- Book Consultation CTA.
+
+### Navigation Dropdowns
+
+**Services**
+- Love Problem Solution
+- Husband Wife Problems
+- Inter-Caste Love Marriage
+- Family Problems
+- Black Magic Concerns
+- Visa & PR Guidance
+- Marriage Problems
+- Child & Family Concerns
+- Divorce & Separation Guidance
+- Health & Wellbeing Guidance
+- Job & Business Guidance
+
+**Locations**
+- India
+- Canada
+- Australia
+- United Kingdom
+- United States
+- New Zealand
+
+Include an intuitive mobile navigation drawer with expandable submenus.
+
+Header should be sticky with a subtle background and border when the user scrolls.
+
+Keep navigation accessible using keyboard and touch controls.
+
+---
+
+## 5. HOMEPAGE – COMPLETE DESIGN STRUCTURE
+
+The homepage is the most important page. Make it exceptionally attractive and conversion-focused.
+
+### Section 1: Hero Section
+
+Create a premium, visually impressive hero section.
+
+Suggested content:
+
+Eyebrow:
+PERSONALISED VEDIC ASTROLOGY CONSULTATION
+
+Main H1:
+Find Clarity, Guidance & Balance Through Vedic Astrology
+
+Supporting content:
+
+Explore personalised astrology consultations for relationships, marriage, family matters, career decisions and important life challenges with Acharya Sonu Sharma Ji.
+
+Online consultation available for people across India, Canada, Australia, the United Kingdom, the United States and New Zealand.
+
+Primary CTA:
+Book a Private Consultation
+
+Secondary CTA:
+Explore Our Services
+
+Add subtle trust elements:
+- Personalised Consultation
+- Confidential Discussions
+- Online Consultation
+- International Availability
+
+Hero Visual:
+
+Use a professionally art-directed composition featuring a real photograph of Acharya Sonu Sharma Ji, once supplied.
+
+Combine it with subtle Indian spiritual details, refined celestial artwork and premium typography.
+
+Do not use an obviously AI-generated portrait of the astrologer.
+
+The hero must have a distinctive layout, excellent contrast and strong visual hierarchy.
+
+### Section 2: Trust and Introduction
+
+A clean introductory section presenting Acharya Sonu Sharma Ji.
+
+Include:
+- Professional introduction.
+- Astrology consultation approach.
+- Consultation availability.
+- Philosophy and experience.
+- Real qualifications and achievements, when verified.
+
+Do not fabricate years of experience, awards, qualifications or client numbers.
+
+### Section 3: Main Astrology Services
+
+Create an attractive and interactive service showcase.
+
+Use a premium grid or editorial card layout.
+
+Each service card must contain:
+- Relevant icon or image.
+- Service title.
+- A short meaningful description.
+- Explore Service link.
+
+Do not make every card identical. Use subtle visual variations while preserving design consistency.
+
+### Section 4: Why Choose Acharya Sonu Sharma Ji?
+
+Create an elegant section highlighting genuine differentiators:
+
+- Personalised Astrology Guidance.
+- Confidential Consultation Process.
+- Online Consultation Convenience.
+- Individual Attention.
+- Clear Communication.
+- International Client Accessibility.
+
+Only include claims that can be verified.
+
+### Section 5: How Consultation Works
+
+Create a simple 3-step process:
+
+1. Share Your Concern.
+2. Schedule Your Consultation.
+3. Receive Personalised Guidance.
+
+Use a visually attractive step-based design.
+
+### Section 6: International Consultation
+
+Create a premium world-oriented section showing international consultation availability.
+
+Show:
+
+- India
+- Canada
+- Australia
+- United Kingdom
+- United States
+- New Zealand
+
+Explain how online consultations can be accessed across different time zones.
+
+Do not imply a physical office in any country without a verified address.
+
+### Section 7: About Acharya Ji Preview
+
+Include:
+- Real profile photograph.
+- Introduction.
+- Experience, qualifications and expertise, if verified.
+- Consultation philosophy.
+- Read More About Acharya Ji CTA.
+
+### Section 8: Consultation Process / Approach
+
+Explain how personalised astrology consultations work.
+
+Use clear, simple and authentic language.
+
+### Section 9: Testimonials
+
+Create an elegant testimonial section.
+
+Use only genuine reviews supplied by the business with permission.
+
+Never generate fake client names, reviews, ratings or success stories.
+
+Do not show invented five-star ratings.
+
+### Section 10: Frequently Asked Questions
+
+Include relevant questions about:
+- Online astrology consultation.
+- Consultation process.
+- Confidentiality.
+- International consultations.
+- Available services.
+- Appointment booking.
+- Consultation fees.
+
+FAQs must have complete, helpful answers.
+
+### Section 11: Latest Astrology Articles
+
+Display recent published blog posts with:
+- Featured image.
+- Category.
+- Publish date.
+- Article title.
+- Short introduction.
+- Read Article link.
+
+### Section 12: Final CTA
+
+Create a beautiful premium conversion section.
+
+Suggested heading:
+
+Let's Begin Your Consultation Journey
+
+Supporting text:
+
+Discuss your concerns through a personalised astrology consultation.
+
+CTA:
+Book Your Consultation
+
+### Section 13: Footer
+
+Include:
+
+- Logo and brand introduction.
+- Quick navigation.
+- Important services.
+- Country pages.
+- Contact details.
+- Consultation timings, once confirmed.
+- Privacy Policy.
+- Terms & Conditions.
+- Disclaimer.
+- Cookie Policy, where applicable.
+- Copyright information.
+- Verified social media links.
+
+---
+
+## 6. COMPLETE SERVICES ARCHITECTURE
+
+Create a separate, fully developed SEO landing page for every major service.
+
+Each service page must have its own URL, title, description, H1, content and FAQs.
+
+Do not show the same paragraph on every service page.
+
+### Service 1: Love Problem Solution
+
+URL:
+/services/love-problem-solution/
+
+Target topics:
+- Love Problem Solution
+- Love Relationship Guidance
+- Relationship Compatibility
+- Love Problem Astrologer
+- Online Love Problem Consultation
+
+Content:
+Explain common relationship concerns, compatibility, misunderstandings and personalised astrology guidance.
+
+### Service 2: Husband Wife Problem Solution
+
+URL:
+/services/husband-wife-problem-solution/
+
+Target topics:
+- Husband Wife Problem Solution
+- Marriage Relationship Guidance
+- Husband Wife Relationship Problems
+- Married Life Consultation
+
+Content:
+Discuss communication, compatibility, misunderstandings, trust and relationship challenges.
+
+### Service 3: Inter-Caste Love Marriage Problem
+
+URL:
+/services/inter-caste-love-marriage-guidance/
+
+Target topics:
+- Inter Caste Love Marriage Problem
+- Love Marriage Family Opposition
+- Inter-Caste Marriage Guidance
+- Love Marriage Astrology Consultation
+
+Content:
+Discuss family acceptance, compatibility, communication and challenges around inter-community marriage.
+
+### Service 4: Family Problem Solution
+
+URL:
+/services/family-problem-solution/
+
+Target topics:
+- Family Problem Solution
+- Family Dispute Guidance
+- Family Relationship Problems
+- Family Peace Consultation
+
+### Service 5: Black Magic Concerns & Spiritual Guidance
+
+URL:
+/services/black-magic-spiritual-guidance/
+
+Target topics:
+- Black Magic Specialist
+- Black Magic Concerns
+- Spiritual Guidance
+- Negative Energy Concerns
+
+IMPORTANT:
+Present this service ethically and respectfully.
+
+Do not frighten users or claim that they are definitely affected by black magic. Do not invent supernatural diagnoses, guarantee removal of curses or pressure people into expensive rituals.
+
+### Service 6: Visa & PR Astrology Guidance
+
+URL:
+/services/visa-pr-problem-guidance/
+
+Target topics:
+- Visa Problem Solution
+- PR Astrology Guidance
+- Foreign Settlement Astrology
+- Visa Application Concerns
+
+IMPORTANT:
+Clearly explain that astrology consultation is not immigration or legal advice.
+
+Never guarantee visa approval, PR approval or immigration outcomes.
+
+### Service 7: Marriage Problem Solution
+
+URL:
+/services/marriage-problem-solution/
+
+Target topics:
+- Marriage Problem Solution
+- Marriage Delay Astrology
+- Marriage Compatibility
+- Marriage Consultation
+
+### Service 8: Child & Family Concerns
+
+URL:
+/services/child-family-guidance/
+
+Target topics:
+- Child-Related Family Concerns
+- Child Wellbeing Guidance
+- Family Astrology Consultation
+
+IMPORTANT:
+Do not make medical, developmental or diagnostic claims about children. Encourage appropriate qualified professional support for health or developmental concerns.
+
+### Service 9: Divorce & Separation Guidance
+
+URL:
+/services/divorce-separation-guidance/
+
+Target topics:
+- Divorce Problem Guidance
+- Separation Concerns
+- Marriage Relationship Guidance
+- Divorce Astrology Consultation
+
+IMPORTANT:
+Use sensitive and respectful language. Do not promise to prevent divorce, force reconciliation or control another person's decisions.
+
+### Service 10: Health & Wellbeing Astrology Guidance
+
+URL:
+/services/health-wellbeing-astrology-guidance/
+
+Target topics:
+- Health Astrology Guidance
+- Wellbeing Consultation
+- Astrology for Life Balance
+
+IMPORTANT:
+Clearly mention that astrology is not medical diagnosis, medical treatment or a replacement for professional healthcare. Never advise users to stop medication or treatment.
+
+### Service 11: Job & Business Problem Solution
+
+URL:
+/services/job-business-problem-solution/
+
+Target topics:
+- Job Problem Astrology Guidance
+- Career Astrology Consultation
+- Business Problem Guidance
+- Business Astrology Consultation
+- Career Growth Guidance
+
+IMPORTANT:
+Do not promise guaranteed jobs, financial returns or business success.
+
+### Additional Services – Optional Expansion
+
+Create these only if Acharya Ji actually provides them:
+
+- Kundli Reading.
+- Horoscope Analysis.
+- Marriage Compatibility.
+- Vedic Astrology Consultation.
+- Career Guidance.
+- Business Guidance.
+- Vastu Consultation.
+- Spiritual Guidance.
+
+Keep the primary service pages prominent.
+
+---
+
+## 7. INTERNATIONAL SEO AND COUNTRY PAGES
+
+Create individual country-level landing pages.
+
+The website must be built to serve international audiences through online consultations.
+
+### Country URLs
+
+1. India:
+/astrologer-in-india/
+
+2. Canada:
+/astrologer-in-canada/
+
+3. Australia:
+/astrologer-in-australia/
+
+4. United Kingdom:
+/astrologer-in-uk/
+
+5. United States:
+/astrologer-in-usa/
+
+6. New Zealand:
+/astrologer-in-new-zealand/
+
+### Every Country Page Must Include
+
+- Country-specific H1.
+- Country-specific introduction.
+- Online consultation availability.
+- Relevant services.
+- Country-specific consultation information.
+- Relevant time-zone details.
+- Relevant FAQs.
+- Clear booking CTA.
+- Internal links to relevant service pages.
+- Country-specific meta title and description.
+- Canonical URL.
+
+Example:
+
+H1:
+Vedic Astrology Consultation in Canada
+
+Introduction:
+
+Explore personalised online Vedic astrology consultations with Acharya Sonu Sharma Ji. Individuals and families in Canada can connect remotely to discuss relationship, marriage, family, career and other personal concerns.
+
+Write original content for each country.
+
+Include genuinely useful local information, such as time-zone arrangements and consultation scheduling, where verified.
+
+Do not merely change the country name in duplicated paragraphs.
+
+Do not suggest that Acharya Ji has a physical office in Canada, Australia, the UK, USA or New Zealand unless an actual office exists.
+
+---
+
+## 8. INDIA – CITY AND STATE SEO LANDING PAGES
+
+Create individual landing pages for the requested Indian locations.
+
+### Initial Location URLs
+
+/astrologer-in-mumbai/
+
+/astrologer-in-delhi-ncr/
+
+/astrologer-in-gurugram/
+
+/astrologer-in-chandigarh/
+
+/astrologer-in-chennai/
+
+/astrologer-in-bangalore/
+
+/astrologer-in-hyderabad/
+
+/astrologer-in-madhya-pradesh/
+
+/astrologer-in-gujarat/
+
+/astrologer-in-chhattisgarh/
+
+Use commonly searched names naturally in the content. For example, include both Bangalore and Bengaluru where relevant, but maintain one clean canonical URL.
+
+### Location Page Requirements
+
+Every location page should explain:
+
+- Online astrology consultation for people in that location.
+- Services available.
+- How to schedule a consultation.
+- Relevant time-zone or language information, if verified.
+- Location-specific FAQs.
+- Genuine information helpful to residents.
+- Relevant links to service and country pages.
+
+Example:
+
+H1:
+Online Vedic Astrology Consultation in Mumbai
+
+Supporting content:
+
+Connect with Acharya Sonu Sharma Ji for personalised astrology consultation from Mumbai. Discuss relationship, marriage, family, career and other personal concerns through online consultation.
+
+Create unique location-specific information rather than replacing city names in the same template.
+
+### Important Location SEO Rule
+
+Do not automatically create hundreds of service-plus-city combinations.
+
+Initially publish only the main country pages and the listed city/state pages.
+
+Additional combinations such as:
+
+/love-problem-astrologer-in-mumbai/
+
+/marriage-problem-astrologer-in-delhi/
+
+should only be published when there is genuine, unique and useful content to support the page.
+
+Keep incomplete or thin location pages unpublished or non-indexable until they meet editorial quality requirements.
+
+Never create fake office addresses, local phone numbers, fake maps or misleading local business details.
+
+---
+
+## 9. BLOG AND CONTENT MARKETING SYSTEM
+
+Create a complete blog section.
+
+Main URL:
+/blog/
+
+Individual blog URL:
+/blog/[blog-slug]/
+
+Create a premium blog listing page with:
+
+- Featured article.
+- Category navigation.
+- Article cards.
+- Search/filter.
+- Pagination.
+- Related articles.
+
+### Suggested Blog Categories
+
+- Love & Relationships.
+- Marriage & Compatibility.
+- Family Matters.
+- Career & Business.
+- Vedic Astrology.
+- Kundli & Horoscope.
+- Spiritual Guidance.
+- International Astrology Consultation.
+
+### Example Blog Topics
+
+1. Understanding Relationship Compatibility Through Vedic Astrology.
+2. Important Factors to Consider Before Marriage.
+3. How Kundli Matching Works in Vedic Astrology.
+4. Understanding Marriage Delays Through Astrology.
+5. Career and Professional Life in Vedic Astrology.
+6. Understanding Family Compatibility and Relationships.
+7. What to Expect During an Online Astrology Consultation.
+8. Vedic Astrology Consultation for NRIs.
+9. Astrology Consultation in Canada: An Introduction.
+10. Understanding the Basics of Horoscope Analysis.
+
+Do not automatically publish low-quality AI-generated articles.
+
+Every article should provide genuine informational value, accurate explanations and an appropriate author attribution.
+
+Each article should include:
+- Unique title.
+- SEO description.
+- H1.
+- Featured image.
+- Author.
+- Published date.
+- Updated date, when applicable.
+- Proper headings.
+- Related article links.
+- Relevant service links.
+- Table of contents for longer articles.
+
+---
+
+## 10. ABOUT ACHARYA SONU SHARMA JI
+
+Create:
+
+/about-acharya-sonu-sharma-ji/
+
+This page should include:
+
+- Professional profile.
+- Introduction.
+- Real photograph.
+- Astrology background.
+- Verified experience.
+- Verified qualifications.
+- Areas of expertise.
+- Consultation approach.
+- Real achievements.
+- Genuine client feedback.
+- Consultation information.
+
+Use first-person or third-person writing consistently.
+
+Do not invent qualifications, awards, celebrity clients, certifications or achievements.
+
+---
+
+## 11. CONTACT AND APPOINTMENT BOOKING
+
+Create:
+
+/contact/
+
+/book-consultation/
+
+### Contact Page
+
+Include:
+- Contact form.
+- Name.
+- Email.
+- Phone/WhatsApp.
+- Country.
+- City.
+- Service selection.
+- Preferred consultation time.
+- Message.
+
+Include appropriate validation and accessible form feedback.
+
+### Booking Page
+
+Create a simple appointment enquiry workflow.
+
+Suggested steps:
+
+1. Select service.
+2. Enter contact information.
+3. Select country and time zone.
+4. Choose preferred date/time.
+5. Submit appointment request.
+
+Do not show a booking as confirmed until the actual booking system confirms it.
+
+Phone, email, WhatsApp, social links, consultation hours and payment details must come from verified business information. Keep them in one central configuration file or environment variables. Never invent real contact information.
+
+Add suitable spam protection, input validation and privacy-conscious form handling.
+
+---
+
+## 12. WEBSITE PAGE ARCHITECTURE
+
+Build these pages:
+
+- Home
+- About Acharya Ji
+- Services
+- Individual Service Pages
+- Locations
+- Individual Country Pages
+- Individual City/State Pages
+- Blog
+- Blog Details
+- Contact
+- Book Consultation
+- Privacy Policy
+- Terms & Conditions
+- Disclaimer
+- 404 Page
+
+Maintain a clear, crawlable website hierarchy.
+
+Use breadcrumbs on relevant inner pages.
+
+---
+
+## 13. TECHNICAL SEO IMPLEMENTATION
+
+SEO must be treated as a core development requirement, not as an afterthought.
+
+### A. URL Structure
+
+Use:
+- Lowercase URLs.
+- Hyphen-separated words.
+- Short, descriptive URLs.
+- Consistent URL hierarchy.
+- No unnecessary query parameters for permanent landing pages.
+- One canonical version of every indexable page.
+
+Avoid:
+- Random numeric URLs.
+- Duplicate URLs.
+- Unnecessary dates in service URLs.
+- Keyword stuffing.
+- Multiple URL variations with identical content.
+
+### B. Metadata
+
+Every indexable page needs a unique:
+
+- SEO title.
+- Meta description.
+- Canonical URL.
+- Open Graph title.
+- Open Graph description.
+- Open Graph image.
+
+Use Next.js Metadata API and generateMetadata for dynamic routes.
+
+Example homepage title:
+
+Acharya Sonu Sharma Ji | Vedic Astrologer & Online Consultation
+
+Example service title:
+
+Love Problem Astrology Guidance | Acharya Sonu Sharma Ji
+
+Example country title:
+
+Vedic Astrologer in Canada | Online Consultation
+
+Example location title:
+
+Vedic Astrologer in Mumbai | Online Consultation
+
+Write natural metadata, not keyword-stuffed text.
+
+### C. Heading Structure
+
+- One primary H1 per page.
+- Logical H2 and H3 hierarchy.
+- Descriptive headings.
+- No visual-only heading elements.
+- No multiple repeated H1 tags.
+
+### D. Structured Data
+
+Implement appropriate JSON-LD structured data.
+
+Use only types that accurately describe the visible page content.
+
+Consider:
+- Person.
+- Organization, where appropriate.
+- WebSite.
+- WebPage.
+- Service.
+- BreadcrumbList.
+- Article/BlogPosting.
+
+For local business information, use LocalBusiness only where there is a genuine eligible physical business location.
+
+Never add fake ratings, fake reviews, false office locations or unverified qualifications to schema.
+
+FAQ structured data must accurately reflect visible FAQs and should not be used to make unsupported rich-result promises.
+
+### E. Sitemap
+
+Generate dynamic XML sitemap(s).
+
+Include only:
+- Published pages.
+- Indexable canonical URLs.
+- Valid blog articles.
+- Qualified location pages.
+- Active service pages.
+
+Exclude:
+- Draft pages.
+- Admin pages.
+- Private pages.
+- Thank-you pages.
+- Noindex pages.
+- Duplicate URLs.
+
+Include appropriate last-modified information.
+
+### F. Robots
+
+Implement robots.txt using the Next.js robots convention.
+
+Allow public search-engine crawling.
+
+Disallow private admin routes and internal system routes where appropriate.
+
+### G. Canonical URLs
+
+Implement self-referencing canonical URLs for unique indexable pages.
+
+Prevent duplicate indexing between URL variations.
+
+Use redirects for obsolete or duplicate URLs where appropriate.
+
+### H. Internal Linking
+
+Create a strategic internal linking system:
+
+Homepage → Main Services → Individual Services.
+
+Homepage → Locations → Country Pages → Relevant City Pages.
+
+Blog Articles → Relevant Services.
+
+Country Pages → Relevant Services.
+
+Service Pages → Related Services.
+
+About Page → Consultation Page.
+
+Use natural descriptive anchor text.
+
+### I. Image SEO
+
+Use:
+- Optimised image formats such as WebP/AVIF where suitable.
+- Next.js Image component.
+- Descriptive image names.
+- Relevant alt text.
+- Responsive image sizes.
+- Lazy loading for below-the-fold images.
+- Appropriate dimensions to reduce layout shifts.
+
+Use authentic photographs and properly licensed visual assets.
+
+### J. International SEO
+
+Support international users properly.
+
+Use correct spelling and country naming.
+
+Implement hreflang only when genuinely separate language/region variants exist and have appropriate corresponding content.
+
+Do not generate false international office information.
+
+---
+
+## 14. GOOGLE SPAM-SAFE SEO STRATEGY
+
+This requirement is extremely important.
+
+The goal is long-term organic SEO, not short-term keyword manipulation.
+
+Follow these rules:
+
+1. Never copy competitor website content.
+2. Never mass-generate location pages with only city-name substitutions.
+3. Never publish thin AI-generated pages.
+4. Never create fake office addresses.
+5. Never create fake testimonials or reviews.
+6. Never stuff keywords into paragraphs.
+7. Never create hidden text or hidden links.
+8. Never create doorway pages.
+9. Never create irrelevant backlinks automatically.
+10. Never show Google a different page from the one shown to users.
+11. Never publish misleading certifications or guarantees.
+12. Never create hundreds of unnecessary URL variations.
+
+Create pages only when they provide meaningful value to users.
+
+Every page must have a clear search intent, original content, useful information and appropriate internal links.
+
+Create an editorial review process before publishing new service, location and blog pages.
+
+Build the location system so additional pages can be added safely after manual quality review.
+
+---
+
+## 15. CONTENT WRITING GUIDELINES
+
+Content quality must be excellent.
+
+Write primarily in natural, professional English for the international audience.
+
+Use simple language and a warm, respectful tone.
+
+Avoid:
+- Excessive keyword repetition.
+- Awkward grammar.
+- Repeated generic paragraphs.
+- Fake guarantees.
+- Overly promotional copy.
+- Fear-based marketing.
+- Unverified superlatives.
+- Unsubstantiated success claims.
+
+All service content should clearly explain:
+- What the service is.
+- What concerns it addresses.
+- How a consultation works.
+- What the person can expect.
+- What the service does not guarantee.
+
+Astrology consultations should be presented honestly as spiritual or belief-based guidance rather than scientifically established medical, legal, financial or immigration solutions.
+
+---
+
+## 16. RESPONSIVE DESIGN REQUIREMENTS
+
+The complete website must work perfectly on:
+
+- Small mobile phones.
+- Standard mobile phones.
+- Large mobile phones.
+- Tablets.
+- Laptops.
+- Desktop monitors.
+- Large desktop screens.
+
+Test at common viewport widths, including 320px, 375px, 430px, 768px, 1024px, 1280px, 1440px and larger screens.
+
+Requirements:
+
+- No horizontal scrolling.
+- No clipped headings.
+- No broken images.
+- No overlapping sections.
+- No tiny mobile text.
+- No unusable dropdown menus.
+- Good mobile navigation.
+- Touch-friendly buttons.
+- Proper responsive spacing.
+- Responsive grids.
+- Responsive typography.
+- Optimised image dimensions.
+
+Do not merely shrink the desktop layout. Create a well-considered mobile experience.
+
+---
+
+## 17. PERFORMANCE AND CORE WEB VITALS
+
+Performance should be excellent.
+
+Implement:
+
+- Server rendering and static generation where suitable.
+- Server Components by default.
+- Client Components only where interactivity requires them.
+- Optimised Next.js Image usage.
+- Font optimisation.
+- Code splitting.
+- Lazy loading.
+- Minimal JavaScript.
+- Lightweight animations.
+- Efficient component rendering.
+- Avoid unnecessary dependencies.
+- Avoid layout shifts.
+- Avoid oversized assets.
+
+Target excellent Lighthouse results across mobile and desktop.
+
+Pay special attention to:
+- LCP.
+- INP.
+- CLS.
+- Accessibility.
+- Best Practices.
+- SEO.
+
+Do not sacrifice usability or design quality to chase an arbitrary performance score.
+
+---
+
+## 18. PROJECT ARCHITECTURE
+
+Use a clean and scalable structure.
+
+Suggested folder architecture:
+
+src/
+  app/
+    page.tsx
+    layout.tsx
+    not-found.tsx
+    sitemap.ts
+    robots.ts
+
+    about-acharya-sonu-sharma-ji/
+      page.tsx
+
+    services/
+      page.tsx
+      [slug]/
+        page.tsx
+
+    locations/
+      page.tsx
+
+    astrologer-in-[location]/
+      page.tsx
+
+    blog/
+      page.tsx
+      [slug]/
+        page.tsx
+
+    contact/
+      page.tsx
+
+    book-consultation/
+      page.tsx
+
+    privacy-policy/
+      page.tsx
+
+    terms-and-conditions/
+      page.tsx
+
+    disclaimer/
+      page.tsx
+
+  components/
+    layout/
+    header/
+    footer/
+    hero/
+    services/
+    locations/
+    testimonials/
+    blog/
+    forms/
+    seo/
+    ui/
+
+  data/
+    site.ts
+    services.ts
+    countries.ts
+    locations.ts
+    testimonials.ts
+    navigation.ts
+    faqs.ts
+
+  lib/
+    seo.ts
+    metadata.ts
+    schema.ts
+    urls.ts
+    validation.ts
+    utils.ts
+
+  types/
+    service.ts
+    location.ts
+    blog.ts
+    site.ts
+
+  styles/
+    globals.css
+
+Keep content separate from UI components.
+
+Use strongly typed data structures.
+
+Avoid creating very large page components.
+
+Use reusable components and consistent design tokens.
+
+For country, service and city pages, use scalable reusable templates with page-specific content.
+
+The location route structure should be implemented using a maintainable routing strategy that supports clean URLs without duplicate routes.
+
+---
+
+## 19. FUNCTIONAL REQUIREMENTS
+
+All visible interactions must work.
+
+Implement and test:
+
+- Desktop navigation.
+- Mobile navigation.
+- Dropdowns.
+- Internal links.
+- CTA buttons.
+- Appointment enquiry form.
+- Contact form.
+- Form validation.
+- FAQ accordions.
+- Blog navigation.
+- Related article links.
+- Breadcrumb navigation.
+- WhatsApp/call buttons when verified contact details exist.
+- 404 page.
+- Loading and error states where applicable.
+
+Do not leave buttons with empty click handlers.
+
+Do not use placeholder links such as href="#", except for intentional in-page navigation.
+
+All external links must be valid.
+
+---
+
+## 20. SECURITY, PRIVACY AND ACCESSIBILITY
+
+Implement:
+- Proper form validation.
+- Server-side validation where forms are processed.
+- Safe rendering of user-generated content.
+- Spam protection.
+- Privacy-conscious data collection.
+- Secure environment variable management.
+- Appropriate accessibility attributes.
+- Keyboard navigation.
+- Visible focus styles.
+- Accessible colour contrast.
+- Correct semantic HTML.
+
+Clearly inform users how enquiry information is used.
+
+---
+
+## 21. FINAL QUALITY ASSURANCE
+
+Before completing the project, perform a full audit.
+
+### Design Audit
+
+- Premium visual appearance.
+- Consistent colours and typography.
+- No generic template look.
+- Correct spacing.
+- High-quality responsive layouts.
+- Authentic imagery.
+
+### Functional Audit
+
+- All buttons work.
+- All navigation links work.
+- All forms validate correctly.
+- All important routes load.
+- No broken images.
+- No broken internal links.
+- No console errors.
+
+### SEO Audit
+
+- Every published page has a unique title.
+- Every published page has a unique meta description.
+- Correct H1 structure.
+- Canonical URLs.
+- Correct JSON-LD.
+- Valid sitemap.
+- Robots configuration.
+- No accidental noindex on main pages.
+- No accidental indexation of private pages.
+- Proper internal links.
+- No duplicate location content.
+- Correct status codes.
+
+### Performance Audit
+
+- Test production build.
+- Check mobile performance.
+- Check desktop performance.
+- Reduce layout shifts.
+- Optimise images.
+- Check font loading.
+- Remove unused dependencies.
+
+### TypeScript Audit
+
+- Strict TypeScript checks.
+- No avoidable any types.
+- No broken imports.
+- No hydration errors.
+- No TypeScript build errors.
+
+---
+
+## 22. FINAL DELIVERY EXPECTATIONS
+
+Deliver a complete production-ready Next.js project.
+
+Include:
+
+1. Complete source code.
+2. Well-structured reusable components.
+3. All requested service pages.
+4. All initial country pages.
+5. All requested India location pages.
+6. Complete homepage.
+7. About page.
+8. Blog listing and blog details.
+9. Contact and appointment enquiry pages.
+10. SEO metadata implementation.
+11. JSON-LD implementation.
+12. Sitemap and robots configuration.
+13. Responsive layouts.
+14. Working interactions and forms.
+15. README documentation.
+16. Installation instructions.
+17. Environment variable example file.
+18. Build and deployment instructions.
+
+Use authentic information supplied by the business. For missing business details, maintain clearly identified content/configuration placeholders rather than inventing them.
+
+Do not stop after building the homepage. Complete all requested routes and test the production build.
+
+## 23. MOST IMPORTANT FINAL INSTRUCTION
+
+The final output must feel like a premium international astrology consultation brand.
+
+I want the quality of:
+- A professional UI/UX designer.
+- An experienced Next.js full-stack developer.
+- A technical SEO specialist.
+- An international content strategist.
+- A conversion-focused website designer.
+
+Do not compromise on design, usability, responsiveness, content quality or SEO.
+
+Create something original, distinctive, sophisticated and trustworthy that can be developed further as a serious long-term digital brand.
+
+First establish the design system and complete project architecture, then implement the full website, all required pages and technical SEO, and finally test everything thoroughly.
+
+**Brand: Acharya Sonu Sharma Ji.**
