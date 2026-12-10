@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Career and Professional Life in Vedic Astrology</title>
+  <desc id="desc">Ascending golden Dashamsha steps and a guiding compass star over deep teal symbolizing career clarity in Vedic astrology.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d3533"/><stop offset="1" stop-color="#174d49"/></linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="840" cy="210" r="85" fill="#d4a36a" fill-opacity="0.16" stroke="#d4a36a" stroke-width="2"/>
+  <path d="M840 140v140M770 210h140" stroke="#e4be86" stroke-width="1.8"/>
+  <path d="M260 495h140v-70h140v-70h140v-70h140v-70h140" fill="none" stroke="#d4a36a" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="400" cy="425" r="7" fill="#f7ebd6"/><circle cx="540" cy="355" r="7" fill="#f7ebd6"/>
+  <circle cx="680" cy="285" r="7" fill="#f7ebd6"/><circle cx="820" cy="215" r="7" fill="#f7ebd6"/>
+</svg>

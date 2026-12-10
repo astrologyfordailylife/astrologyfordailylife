@@ -50,7 +50,7 @@ export function BlogListingClient({ posts }: BlogListingClientProps) {
   return (
     <div className="space-y-10">
       {/* Controls */}
-      <div className="flex flex-col gap-4 rounded-2xl border border-border-warm bg-white p-5 sm:flex-row sm:items-center sm:justify-between">
+      <div className="editorial-shadow flex flex-col gap-4 rounded-2xl border border-border-warm bg-white p-5 sm:flex-row sm:items-center sm:justify-between">
         <div className="flex flex-wrap gap-2">
           {categories.map((category) => {
             const active = selectedCategory === category;

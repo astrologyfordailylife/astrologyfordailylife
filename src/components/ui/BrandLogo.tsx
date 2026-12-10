@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { SITE_CONFIG } from '@/data/site';
 
 interface BrandLogoProps {
   inverted?: boolean;
@@ -8,8 +9,8 @@ export function BrandLogo({ inverted = false }: BrandLogoProps) {
   return (
     <Link
       href="/"
-      className="group inline-flex items-center gap-3 focus-visible:outline-none"
-      aria-label="Acharya Sonu Sharma Ji — Home"
+      className="group inline-flex shrink-0 items-center gap-2.5 focus-visible:outline-none sm:gap-3"
+      aria-label={`${SITE_CONFIG.brandName} — Home`}
     >
       <span
         className={`relative flex h-10 w-10 shrink-0 items-center justify-center rounded-full border transition-colors ${
@@ -41,23 +42,22 @@ export function BrandLogo({ inverted = false }: BrandLogoProps) {
           <circle cx="16" cy="16" r="1.75" fill="currentColor" />
         </svg>
       </span>
-      <span className="flex flex-col leading-tight">
+      <span className="flex min-w-0 flex-col leading-tight">
         <span
-          className={`font-display text-lg font-semibold tracking-tight sm:text-xl ${
+          className={`whitespace-nowrap font-display text-base font-semibold tracking-tight sm:text-lg ${
             inverted ? 'text-alabaster' : 'text-teal-deep'
           }`}
         >
-          Acharya Sonu Sharma Ji
+          {SITE_CONFIG.brandName}
         </span>
         <span
-          className={`text-[10px] font-medium uppercase tracking-[0.2em] ${
+          className={`whitespace-nowrap text-[9.5px] font-medium uppercase tracking-[0.16em] sm:text-[10px] sm:tracking-[0.18em] ${
             inverted ? 'text-bronze/90' : 'text-slate-sage'
           }`}
         >
-          Vedic Astrology &amp; Guidance
+          {SITE_CONFIG.astrologerName}
         </span>
       </span>
     </Link>
   );
 }
-

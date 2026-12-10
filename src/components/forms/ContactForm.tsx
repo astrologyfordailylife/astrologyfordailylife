@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { CheckCircle2, Loader2, Send } from 'lucide-react';
+import {CircleCheckBig, LoaderCircle, Send} from 'lucide-react';
 import { SERVICES } from '@/data/services';
 import { SITE_CONFIG } from '@/data/site';
 import {
@@ -80,7 +80,7 @@ export function ContactForm() {
         role="status"
         className="rounded-2xl border border-teal-deep/25 bg-white p-8 text-center editorial-shadow"
       >
-        <CheckCircle2
+        <CircleCheckBig
           className="mx-auto h-10 w-10 text-copper"
           aria-hidden="true"
         />
@@ -317,7 +317,7 @@ export function ContactForm() {
       >
         {submitting ? (
           <>
-            <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
+            <LoaderCircle className="h-4 w-4 animate-spin" aria-hidden="true" />
             <span>Sending Enquiry...</span>
           </>
         ) : (

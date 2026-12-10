@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Vedic astrology guidance for family and life questions</title>
+  <desc id="description">A North Star over a home-shaped constellation represents calm, thoughtful guidance for family and life questions.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#103b3c"/><stop offset="1" stop-color="#091f2e"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#e3b978" stop-opacity=".4"/><stop offset="1" stop-color="#e3b978" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" rx="34" fill="url(#sky)"/>
+  <circle cx="858" cy="317" r="251" fill="url(#light)"/>
+  <circle cx="858" cy="317" r="201" fill="none" stroke="#d7b477" stroke-width="2"/>
+  <circle cx="858" cy="317" r="153" fill="none" stroke="#f0ddb8" stroke-width="1.5" stroke-dasharray="4 11"/>
+  <path d="m858 111 36 119 117 37-117 38-36 117-37-117-117-38 117-37z" fill="#f2d394" fill-opacity=".14" stroke="#e7c88e" stroke-width="2"/>
+  <path d="m761 376 74-73 47 39 68-83 70 115" fill="none" stroke="#f0d89f" stroke-width="2.5" stroke-dasharray="6 7"/>
+  <circle cx="761" cy="376" r="8" fill="#f0d89f"/><circle cx="835" cy="303" r="8" fill="#f0d89f"/>
+  <circle cx="882" cy="342" r="8" fill="#f0d89f"/><circle cx="950" cy="259" r="8" fill="#f0d89f"/><circle cx="1020" cy="374" r="8" fill="#f0d89f"/>
+  <path d="M794 450h128v-74l-64-51-64 51z" fill="#f3e4c4" fill-opacity=".09" stroke="#e1bd7e" stroke-width="3"/>
+  <path d="M845 450v-51h29v51" fill="none" stroke="#e1bd7e" stroke-width="2"/>
+  <text x="88" y="185" fill="#dfb775" font-family="Arial,sans-serif" font-size="20" letter-spacing="5">FAMILY &amp; LIFE</text>
+  <text x="86" y="266" fill="#fff8eb" font-family="Georgia,serif" font-size="54">Find a steadier</text>
+  <text x="86" y="329" fill="#fff8eb" font-family="Georgia,serif" font-size="54">point of view</text>
+  <path d="M90 367h104" stroke="#d8ae6d" stroke-width="3"/>
+  <text x="88" y="416" fill="#d9e3dd" font-family="Arial,sans-serif" font-size="21">Calm perspective for family</text>
+  <text x="88" y="451" fill="#d9e3dd" font-family="Arial,sans-serif" font-size="21">choices and changing seasons.</text>
+</svg>

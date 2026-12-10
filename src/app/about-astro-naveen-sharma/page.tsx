@@ -1,45 +1,69 @@
+import Image from 'next/image';
 import Link from 'next/link';
-import {
-  ArrowRight,
-  Calendar,
-  CheckCircle2,
-  Compass,
-  Globe2,
-  Lock,
-  ShieldCheck,
-} from 'lucide-react';
+import {ArrowRight, Calendar, CircleCheckBig, Compass, Globe2, Lock, ShieldCheck} from 'lucide-react';
 import { Breadcrumbs } from '@/components/seo/Breadcrumbs';
+import { FaqAccordion } from '@/components/ui/FaqAccordion';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { ABOUT_FAQS, ABOUT_INTRO, ABOUT_SECTIONS } from '@/data/about-content';
 import { SERVICES } from '@/data/services';
+import { SITE_CONFIG } from '@/data/site';
 import { buildPageMetadata } from '@/lib/metadata';
-import { createBreadcrumbSchema, createPersonSchema } from '@/lib/schema';
+import {
+  createBreadcrumbSchema,
+  createFaqSchema,
+  createPersonSchema,
+  createWebPageSchema,
+} from '@/lib/schema';
 import { serviceUrl } from '@/lib/urls';
 
 export const metadata = buildPageMetadata({
-  title: 'About Acharya Sonu Sharma Ji | Vedic Astrologer',
+  title: 'About Astro Naveen Sharma | Vedic Astrologer',
   description:
-    'Learn about Acharya Sonu Sharma Ji’s Vedic astrology consultation approach, areas of expertise, ethical philosophy, and online availability worldwide.',
-  path: '/about-acharya-sonu-sharma-ji/',
+    'Meet Astro Naveen Sharma, the Vedic astrologer behind Astrology For Daily Life: consultation approach, love and marriage expertise and worldwide availability.',
+  path: '/about-astro-naveen-sharma/',
+  keywords: [
+    'Astro Naveen Sharma',
+    'best Vedic astrologer India',
+    'love and marriage astrologer',
+    'online astrology consultation',
+    'Jyotish Shastra expert',
+    'Janam Kundli specialist',
+    'NRI Vedic astrologer',
+    'ethical spiritual consultant',
+  ],
+  ogImage: '/images/astro-naveen-sharma-portrait.jpg',
+  ogImageAlt: 'Portrait of Astro Naveen Sharma, senior Indian Vedic astrologer and spiritual consultant',
 });
 
 export default function AboutPage() {
   const breadcrumbs = [
     { label: 'Home', href: '/' },
-    { label: 'About Acharya Sonu Sharma Ji' },
+    { label: 'About Astro Naveen Sharma' },
   ];
 
   return (
     <>
       <JsonLd
         data={[
+          createWebPageSchema({
+            type: 'ProfilePage',
+            title: 'About Astro Naveen Sharma | Vedic Astrologer',
+            description:
+              'Meet Astro Naveen Sharma, the Vedic astrologer behind Astrology For Daily Life: consultation approach, love and marriage expertise, ethics and worldwide availability.',
+            path: '/about-astro-naveen-sharma/',
+            image: '/images/astro-naveen-sharma-portrait.jpg',
+            about: 'Astro Naveen Sharma Vedic Astrologer Profile',
+            speakableSelectors: ['h1', 'h2'],
+          }),
           createPersonSchema(),
           createBreadcrumbSchema([
             { name: 'Home', path: '/' },
             {
-              name: 'About Acharya Sonu Sharma Ji',
-              path: '/about-acharya-sonu-sharma-ji/',
+              name: 'About Astro Naveen Sharma',
+              path: '/about-astro-naveen-sharma/',
             },
           ]),
+          createFaqSchema(ABOUT_FAQS),
         ]}
       />
 
@@ -53,20 +77,20 @@ export default function AboutPage() {
                 Astrologer Profile
               </p>
               <h1 className="mt-3 font-display text-4xl font-semibold text-teal-deep sm:text-5xl">
-                About Acharya Sonu Sharma Ji
+                About Astro Naveen Sharma
               </h1>
-              <p className="mt-5 text-base leading-relaxed text-slate-sage sm:text-lg">
-                Acharya Sonu Sharma Ji provides personalised online Vedic
-                astrology consultations and spiritual guidance for individuals
-                and families seeking clarity on relationships, marriage, family
-                harmony, and career decisions.
-              </p>
-              <p className="mt-4 text-base leading-relaxed text-slate-sage">
-                Guided by classical Jyotish principles and a calm, empathetic
-                listening approach, each consultation is designed to help you
-                understand planetary timing and personal patterns clearly—without
-                superstition, fear-based claims, or unrealistic guarantees.
-              </p>
+              {ABOUT_INTRO.map((paragraph, index) => (
+                <p
+                  key={index}
+                  className={
+                    index === 0
+                      ? 'mt-5 text-base leading-relaxed text-slate-sage sm:text-lg'
+                      : 'mt-4 text-base leading-relaxed text-slate-sage'
+                  }
+                >
+                  {paragraph}
+                </p>
+              ))}
 
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
@@ -87,22 +111,28 @@ export default function AboutPage() {
             </div>
 
             <div className="lg:col-span-5">
-              <div className="rounded-3xl border border-border-warm bg-white p-8 text-center editorial-shadow">
-                <div className="mx-auto flex h-28 w-28 items-center justify-center rounded-full border-2 border-bronze/50 bg-teal-deep text-bronze">
-                  <span className="font-display text-4xl font-semibold">
-                    AS
-                  </span>
+              <div className="overflow-hidden rounded-3xl border border-border-warm bg-white p-4 text-center editorial-shadow">
+                <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl border border-bronze/30">
+                  <Image
+                    src="/images/astro-naveen-sharma-portrait.jpg"
+                    alt="Portrait of Astro Naveen Sharma, senior Indian Vedic astrologer and spiritual consultant"
+                    fill
+                    priority
+                    sizes="(max-width: 1024px) 100vw, 40vw"
+                    className="object-cover"
+                  />
                 </div>
-                <h2 className="mt-5 font-display text-2xl font-semibold text-teal-deep">
-                  Acharya Sonu Sharma Ji
-                </h2>
-                <p className="mt-1 text-xs font-semibold uppercase tracking-[0.16em] text-copper">
-                  Vedic Astrologer &amp; Spiritual Consultant
-                </p>
-                <p className="mt-4 rounded-xl border border-border-warm bg-oat/70 px-4 py-3 text-xs leading-relaxed text-slate-sage">
-                  Authentic profile photograph and verified credentials will be
-                  displayed here upon business supply.
-                </p>
+                <div className="px-4 pt-5 pb-3">
+                  <h2 className="font-display text-2xl font-semibold text-teal-deep">
+                    {SITE_CONFIG.astrologerName}
+                  </h2>
+                  <p className="mt-1 text-xs font-medium text-slate-sage">
+                    Founder · {SITE_CONFIG.brandName}
+                  </p>
+                  <p className="mt-1 text-xs font-semibold uppercase tracking-[0.16em] text-copper">
+                    Vedic Astrologer &amp; Spiritual Consultant
+                  </p>
+                </div>
               </div>
             </div>
           </div>
@@ -159,6 +189,54 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Long-form profile */}
+      <section id="profile-guide" className="border-b border-border-warm bg-white py-14 lg:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-copper">
+              The Full Profile
+            </p>
+            <h2 className="mt-2 font-display text-3xl font-semibold text-teal-deep sm:text-4xl">
+              Background, Method and Working Style
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-slate-sage sm:text-base">
+              A complete explanation of how readings are done, what is refused,
+              and how sessions work for clients in India and overseas.
+            </p>
+          </div>
+
+          <div className="mt-12 grid gap-x-12 gap-y-10 lg:grid-cols-2">
+            {ABOUT_SECTIONS.map((section) => (
+              <article key={section.id} id={section.id} className="scroll-mt-28">
+                <h3 className="font-display text-2xl font-semibold leading-snug text-teal-deep sm:text-[1.7rem]">
+                  {section.heading}
+                </h3>
+                <div className="mt-3 space-y-3.5 text-sm leading-relaxed text-slate-sage sm:text-[15px]">
+                  {(section.paragraphs ?? []).map((paragraph, index) => (
+                    <p key={index}>{paragraph}</p>
+                  ))}
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Profile FAQ */}
+      <section className="border-b border-border-warm bg-alabaster py-14 lg:py-20">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-8 text-center">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-copper">
+              Common Questions
+            </p>
+            <h2 className="mt-2 font-display text-3xl font-semibold text-teal-deep sm:text-4xl">
+              About Working With Astro Naveen Sharma
+            </h2>
+          </div>
+          <FaqAccordion faqs={ABOUT_FAQS} />
+        </div>
+      </section>
+
       {/* Areas of Expertise */}
       <section className="border-b border-border-warm bg-oat/50 py-14 lg:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -173,7 +251,8 @@ export default function AboutPage() {
               <p className="mt-3 text-sm leading-relaxed text-slate-sage sm:text-base">
                 Every session is conducted online in English or Hindi, serving
                 clients across India, Canada, Australia, the United Kingdom, the
-                United States, and New Zealand.
+                United States, and New Zealand. Love and marriage questions
+                remain the most requested area of guidance.
               </p>
               <div className="mt-6 flex items-center gap-2.5 text-sm font-medium text-teal-deep">
                 <Globe2 className="h-5 w-5 text-copper" aria-hidden="true" />
@@ -188,7 +267,7 @@ export default function AboutPage() {
                   href={serviceUrl(service.slug)}
                   className="flex items-center gap-3 rounded-xl border border-border-warm bg-white px-4 py-3.5 text-sm font-medium text-teal-deep transition-colors hover:border-copper hover:text-copper"
                 >
-                  <CheckCircle2
+                  <CircleCheckBig
                     className="h-4 w-4 shrink-0 text-copper"
                     aria-hidden="true"
                   />

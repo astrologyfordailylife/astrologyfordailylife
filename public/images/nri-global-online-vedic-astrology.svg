@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Global online Vedic astrology consultation</title>
+  <desc id="description">A globe with connected time-zone points represents online Vedic astrology consultations for families around the world.</desc>
+  <defs>
+    <linearGradient id="ocean" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#175d58"/><stop offset="1" stop-color="#0a2933"/></linearGradient>
+    <radialGradient id="shine"><stop stop-color="#d9b675" stop-opacity=".3"/><stop offset="1" stop-color="#d9b675" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" rx="34" fill="#f6efdf"/>
+  <circle cx="856" cy="316" r="263" fill="url(#shine)"/>
+  <circle cx="856" cy="316" r="206" fill="url(#ocean)" stroke="#a97641" stroke-width="4"/>
+  <ellipse cx="856" cy="316" rx="100" ry="206" fill="none" stroke="#e5c992" stroke-width="2" opacity=".8"/>
+  <ellipse cx="856" cy="316" rx="206" ry="84" fill="none" stroke="#e5c992" stroke-width="2" opacity=".8"/>
+  <path d="M661 252c73 30 314 30 390 0M661 380c73-30 314-30 390 0" fill="none" stroke="#e5c992" stroke-width="1.5" opacity=".65"/>
+  <path d="M730 210 856 159l110 70-32 97 55 63-134 103-116-88 20-91-69-58z" fill="#b9c9ae" opacity=".88"/>
+  <path d="M720 265c62 33 122 42 204 15M767 421c67-31 138-15 212 17" fill="none" stroke="#f3dfb2" stroke-width="3" stroke-dasharray="7 8"/>
+  <g fill="#f1cc86" stroke="#114447" stroke-width="4"><circle cx="735" cy="219" r="11"/><circle cx="966" cy="229" r="11"/><circle cx="855" cy="475" r="11"/><circle cx="1020" cy="341" r="11"/></g>
+  <text x="88" y="185" fill="#a16b37" font-family="Arial,sans-serif" font-size="20" letter-spacing="5">INDIA &amp; WORLDWIDE</text>
+  <text x="86" y="266" fill="#16514c" font-family="Georgia,serif" font-size="54">Guidance across</text>
+  <text x="86" y="329" fill="#16514c" font-family="Georgia,serif" font-size="54">every time zone</text>
+  <path d="M90 367h104" stroke="#b47e43" stroke-width="3"/>
+  <text x="88" y="416" fill="#526762" font-family="Arial,sans-serif" font-size="21">Private online sessions for</text>
+  <text x="88" y="451" fill="#526762" font-family="Arial,sans-serif" font-size="21">India and global families.</text>
+</svg>

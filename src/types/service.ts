@@ -1,3 +1,4 @@
+import type { PageContent } from './content';
 import type { FaqItem } from './site';
 
 export type ServiceIconName =
@@ -21,7 +22,6 @@ export interface ServiceItem {
   icon: ServiceIconName;
   seoTitle: string;
   seoDescription: string;
-  h1: string;
   shortSummary: string;
   overview: string;
   concernsAddressed: string[];
@@ -30,5 +30,6 @@ export interface ServiceItem {
   ethicalBoundary: string;
   relatedSlugs: string[];
   faqs: FaqItem[];
+  content?: PageContent;
 }
 

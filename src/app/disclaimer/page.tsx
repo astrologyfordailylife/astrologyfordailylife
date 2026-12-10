@@ -1,24 +1,39 @@
 import { Breadcrumbs } from '@/components/seo/Breadcrumbs';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { SITE_CONFIG } from '@/data/site';
+import { DISCLAIMER_SECTIONS } from '@/data/legal-content';
 import { buildPageMetadata } from '@/lib/metadata';
-import { createBreadcrumbSchema } from '@/lib/schema';
+import { createBreadcrumbSchema, createWebPageSchema } from '@/lib/schema';
 
 export const metadata = buildPageMetadata({
-  title: 'Disclaimer | Acharya Sonu Sharma Ji',
+  title: 'Disclaimer | Astrology For Daily Life',
   description:
-    'Important ethical and scope disclaimer for Vedic astrology consultations provided by Acharya Sonu Sharma Ji.',
+    'Scope and ethics of Astro Naveen Sharma consultations: what astrology can address, and why it never replaces medical, legal, financial or immigration advice.',
   path: '/disclaimer/',
+  keywords: [
+    'astrology consultation disclaimer',
+    'ethical Vedic astrology policy',
+    'Astrology For Daily Life disclaimer',
+    'Astro Naveen Sharma',
+  ],
 });
 
 export default function DisclaimerPage() {
   return (
     <>
       <JsonLd
-        data={createBreadcrumbSchema([
-          { name: 'Home', path: '/' },
-          { name: 'Disclaimer', path: '/disclaimer/' },
-        ])}
+        data={[
+          createWebPageSchema({
+            title: 'Disclaimer | Astrology For Daily Life',
+            description:
+              'Scope and ethics of Astro Naveen Sharma consultations: what astrology can address, and why it never replaces medical, legal, financial or immigration advice.',
+            path: '/disclaimer/',
+          }),
+          createBreadcrumbSchema([
+            { name: 'Home', path: '/' },
+            { name: 'Disclaimer', path: '/disclaimer/' },
+          ]),
+        ]}
       />
       <section className="bg-alabaster py-12 lg:py-16">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
@@ -28,25 +43,48 @@ export default function DisclaimerPage() {
           <h1 className="font-display text-4xl font-semibold text-teal-deep">
             Disclaimer
           </h1>
-          <div className="mt-8 space-y-6 rounded-3xl border border-border-warm bg-white p-6 text-sm leading-relaxed text-slate-sage sm:p-10 sm:text-base">
-            <p>
-              All Vedic astrology readings, horoscope analyses, and spiritual
-              guidance provided by {SITE_CONFIG.brandName} are offered as
-              traditional, belief-based advisory services for personal reflection
-              and spiritual understanding.
-            </p>
-            <p>
-              Astrology is not a substitute for licensed medical care, mental
-              health therapy, legal representation, financial investment
-              advisory, or official immigration consulting. Never delay
-              professional medical treatment or disregard qualified legal or
-              immigration counsel based on an astrological consultation.
-            </p>
-            <p>
-              {SITE_CONFIG.brandName} does not guarantee specific life,
-              relationship, career, business, or visa outcomes. Individual free
-              will, personal effort, and external circumstances always remain
-              central.
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-slate-sage sm:text-base">
+            {SITE_CONFIG.brandName} &middot; Last updated for the current edition of this
+            policy. It sets out what astrology can and cannot do, and the areas in which a qualified professional is always the right choice.
+          </p>
+
+          <div className="mt-8 space-y-8 rounded-3xl border border-border-warm bg-white p-6 sm:p-10">
+            {DISCLAIMER_SECTIONS.map((section) => (
+              <section key={section.id} id={section.id} className="scroll-mt-28">
+                <h2 className="font-display text-2xl font-semibold text-teal-deep">
+                  {section.heading}
+                </h2>
+                <div className="mt-3 space-y-3 text-sm leading-relaxed text-slate-sage sm:text-base">
+                  {(section.paragraphs ?? []).map((paragraph, index) => (
+                    <p key={index}>{paragraph}</p>
+            ))}
+                </div>
+              </section>
+            ))}
+
+            <p className="border-t border-border-warm pt-6 text-sm leading-relaxed text-slate-sage">
+              Questions about this page can be{' '}
+              {SITE_CONFIG.isContactVerified && SITE_CONFIG.email ? (
+                <>
+                  sent to{' '}
+                  <a
+                    href={`mailto:${SITE_CONFIG.email}`}
+                    className="font-semibold text-copper hover:underline"
+                  >
+                    {SITE_CONFIG.email}
+                  </a>{' '}
+                  or addressed by phone and WhatsApp at{' '}
+                </>
+              ) : (
+                'directed by phone and WhatsApp at '
+              )}
+              <a
+                href={SITE_CONFIG.phoneHref}
+                className="font-semibold text-copper hover:underline"
+              >
+                {SITE_CONFIG.phoneDisplay}
+              </a>
+              .
             </p>
           </div>
         </div>
@@ -54,4 +92,3 @@ export default function DisclaimerPage() {
     </>
   );
 }
-

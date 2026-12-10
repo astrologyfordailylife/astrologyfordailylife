@@ -9,15 +9,20 @@ export interface BreadcrumbItem {
 interface BreadcrumbsProps {
   items: BreadcrumbItem[];
   dark?: boolean;
+  centeredOnMobile?: boolean;
 }
 
-export function Breadcrumbs({ items, dark = false }: BreadcrumbsProps) {
+export function Breadcrumbs({
+  items,
+  dark = false,
+  centeredOnMobile = false,
+}: BreadcrumbsProps) {
   return (
     <nav aria-label="Breadcrumb" className="mb-6">
       <ol
         className={`flex flex-wrap items-center gap-1.5 text-xs sm:text-sm ${
-          dark ? 'text-alabaster/75' : 'text-slate-sage'
-        }`}
+          centeredOnMobile ? 'justify-center lg:justify-start' : ''
+        } ${dark ? 'text-alabaster/75' : 'text-slate-sage'}`}
       >
         {items.map((item, idx) => {
           const isLast = idx === items.length - 1;

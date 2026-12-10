@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Online Vedic astrology consultation</title>
+  <desc id="description">An illustrated birth chart, glowing diya and celestial orbit represent a calm online Vedic astrology consultation.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#103d3b"/>
+      <stop offset="1" stop-color="#071f2c"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#e7bd77" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#e7bd77" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="stars" width="54" height="54" patternUnits="userSpaceOnUse">
+      <circle cx="8" cy="12" r="1.5" fill="#e7bd77" opacity=".55"/>
+      <circle cx="38" cy="41" r="1" fill="#fff5df" opacity=".55"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" rx="34" fill="url(#background)"/>
+  <rect width="1200" height="630" rx="34" fill="url(#stars)" opacity=".65"/>
+  <circle cx="855" cy="312" r="284" fill="url(#glow)"/>
+  <circle cx="855" cy="312" r="214" fill="none" stroke="#d8ae6d" stroke-width="2" opacity=".8"/>
+  <circle cx="855" cy="312" r="174" fill="none" stroke="#f1dfbd" stroke-width="1" stroke-dasharray="4 12" opacity=".6"/>
+  <path d="M855 98v428M641 312h428M704 161l302 302M1006 161 704 463" stroke="#d8ae6d" stroke-width="1.5" opacity=".64"/>
+  <path d="m855 142 170 170-170 170-170-170z" fill="#f3e7d0" fill-opacity=".08" stroke="#e8c98f" stroke-width="3"/>
+  <circle cx="855" cy="312" r="32" fill="#d8ae6d" fill-opacity=".2" stroke="#f0d7a4" stroke-width="2"/>
+  <path d="M855 288c-10 14-11 23 0 29 11-6 10-15 0-29Z" fill="#f4d492"/>
+  <path d="M827 333h56l-8 22h-40z" fill="#c18d4e" stroke="#f0d7a4" stroke-width="2"/>
+  <path d="M832 333c7 8 33 8 46 0" fill="none" stroke="#fff0ca" stroke-width="2"/>
+  <circle cx="855" cy="98" r="6" fill="#f4d492"/><circle cx="1069" cy="312" r="6" fill="#f4d492"/>
+  <circle cx="855" cy="526" r="6" fill="#f4d492"/><circle cx="641" cy="312" r="6" fill="#f4d492"/>
+  <text x="88" y="185" fill="#dfb775" font-family="Georgia,serif" font-size="21" letter-spacing="5">PERSONALISED JYOTISH</text>
+  <text x="86" y="262" fill="#fff8eb" font-family="Georgia,serif" font-size="54">A clearer view</text>
+  <text x="86" y="325" fill="#fff8eb" font-family="Georgia,serif" font-size="54">of your next step</text>
+  <path d="M90 365h104" stroke="#d8ae6d" stroke-width="3"/>
+  <text x="88" y="414" fill="#d9e3dd" font-family="Arial,sans-serif" font-size="21">Private online Vedic astrology guidance</text>
+  <text x="88" y="449" fill="#d9e3dd" font-family="Arial,sans-serif" font-size="21">in English and Hindi.</text>
+</svg>

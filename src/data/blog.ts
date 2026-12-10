@@ -4,16 +4,16 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'understanding-relationship-compatibility-vedic-astrology',
     title: 'Understanding Relationship Compatibility Through Vedic Astrology',
-    seoTitle: 'Relationship Compatibility in Vedic Astrology | Acharya Sonu Sharma Ji',
+    seoTitle: 'Relationship Compatibility in Vedic Astrology',
     seoDescription:
       'Learn how Vedic astrology looks beyond sun signs—examining the Moon, Venus, 7th house, and Navamsha chart to understand relationship compatibility.',
     category: 'Love & Relationships',
     publishedAt: '2026-11-18',
     readingTime: '6 min read',
-    author: 'Acharya Sonu Sharma Ji',
+    author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
-    coverImage: '/images/vedic-celestial-hero.jpg',
-    coverAlt: 'Brass Vedic astrolabe and Janam Kundli chart on warm sandstone',
+    coverImage: '/images/vedic-relationship-compatibility-blog.svg',
+    coverAlt: 'Concentric lunar and Venusian planetary orbits representing emotional compatibility in Vedic astrology',
     excerpt:
       'True compatibility in Jyotish goes far deeper than popular sun-sign comparisons. Discover how emotional rhythm, communication, and timing shape partnership harmony.',
     featured: true,
@@ -61,16 +61,16 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'how-kundli-matching-works-vedic-astrology',
     title: 'How Kundli Matching Works in Vedic Astrology',
-    seoTitle: 'How Kundli Matching Works in Vedic Astrology | Acharya Sonu Sharma Ji',
+    seoTitle: 'How Kundli Matching Works in Vedic Astrology',
     seoDescription:
       'A clear, modern guide to Ashtakoota Guna Milan, Navamsha analysis, and why a 36-point score is only part of marriage compatibility.',
     category: 'Marriage & Compatibility',
     publishedAt: '2026-11-10',
     readingTime: '5 min read',
-    author: 'Acharya Sonu Sharma Ji',
+    author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
-    coverImage: '/images/vedic-journal-cover.jpg',
-    coverAlt: 'Sandalwood beads, brass compass, and Vedic manuscripts on sandstone',
+    coverImage: '/images/vedic-kundli-matching-ashtakoota.svg',
+    coverAlt: 'North Indian Lagna and Ashtakoota Kundli matching chart illustration for marriage compatibility',
     excerpt:
       'Ashtakoota Guna Milan is widely known, yet an accurate marriage compatibility review requires examining both charts holistically.',
     sections: [
@@ -107,16 +107,16 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'understanding-marriage-delays-astrology',
     title: 'Understanding Marriage Delays Through Vedic Astrology',
-    seoTitle: 'Understanding Marriage Delays in Vedic Astrology | Acharya Sonu Sharma Ji',
+    seoTitle: 'Understanding Marriage Delays in Vedic Astrology',
     seoDescription:
       'Explore common planetary factors associated with delayed marriage—such as Saturn, Jupiter transits, and 7th house timing—explained without fear.',
     category: 'Marriage & Compatibility',
     publishedAt: '2026-10-29',
     readingTime: '5 min read',
-    author: 'Acharya Sonu Sharma Ji',
+    author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
-    coverImage: '/images/vedic-celestial-hero.jpg',
-    coverAlt: 'Antique brass astrolabe and warm diya light',
+    coverImage: '/images/vedic-marriage-timing-astrology.svg',
+    coverAlt: 'Brass celestial calendar and planetary orbits representing marriage timing and Dasha periods in Vedic astrology',
     excerpt:
       'Delays in marriage can feel discouraging, especially amid family expectations. In Jyotish, delayed timing often reflects maturation rather than denial.',
     sections: [
@@ -131,7 +131,7 @@ export const BLOG_POSTS: BlogPost[] = [
         id: 'common-factors',
         heading: 'Key Factors Reviewed in Marriage Timing',
         paragraphs: [
-          'During a personalised marriage consultation, Acharya Ji looks at:',
+          'During a personalised marriage consultation, Astro Naveen Sharma looks at:',
         ],
         bulletPoints: [
           'The condition of the 7th house, 2nd house (family addition), and 11th house.',
@@ -150,18 +150,79 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
   {
+    slug: 'important-factors-before-marriage',
+    title: 'Important Factors to Consider Before Marriage',
+    seoTitle: 'Important Factors Before Marriage | Astro Naveen Sharma',
+    seoDescription:
+      'A thoughtful checklist of the factors Vedic astrology reviews before marriage: 7th house, marriage houses, and family readiness.',
+    category: 'Marriage & Compatibility',
+    publishedAt: '2026-10-15',
+    readingTime: '5 min read',
+    author: 'Astro Naveen Sharma',
+    authorRole: 'Vedic Astrologer & Spiritual Consultant',
+    coverImage: '/images/vedic-pre-marriage-factors-checklist.svg',
+    coverAlt: 'Dual North Indian Kundli squares connected by a golden bridge symbolizing pre-marriage planetary alignment',
+    excerpt:
+      'Before marriage, a personalised Vedic reading looks at the 7th house, marriage-related houses, planetary periods, family readiness, and compatibility between the couple.',
+    sections: [
+      {
+        id: 'pre-marriage-checklist',
+        heading: 'A Pre-Marriage Checklist in Vedic Astrology',
+        paragraphs: [
+          'Marriage is a sacred and practical commitment. In Vedic astrology, a thoughtful pre-marriage review examines the charts and timing of both individuals, the relationship houses, and the current planetary periods.',
+        ],
+        bulletPoints: [
+          'The 7th house and the strength of its lord in both charts.',
+          'The 2nd house (family addition), 11th house (partnership and future income), and their lords.',
+          'The condition of the 5th house (children and happiness) and the 12th house (losses and isolation).',
+        ],
+      },
+      {
+        id: 'planetary-periods',
+        heading: 'Why Planetary Periods Matter',
+        paragraphs: [
+          'Even when the static charts look favourable, Mahadasha and Antardasha periods show when a relationship house may feel easy or difficult.',
+        ],
+        bulletPoints: [
+          'Jupiter (Guru) periods often support growth, learning, and new commitments.',
+          'Saturn (Shani) periods ask for maturity, patience, and clearer decisions.',
+          'A consultation reviews current and upcoming periods so timing is chosen with clarity, not pressure.',
+        ],
+      },
+      {
+        id: 'compatibility',
+        heading: 'Compatibility Beyond the Score',
+        paragraphs: [
+          'A Guna Milan score is one part of the picture. Two people may have a modest score yet share strong planetary friendship, balanced 7th-house strength, and supportive Dasha alignment—or the same may hold in reverse.',
+        ],
+        bulletPoints: [
+          'Evaluating Lagna (Ascendant) and Navamsha (D-9) chart strength for both individuals.',
+          'Checking Manglik (Kuja Dosha) factors calmly, including natural cancellations.',
+          'Reviewing upcoming planetary periods to see whether both partners\u2019 life chapters align.',
+        ],
+      },
+    ],
+    relatedServiceSlugs: [
+      'marriage-problem-solution',
+      'inter-caste-love-marriage-guidance',
+    ],
+    relatedPostSlugs: [
+      'understanding-marriage-delays-astrology',
+      'how-kundli-matching-works-vedic-astrology',
+    ],
+  },  {
     slug: 'career-professional-life-vedic-astrology',
     title: 'Career and Professional Life in Vedic Astrology',
-    seoTitle: 'Career & Professional Life in Vedic Astrology | Acharya Sonu Sharma Ji',
+    seoTitle: 'Career and Professional Life in Vedic Astrology',
     seoDescription:
       'How Vedic astrology examines the 10th house, Dashamsha (D-10) chart, and planetary periods to offer clarity on career crossroads.',
     category: 'Career & Business',
     publishedAt: '2026-10-15',
     readingTime: '6 min read',
-    author: 'Acharya Sonu Sharma Ji',
+    author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
-    coverImage: '/images/vedic-journal-cover.jpg',
-    coverAlt: 'Vedic manuscripts and brass compass on alabaster surface',
+    coverImage: '/images/blog-career-dashamsha-astrology.svg',
+    coverAlt: 'Ascending golden Dashamsha steps and compass star representing career direction in Vedic astrology',
     excerpt:
       'From choosing between employment and entrepreneurship to navigating workplace transitions, discover how the 10th house and D-10 chart frame professional timing.',
     sections: [
@@ -193,16 +254,16 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'what-to-expect-online-astrology-consultation',
     title: 'What to Expect During an Online Astrology Consultation',
-    seoTitle: 'What to Expect in an Online Astrology Consultation | Acharya Sonu Sharma Ji',
+    seoTitle: 'What to Expect in an Online Astrology Consultation',
     seoDescription:
       'A step-by-step guide to preparing your birth details, questions, and expectations for a private online Vedic astrology session.',
     category: 'Vedic Astrology',
     publishedAt: '2026-10-02',
     readingTime: '4 min read',
-    author: 'Acharya Sonu Sharma Ji',
+    author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
-    coverImage: '/images/vedic-celestial-hero.jpg',
-    coverAlt: 'Brass Vedic astrolabe and Kundli chart',
+    coverImage: '/images/online-astrology-consultation-preparation.svg',
+    coverAlt: 'Consultation notebook and Vedic birth chart checklist for preparing an online astrology session',
     excerpt:
       'New to online Jyotish consultations? Here is how to prepare your birth details, frame clear questions, and get the most from your private session.',
     sections: [
@@ -235,16 +296,16 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'vedic-astrology-consultation-for-nris',
     title: 'Vedic Astrology Consultation for NRIs & Global Families',
-    seoTitle: 'Vedic Astrology Consultation for NRIs | Acharya Sonu Sharma Ji',
+    seoTitle: 'Vedic Astrology Consultation for NRIs | Astro Naveen Sharma',
     seoDescription:
       'How Indian families and professionals living in Canada, the USA, UK, Australia, and New Zealand access accurate online Vedic astrology across time zones.',
     category: 'International Consultation',
     publishedAt: '2026-09-20',
     readingTime: '5 min read',
-    author: 'Acharya Sonu Sharma Ji',
+    author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
-    coverImage: '/images/vedic-journal-cover.jpg',
-    coverAlt: 'Sandalwood beads and brass compass representing global Vedic consultation',
+    coverImage: '/images/nri-global-online-vedic-astrology.svg',
+    coverAlt: 'Connected world time zones globe illustration for NRI and international online Vedic astrology consultations',
     excerpt:
       'Living abroad brings rewarding opportunities alongside unique family and cultural questions. Learn how online consultations bridge time zones seamlessly.',
     sections: [

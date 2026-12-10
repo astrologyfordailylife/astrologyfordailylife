@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Preparing for an online astrology consultation</title>
+  <desc id="description">A notebook, calendar and Vedic birth chart represent preparing birth details and questions for a private consultation.</desc>
+  <defs>
+    <linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8f0df"/><stop offset="1" stop-color="#e9d9bd"/></linearGradient>
+    <linearGradient id="book" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b645a"/><stop offset="1" stop-color="#103a3b"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" rx="34" fill="url(#back)"/>
+  <g transform="rotate(-8 844 320)">
+    <rect x="680" y="113" width="314" height="408" rx="18" fill="url(#book)" stroke="#b68148" stroke-width="4"/>
+    <path d="M733 192h205M733 236h205M733 280h166M733 378h205M733 422h173" stroke="#e8d9bb" stroke-width="3" opacity=".7"/>
+    <rect x="733" y="312" width="72" height="43" rx="7" fill="#dfb775"/>
+    <path d="m750 334 11 10 25-27" fill="none" stroke="#14554e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="900" cy="330" r="44" fill="none" stroke="#dfb775" stroke-width="2"/>
+    <path d="M900 286v88m-44-44h88m-75-31 62 62m0-62-62 62" stroke="#dfb775" stroke-width="1.5"/>
+  </g>
+  <circle cx="1020" cy="160" r="33" fill="#c68c4e"/>
+  <path d="M1009 160h22m-11-11v22" stroke="#fff7e8" stroke-width="3" stroke-linecap="round"/>
+  <text x="88" y="185" fill="#a16b37" font-family="Arial,sans-serif" font-size="20" letter-spacing="5">YOUR CONSULTATION</text>
+  <text x="86" y="266" fill="#16514c" font-family="Georgia,serif" font-size="54">Arrive with the</text>
+  <text x="86" y="329" fill="#16514c" font-family="Georgia,serif" font-size="54">right questions</text>
+  <path d="M90 367h104" stroke="#b47e43" stroke-width="3"/>
+  <text x="88" y="416" fill="#526762" font-family="Arial,sans-serif" font-size="21">Birth details, priorities and</text>
+  <text x="88" y="451" fill="#526762" font-family="Arial,sans-serif" font-size="21">a little time to reflect.</text>
+</svg>

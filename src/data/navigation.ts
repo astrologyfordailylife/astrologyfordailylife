@@ -1,12 +1,5 @@
 import type { NavDropdownGroup, NavLinkItem } from '@/types/site';
 
-export const PRIMARY_NAV_LINKS: NavLinkItem[] = [
-  { label: 'Home', href: '/' },
-  { label: 'About Acharya Ji', href: '/about-acharya-sonu-sharma-ji/' },
-  { label: 'Blog', href: '/blog/' },
-  { label: 'Contact', href: '/contact/' },
-];
-
 export const SERVICES_DROPDOWN: NavDropdownGroup = {
   label: 'Services',
   href: '/services/',
@@ -40,7 +33,7 @@ export const LOCATIONS_DROPDOWN: NavDropdownGroup = {
 
 export const FOOTER_QUICK_LINKS: NavLinkItem[] = [
   { label: 'Home', href: '/' },
-  { label: 'About Acharya Ji', href: '/about-acharya-sonu-sharma-ji/' },
+  { label: 'About Astro Naveen Sharma', href: '/about-astro-naveen-sharma/' },
   { label: 'All Services', href: '/services/' },
   { label: 'Locations', href: '/locations/' },
   { label: 'Astrology Blog', href: '/blog/' },

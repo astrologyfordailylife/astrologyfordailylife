@@ -1,5 +1,12 @@
 import type { LocationPageData } from '@/types/location';
 
+const LANG_EN_HI = 'English and Hindi.';
+const LANG_HI_EN = 'Hindi and English.';
+const LANG_EN_HI_OR = 'Consultations are conducted in English or Hindi.';
+const LANG_EN_HI_AVAIL = 'Consultations are available in English and Hindi.';
+const SCHED_MORNING_TO_EVENING = 'Morning to evening IST appointments Monday through Saturday.';
+const SCHED_MORNING_THROUGH_EVENING = 'Morning through evening IST appointments Monday to Saturday.';
+
 export const LOCATIONS: LocationPageData[] = [
   // ========================
   // 6 INTERNATIONAL COUNTRIES
@@ -9,19 +16,19 @@ export const LOCATIONS: LocationPageData[] = [
     urlSlug: 'astrologer-in-india',
     name: 'India',
     kind: 'country',
-    seoTitle: 'Vedic Astrologer in India | Online Consultation – Acharya Sonu Sharma Ji',
+    seoTitle: 'Vedic Astrologer in India | Astro Naveen Sharma',
     seoDescription:
-      'Connect with Acharya Sonu Sharma Ji for personalised online Vedic astrology consultations across India in Hindi and English.',
+      'Connect with Astro Naveen Sharma for personalised online Vedic astrology consultations across India in Hindi and English.',
     h1: 'Online Vedic Astrology Consultation in India',
     heroEyebrow: 'ONLINE CONSULTATION ACROSS INDIA',
     intro:
-      'Individuals and families across India can consult Acharya Sonu Sharma Ji remotely for thoughtful Vedic astrology guidance on relationships, marriage compatibility, family harmony, and career decisions.',
+      'Individuals and families across India can consult Astro Naveen Sharma remotely for thoughtful Vedic astrology guidance on relationships, marriage compatibility, family harmony, and career decisions.',
     localContext:
       'Rooted in traditional Jyotish principles while sensitive to modern Indian lifestyles, online consultations allow clients from metropolitan hubs and tier-2 cities alike to speak privately from home without travel delays.',
     timezoneSummary: 'Indian Standard Time (IST, UTC+5:30)',
     schedulingNote:
       'Morning, afternoon, and evening appointment windows are coordinated Monday through Saturday in IST.',
-    languagesNote: 'Consultations are available in English and Hindi.',
+    languagesNote: LANG_EN_HI_AVAIL,
     keyFocusAreas: [
       {
         title: 'Kundli & Marriage Compatibility',
@@ -72,13 +79,13 @@ export const LOCATIONS: LocationPageData[] = [
     urlSlug: 'astrologer-in-canada',
     name: 'Canada',
     kind: 'country',
-    seoTitle: 'Vedic Astrologer in Canada | Online Consultation – Acharya Sonu Sharma Ji',
+    seoTitle: 'Vedic Astrologer in Canada | Astro Naveen Sharma',
     seoDescription:
       'Personalised online Vedic astrology consultation in Canada for Toronto, Vancouver, Brampton, Calgary, and Montreal residents.',
     h1: 'Vedic Astrology Consultation in Canada',
     heroEyebrow: 'ONLINE CONSULTATION FOR CANADA',
     intro:
-      'Explore personalised online Vedic astrology consultations with Acharya Sonu Sharma Ji. Individuals and families in Canada can connect remotely to discuss relationship, marriage, family, career, and settlement-period concerns.',
+      'Explore personalised online Vedic astrology consultations with Astro Naveen Sharma. Individuals and families in Canada can connect remotely to discuss relationship, marriage, family, career, and settlement-period concerns.',
     localContext:
       'Whether you live in the Greater Toronto Area, Vancouver, Calgary, Ottawa, or Montreal, adjusting to new career paths, long-distance family ties, and major life decisions in Canada can bring unique questions. Online sessions offer direct, private access to traditional Vedic insight without needing a local visit.',
     timezoneSummary: 'EST / CST / MST / PST (UTC-5 to UTC-8)',
@@ -120,7 +127,7 @@ export const LOCATIONS: LocationPageData[] = [
           'When you submit a booking enquiry, you select your Canadian time zone (such as EST or PST), and we offer early morning or evening slots that match comfortably.',
       },
       {
-        question: 'Does Acharya Ji have a physical office in Canada?',
+        question: 'Does Astro Naveen Sharma have a physical office in Canada?',
         answer:
           'No. All consultations for clients in Canada are conducted strictly online via private voice or video call.',
       },
@@ -132,19 +139,19 @@ export const LOCATIONS: LocationPageData[] = [
     urlSlug: 'astrologer-in-australia',
     name: 'Australia',
     kind: 'country',
-    seoTitle: 'Vedic Astrologer in Australia | Online Consultation – Acharya Sonu Sharma Ji',
+    seoTitle: 'Vedic Astrologer in Australia | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation in Australia for Sydney, Melbourne, Brisbane, Perth, and Adelaide residents.',
     h1: 'Vedic Astrology Consultation in Australia',
     heroEyebrow: 'ONLINE CONSULTATION FOR AUSTRALIA',
     intro:
-      'Connect with Acharya Sonu Sharma Ji from anywhere in Australia for confidential online Vedic astrology consultations covering love, marriage, family harmony, and professional decisions.',
+      'Connect with Astro Naveen Sharma from anywhere in Australia for confidential online Vedic astrology consultations covering love, marriage, family harmony, and professional decisions.',
     localContext:
       'Australia’s minimal time difference with India makes real-time online consultations especially convenient for clients in Sydney, Melbourne, Brisbane, Adelaide, and Perth. Discuss personal milestones in a calm, private setting.',
     timezoneSummary: 'AEST / ACST / AWST (UTC+8 to UTC+10/11)',
     schedulingNote:
       'Afternoon and evening Australian slots align naturally with daytime IST hours.',
-    languagesNote: 'Consultations are conducted in English or Hindi.',
+    languagesNote: LANG_EN_HI_OR,
     keyFocusAreas: [
       {
         title: 'Married Life & Family Peace',
@@ -192,19 +199,19 @@ export const LOCATIONS: LocationPageData[] = [
     urlSlug: 'astrologer-in-uk',
     name: 'United Kingdom',
     kind: 'country',
-    seoTitle: 'Vedic Astrologer in the UK | Online Consultation – Acharya Sonu Sharma Ji',
+    seoTitle: 'Vedic Astrologer in the UK | Astro Naveen Sharma',
     seoDescription:
       'Personalised online Vedic astrology consultation in the United Kingdom for London, Birmingham, Manchester, and Leeds.',
     h1: 'Vedic Astrology Consultation in the United Kingdom',
     heroEyebrow: 'ONLINE CONSULTATION FOR THE UK',
     intro:
-      'Individuals and families across the United Kingdom can book private online Vedic astrology consultations with Acharya Sonu Sharma Ji for guidance on relationships, marriage, family matters, and career clarity.',
+      'Individuals and families across the United Kingdom can book private online Vedic astrology consultations with Astro Naveen Sharma for guidance on relationships, marriage, family matters, and career clarity.',
     localContext:
       'From London and Birmingham to Manchester, Leeds, and Edinburgh, clients across the UK appreciate the convenience of consulting in GMT/BST hours without compromising on traditional Vedic depth.',
     timezoneSummary: 'GMT / BST (UTC+0 / UTC+1)',
     schedulingNote:
       'Morning and afternoon UK appointment windows align seamlessly with afternoon and evening IST hours.',
-    languagesNote: 'Consultations are available in English and Hindi.',
+    languagesNote: LANG_EN_HI_AVAIL,
     keyFocusAreas: [
       {
         title: 'Love & Inter-Community Marriage',
@@ -242,7 +249,7 @@ export const LOCATIONS: LocationPageData[] = [
       {
         question: 'Can I consult in English if my family prefers modern explanations?',
         answer:
-          'Yes. Acharya Ji explains traditional Jyotish concepts in clear, accessible English.',
+          'Yes. Astro Naveen Sharma explains traditional Jyotish concepts in clear, accessible English.',
       },
     ],
     published: true,
@@ -252,13 +259,13 @@ export const LOCATIONS: LocationPageData[] = [
     urlSlug: 'astrologer-in-usa',
     name: 'United States',
     kind: 'country',
-    seoTitle: 'Vedic Astrologer in the USA | Online Consultation – Acharya Sonu Sharma Ji',
+    seoTitle: 'Vedic Astrologer in the USA | Astro Naveen Sharma',
     seoDescription:
       'Confidential online Vedic astrology consultation in the United States across EST, CST, MST, and PST time zones.',
     h1: 'Vedic Astrology Consultation in the United States',
     heroEyebrow: 'ONLINE CONSULTATION FOR THE USA',
     intro:
-      'Connect remotely with Acharya Sonu Sharma Ji from anywhere in the United States for personalised Vedic astrology consultations on relationships, marriage, family harmony, and career direction.',
+      'Connect remotely with Astro Naveen Sharma from anywhere in the United States for personalised Vedic astrology consultations on relationships, marriage, family harmony, and career direction.',
     localContext:
       'Serving clients across New York, New Jersey, Texas, California, Illinois, and beyond, our online scheduling accommodates US time zones so you can speak privately before or after your workday.',
     timezoneSummary: 'EST / CST / MST / PST (UTC-5 to UTC-8)',
@@ -312,13 +319,13 @@ export const LOCATIONS: LocationPageData[] = [
     urlSlug: 'astrologer-in-new-zealand',
     name: 'New Zealand',
     kind: 'country',
-    seoTitle: 'Vedic Astrologer in New Zealand | Online Consultation – Acharya Sonu Sharma Ji',
+    seoTitle: 'Vedic Astrologer in New Zealand | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation in New Zealand for Auckland, Wellington, Christchurch, and Hamilton.',
     h1: 'Vedic Astrology Consultation in New Zealand',
     heroEyebrow: 'ONLINE CONSULTATION FOR NEW ZEALAND',
     intro:
-      'Residents across New Zealand—including Auckland, Wellington, Christchurch, and Hamilton—can connect online with Acharya Sonu Sharma Ji for private, personalised Vedic astrology consultations.',
+      'Residents across New Zealand—including Auckland, Wellington, Christchurch, and Hamilton—can connect online with Astro Naveen Sharma for private, personalised Vedic astrology consultations.',
     localContext:
       'Living in New Zealand often means balancing tranquil surroundings with distance from extended family. Online consultations bring calm, traditional Vedic perspective directly to your home at convenient NZST/NZDT hours.',
     timezoneSummary: 'NZST / NZDT (UTC+12 / UTC+13)',
@@ -362,7 +369,7 @@ export const LOCATIONS: LocationPageData[] = [
       {
         question: 'Are all sessions one-on-one and confidential?',
         answer:
-          'Yes. Every consultation is conducted privately between you and Acharya Sonu Sharma Ji.',
+          'Yes. Every consultation is conducted privately between you and Astro Naveen Sharma.',
       },
     ],
     published: true,
@@ -378,13 +385,13 @@ export const LOCATIONS: LocationPageData[] = [
     kind: 'india-location',
     parentCountryName: 'India',
     parentCountryUrlSlug: 'astrologer-in-india',
-    seoTitle: 'Vedic Astrologer in Mumbai | Online Consultation – Acharya Sonu Sharma Ji',
+    seoTitle: 'Vedic Astrologer in Mumbai | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation in Mumbai for relationships, marriage compatibility, career, and family harmony.',
     h1: 'Online Vedic Astrology Consultation in Mumbai',
     heroEyebrow: 'ONLINE CONSULTATION IN MUMBAI',
     intro:
-      'Connect with Acharya Sonu Sharma Ji for personalised astrology consultation from Mumbai. Discuss relationship, marriage, family, career, and business concerns privately from home without navigating city traffic.',
+      'Connect with Astro Naveen Sharma for personalised astrology consultation from Mumbai. Discuss relationship, marriage, family, career, and business concerns privately from home without navigating city traffic.',
     localContext:
       'In a fast-paced commercial capital like Mumbai—spanning South Mumbai, Bandra, Andheri, Powai, Thane, and Navi Mumbai—balancing demanding careers with personal relationships can be challenging. Online sessions fit cleanly into busy weekday or Saturday schedules.',
     timezoneSummary: 'IST (UTC+5:30)',
@@ -439,17 +446,17 @@ export const LOCATIONS: LocationPageData[] = [
     kind: 'india-location',
     parentCountryName: 'India',
     parentCountryUrlSlug: 'astrologer-in-india',
-    seoTitle: 'Vedic Astrologer in Delhi NCR | Online Consultation – Acharya Sonu Sharma Ji',
+    seoTitle: 'Vedic Astrologer in Delhi NCR | Astro Naveen Sharma',
     seoDescription:
-      'Online Vedic astrology consultation in Delhi NCR (New Delhi, Noida, Ghaziabad, Faridabad) with Acharya Sonu Sharma Ji.',
+      'Online Vedic astrology consultation in Delhi NCR (New Delhi, Noida, Ghaziabad, Faridabad) with Astro Naveen Sharma.',
     h1: 'Online Vedic Astrology Consultation in Delhi NCR',
     heroEyebrow: 'ONLINE CONSULTATION IN DELHI NCR',
     intro:
-      'Residents across New Delhi, Noida, Ghaziabad, and Faridabad can connect online with Acharya Sonu Sharma Ji for confidential Vedic astrology guidance on marriage, family, and career.',
+      'Residents across New Delhi, Noida, Ghaziabad, and Faridabad can connect online with Astro Naveen Sharma for confidential Vedic astrology guidance on marriage, family, and career.',
     localContext:
       'Delhi NCR brings together traditional family values and modern professional ambitions. Online consultations allow individuals and families across the National Capital Region to seek thoughtful Kundli and life guidance from the comfort of home.',
     timezoneSummary: 'IST (UTC+5:30)',
-    schedulingNote: 'Morning to evening IST appointments Monday through Saturday.',
+    schedulingNote: SCHED_MORNING_TO_EVENING,
     languagesNote: 'Available in Hindi and English.',
     keyFocusAreas: [
       {
@@ -500,18 +507,18 @@ export const LOCATIONS: LocationPageData[] = [
     kind: 'india-location',
     parentCountryName: 'India',
     parentCountryUrlSlug: 'astrologer-in-india',
-    seoTitle: 'Vedic Astrologer in Gurugram (Gurgaon) | Online Consultation',
+    seoTitle: 'Vedic Astrologer in Gurugram (Gurgaon) | Astro Naveen Sharma',
     seoDescription:
       'Confidential online Vedic astrology consultation in Gurugram (Gurgaon) for corporate professionals, couples, and families.',
     h1: 'Online Vedic Astrology Consultation in Gurugram',
     heroEyebrow: 'ONLINE CONSULTATION IN GURUGRAM',
     intro:
-      'Connect with Acharya Sonu Sharma Ji from Gurugram (Gurgaon) for private online Vedic astrology consultations tailored to modern professionals, couples, and families.',
+      'Connect with Astro Naveen Sharma from Gurugram (Gurgaon) for private online Vedic astrology consultations tailored to modern professionals, couples, and families.',
     localContext:
       'As a major corporate and technology hub, Gurugram residents often seek grounded clarity on career transitions, overseas opportunities, and maintaining relationship harmony alongside demanding schedules.',
     timezoneSummary: 'IST (UTC+5:30)',
     schedulingNote: 'Convenient weekday and Saturday IST slots.',
-    languagesNote: 'English and Hindi.',
+    languagesNote: LANG_EN_HI,
     keyFocusAreas: [
       {
         title: 'Corporate Career & Overseas Transfers',
@@ -561,18 +568,18 @@ export const LOCATIONS: LocationPageData[] = [
     kind: 'india-location',
     parentCountryName: 'India',
     parentCountryUrlSlug: 'astrologer-in-india',
-    seoTitle: 'Vedic Astrologer in Chandigarh | Online Consultation – Acharya Sonu Sharma Ji',
+    seoTitle: 'Vedic Astrologer in Chandigarh | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation in Chandigarh, Mohali, and Panchkula for marriage, family, and overseas settlement guidance.',
     h1: 'Online Vedic Astrology Consultation in Chandigarh',
     heroEyebrow: 'ONLINE CONSULTATION IN CHANDIGARH',
     intro:
-      'Individuals and families across Chandigarh, Mohali, and Panchkula can connect online with Acharya Sonu Sharma Ji for personalised Vedic astrology guidance.',
+      'Individuals and families across Chandigarh, Mohali, and Panchkula can connect online with Astro Naveen Sharma for personalised Vedic astrology guidance.',
     localContext:
       'Many families in the Chandigarh Tricity region consult regarding marriage compatibility, inter-community love marriages, family harmony, and planetary perspectives on overseas study or relocation to Canada, Australia, or the UK.',
     timezoneSummary: 'IST (UTC+5:30)',
     schedulingNote: 'Morning and evening IST slots Monday through Saturday.',
-    languagesNote: 'English and Hindi.',
+    languagesNote: LANG_EN_HI,
     keyFocusAreas: [
       {
         title: 'Foreign Study & Settlement Perspectives',
@@ -621,13 +628,13 @@ export const LOCATIONS: LocationPageData[] = [
     kind: 'india-location',
     parentCountryName: 'India',
     parentCountryUrlSlug: 'astrologer-in-india',
-    seoTitle: 'Vedic Astrologer in Chennai | Online Consultation – Acharya Sonu Sharma Ji',
+    seoTitle: 'Vedic Astrologer in Chennai | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation in Chennai for marriage compatibility, career guidance, and family harmony.',
     h1: 'Online Vedic Astrology Consultation in Chennai',
     heroEyebrow: 'ONLINE CONSULTATION IN CHENNAI',
     intro:
-      'Connect with Acharya Sonu Sharma Ji from Chennai for personalised online Vedic astrology consultations grounded in classical Jyotish principles.',
+      'Connect with Astro Naveen Sharma from Chennai for personalised online Vedic astrology consultations grounded in classical Jyotish principles.',
     localContext:
       'Chennai has a deep appreciation for traditional knowledge, classical values, and thoughtful planning. Online consultations in clear English allow residents across Adyar, Anna Nagar, Velachery, and OMR to discuss marriage, career, and family matters privately.',
     timezoneSummary: 'IST (UTC+5:30)',
@@ -664,7 +671,7 @@ export const LOCATIONS: LocationPageData[] = [
       {
         question: 'Are consultations for Chennai clients conducted in English?',
         answer:
-          'Yes. Acharya Ji conducts consultations fluently in English so every astrological insight is easy to follow.',
+          'Yes. Astro Naveen Sharma conducts consultations fluently in English so every astrological insight is easy to follow.',
       },
       {
         question: 'Can both South and North Indian chart formats be discussed?',
@@ -682,18 +689,18 @@ export const LOCATIONS: LocationPageData[] = [
     kind: 'india-location',
     parentCountryName: 'India',
     parentCountryUrlSlug: 'astrologer-in-india',
-    seoTitle: 'Vedic Astrologer in Bangalore (Bengaluru) | Online Consultation',
+    seoTitle: 'Vedic Astrologer in Bangalore (Bengaluru) | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation in Bangalore (Bengaluru) for tech professionals, couples, and families.',
     h1: 'Online Vedic Astrology Consultation in Bangalore (Bengaluru)',
     heroEyebrow: 'ONLINE CONSULTATION IN BENGALURU',
     intro:
-      'Connect online with Acharya Sonu Sharma Ji from Bangalore (Bengaluru) for confidential Vedic astrology consultations on relationships, marriage, career growth, and personal balance.',
+      'Connect online with Astro Naveen Sharma from Bangalore (Bengaluru) for confidential Vedic astrology consultations on relationships, marriage, career growth, and personal balance.',
     localContext:
       'Whether you are working in Whitefield, Koramangala, Indiranagar, or Electronic City, Bengaluru’s dynamic tech and startup culture brings frequent career pivots and inter-state relationships. Online consultations offer a calm, structured space to reflect.',
     timezoneSummary: 'IST (UTC+5:30)',
     schedulingNote: 'Flexible online IST appointments Monday through Saturday.',
-    languagesNote: 'English and Hindi.',
+    languagesNote: LANG_EN_HI,
     keyFocusAreas: [
       {
         title: 'Startup, Tech & Career Timing',
@@ -742,18 +749,18 @@ export const LOCATIONS: LocationPageData[] = [
     kind: 'india-location',
     parentCountryName: 'India',
     parentCountryUrlSlug: 'astrologer-in-india',
-    seoTitle: 'Vedic Astrologer in Hyderabad | Online Consultation – Acharya Sonu Sharma Ji',
+    seoTitle: 'Vedic Astrologer in Hyderabad | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation in Hyderabad for marriage compatibility, career decisions, and overseas timing perspectives.',
     h1: 'Online Vedic Astrology Consultation in Hyderabad',
     heroEyebrow: 'ONLINE CONSULTATION IN HYDERABAD',
     intro:
-      'Residents of Hyderabad and Secunderabad can consult Acharya Sonu Sharma Ji online for personalised Vedic astrology guidance on marriage, family harmony, career, and international plans.',
+      'Residents of Hyderabad and Secunderabad can consult Astro Naveen Sharma online for personalised Vedic astrology guidance on marriage, family harmony, career, and international plans.',
     localContext:
       'From HITEC City and Gachibowli to Jubilee Hills and Secunderabad, Hyderabad blends deep family traditions with global career aspirations. Online sessions make it easy for individuals and families to consult together.',
     timezoneSummary: 'IST (UTC+5:30)',
     schedulingNote: 'Daytime and evening IST slots available by prior appointment.',
-    languagesNote: 'English and Hindi.',
+    languagesNote: LANG_EN_HI,
     keyFocusAreas: [
       {
         title: 'Marriage & Family Alignment',
@@ -790,7 +797,7 @@ export const LOCATIONS: LocationPageData[] = [
       {
         question: 'Which languages are available for Hyderabad clients?',
         answer:
-          'Consultations are conducted in English or Hindi.',
+          LANG_EN_HI_OR,
       },
     ],
     published: true,
@@ -803,18 +810,18 @@ export const LOCATIONS: LocationPageData[] = [
     kind: 'india-location',
     parentCountryName: 'India',
     parentCountryUrlSlug: 'astrologer-in-india',
-    seoTitle: 'Vedic Astrologer in Madhya Pradesh | Online Consultation',
+    seoTitle: 'Vedic Astrologer in Madhya Pradesh | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation across Madhya Pradesh including Indore, Bhopal, Gwalior, Jabalpur, and Ujjain.',
     h1: 'Online Vedic Astrology Consultation in Madhya Pradesh',
     heroEyebrow: 'ONLINE CONSULTATION IN MADHYA PRADESH',
     intro:
-      'Individuals and families across Madhya Pradesh—including Indore, Bhopal, Jabalpur, Gwalior, and Ujjain—can connect online with Acharya Sonu Sharma Ji for authentic Vedic astrology guidance.',
+      'Individuals and families across Madhya Pradesh—including Indore, Bhopal, Jabalpur, Gwalior, and Ujjain—can connect online with Astro Naveen Sharma for authentic Vedic astrology guidance.',
     localContext:
       'Rooted in central India’s rich spiritual heritage, residents across Madhya Pradesh value clear, respectful Jyotish consultation for marriage, family harmony, business growth, and children’s education.',
     timezoneSummary: 'IST (UTC+5:30)',
-    schedulingNote: 'Morning through evening IST appointments Monday to Saturday.',
-    languagesNote: 'Hindi and English.',
+    schedulingNote: SCHED_MORNING_THROUGH_EVENING,
+    languagesNote: LANG_HI_EN,
     keyFocusAreas: [
       {
         title: 'Marriage & Family Traditions',
@@ -864,18 +871,18 @@ export const LOCATIONS: LocationPageData[] = [
     kind: 'india-location',
     parentCountryName: 'India',
     parentCountryUrlSlug: 'astrologer-in-india',
-    seoTitle: 'Vedic Astrologer in Gujarat | Online Consultation – Acharya Sonu Sharma Ji',
+    seoTitle: 'Vedic Astrologer in Gujarat | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation in Gujarat for Ahmedabad, Surat, Vadodara, and Rajkot residents.',
     h1: 'Online Vedic Astrology Consultation in Gujarat',
     heroEyebrow: 'ONLINE CONSULTATION IN GUJARAT',
     intro:
-      'Connect with Acharya Sonu Sharma Ji from anywhere in Gujarat—including Ahmedabad, Surat, Vadodara, and Rajkot—for personalised online Vedic astrology consultations.',
+      'Connect with Astro Naveen Sharma from anywhere in Gujarat—including Ahmedabad, Surat, Vadodara, and Rajkot—for personalised online Vedic astrology consultations.',
     localContext:
       'With Gujarat’s strong entrepreneurial spirit and close-knit global NRI families, clients frequently seek thoughtful perspective on business ventures, marriage compatibility, family harmony, and overseas relocation timing.',
     timezoneSummary: 'IST (UTC+5:30)',
     schedulingNote: 'Convenient IST slots coordinated Monday through Saturday.',
-    languagesNote: 'Hindi and English.',
+    languagesNote: LANG_HI_EN,
     keyFocusAreas: [
       {
         title: 'Entrepreneurship & Business Timing',
@@ -925,18 +932,18 @@ export const LOCATIONS: LocationPageData[] = [
     kind: 'india-location',
     parentCountryName: 'India',
     parentCountryUrlSlug: 'astrologer-in-india',
-    seoTitle: 'Vedic Astrologer in Chhattisgarh | Online Consultation – Acharya Sonu Sharma Ji',
+    seoTitle: 'Vedic Astrologer in Chhattisgarh | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation across Chhattisgarh including Raipur, Bhilai, Bilaspur, and Korba.',
     h1: 'Online Vedic Astrology Consultation in Chhattisgarh',
     heroEyebrow: 'ONLINE CONSULTATION IN CHHATTISGARH',
     intro:
-      'Residents across Chhattisgarh—including Raipur, Bhilai, Bilaspur, and Korba—can consult Acharya Sonu Sharma Ji online for confidential Vedic astrology guidance.',
+      'Residents across Chhattisgarh—including Raipur, Bhilai, Bilaspur, and Korba—can consult Astro Naveen Sharma online for confidential Vedic astrology guidance.',
     localContext:
       'Online consultations bring direct access to experienced Vedic guidance without needing to travel outside the state, supporting families and professionals with calm, practical clarity.',
     timezoneSummary: 'IST (UTC+5:30)',
-    schedulingNote: 'Morning to evening IST appointments Monday through Saturday.',
-    languagesNote: 'Hindi and English.',
+    schedulingNote: SCHED_MORNING_TO_EVENING,
+    languagesNote: LANG_HI_EN,
     keyFocusAreas: [
       {
         title: 'Family Peace & Relationship Harmony',

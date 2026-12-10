@@ -1,3 +1,4 @@
+import type { PageContent } from './content';
 import type { FaqItem } from './site';
 
 export type LocationKind = 'country' | 'india-location';
@@ -26,6 +27,7 @@ export interface LocationPageData {
   featuredServiceSlugs: string[];
   relatedLocationSlugs: string[];
   faqs: FaqItem[];
+  content?: PageContent;
   published: boolean;
 }
 

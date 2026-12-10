@@ -25,14 +25,20 @@ export interface TestimonialItem {
 
 export interface SiteConfig {
   brandName: string;
+  astrologerName: string;
+  brandShortName: string;
   fullTitle: string;
   tagline: string;
+  description: string;
   siteUrl: string;
   email: string;
   phoneDisplay: string;
+  phoneHref: string;
   whatsappNumber: string;
+  whatsappHref: string;
   consultationHours: string;
   isContactVerified: boolean;
+  languages: string[];
   social: {
     instagram?: string;
     facebook?: string;
@@ -40,4 +46,3 @@ export interface SiteConfig {
   };
   servedCountries: string[];
 }
-

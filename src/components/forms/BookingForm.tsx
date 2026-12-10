@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import { Calendar, CheckCircle2, ChevronLeft, ChevronRight, Loader2 } from 'lucide-react';
+import {Calendar, CircleCheckBig, ChevronLeft, ChevronRight, LoaderCircle} from 'lucide-react';
 import { SERVICES } from '@/data/services';
 import { SITE_CONFIG } from '@/data/site';
 import {
@@ -150,7 +150,7 @@ export function BookingForm({
         role="status"
         className="rounded-3xl border border-teal-deep/25 bg-white p-8 text-center editorial-shadow sm:p-10"
       >
-        <CheckCircle2
+        <CircleCheckBig
           className="mx-auto h-11 w-11 text-copper"
           aria-hidden="true"
         />
@@ -528,7 +528,7 @@ export function BookingForm({
           >
             {submitting ? (
               <>
-                <Loader2 className="h-4 w-4 animate-spin" aria-hidden="true" />
+                <LoaderCircle className="h-4 w-4 animate-spin" aria-hidden="true" />
                 <span>Submitting...</span>
               </>
             ) : (

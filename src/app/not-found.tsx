@@ -1,5 +1,26 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, Calendar } from 'lucide-react';
+
+export const metadata: Metadata = {
+  title: 'Page Not Found (404) | Astrology For Daily Life',
+  description:
+    'The page you requested could not be found. Explore Vedic astrology consultation services, location pages, or return to the Astrology For Daily Life homepage.',
+  alternates: {
+    canonical: '/404/',
+  },
+  openGraph: {
+    title: 'Page Not Found (404) | Astrology For Daily Life',
+    description:
+      'The page you requested could not be found. Explore Vedic astrology consultation services, location pages, or return to the Astrology For Daily Life homepage.',
+    url: '/404/',
+  },
+  robots: {
+    index: false,
+    follow: true,
+    googleBot: { index: false, follow: true },
+  },
+};
 
 export default function NotFound() {
   return (

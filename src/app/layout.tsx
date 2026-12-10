@@ -1,7 +1,8 @@
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import '@/styles/globals.css';
 import { SiteHeader } from '@/components/header/SiteHeader';
 import { SiteFooter } from '@/components/footer/SiteFooter';
+import { WhatsAppButton } from '@/components/ui/WhatsAppButton';
 import { JsonLd } from '@/components/seo/JsonLd';
 import { SITE_CONFIG } from '@/data/site';
 import {
@@ -9,11 +10,100 @@ import {
   createPersonSchema,
   createWebSiteSchema,
 } from '@/lib/schema';
+import { buildCanonicalUrl } from '@/lib/urls';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.siteUrl),
   title: SITE_CONFIG.fullTitle,
-  description: SITE_CONFIG.tagline,
+  description: SITE_CONFIG.description,
+  applicationName: SITE_CONFIG.brandName,
+  authors: [
+    {
+      name: SITE_CONFIG.astrologerName,
+      url: buildCanonicalUrl('/about-astro-naveen-sharma/'),
+    },
+  ],
+  creator: SITE_CONFIG.astrologerName,
+  publisher: SITE_CONFIG.brandName,
+  category: 'Astrology & Spiritual Guidance',
+  keywords: [
+    'astrology for daily life',
+    'astrology guidance',
+    'Astro Naveen Sharma',
+    'astrologer near me',
+    'online astrologer in India',
+    'NRI astrology consultation',
+    'best astrologer in India',
+    'online astrologer consultation',
+    'love problem solution',
+    'marriage problem solution',
+    'husband wife problem solution',
+    'online astrology consultation',
+    'Vedic astrologer',
+    'Kundli reading',
+    'Kundli matching',
+    'Janam Kundli',
+    'Vedic astrology consultation',
+  ],
+  formatDetection: {
+    telephone: true,
+    address: false,
+    email: false,
+  },
+  alternates: {
+    canonical: buildCanonicalUrl('/'),
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    url: buildCanonicalUrl('/'),
+    siteName: SITE_CONFIG.brandName,
+    title: SITE_CONFIG.fullTitle,
+    description: SITE_CONFIG.description,
+    images: [
+      {
+        url: `${SITE_CONFIG.siteUrl.replace(/\/+$/, '')}/images/online-vedic-astrology-consultation.svg`,
+        width: 1200,
+        height: 630,
+        alt: 'Vedic astrology consultation with Astro Naveen Sharma featuring a traditional Kundli birth chart and lit diya lamp',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: SITE_CONFIG.fullTitle,
+    description: SITE_CONFIG.description,
+    images: [
+      {
+        url: `${SITE_CONFIG.siteUrl.replace(/\/+$/, '')}/images/online-vedic-astrology-consultation.svg`,
+        alt: 'Vedic astrology consultation with Astro Naveen Sharma featuring a traditional Kundli birth chart and lit diya lamp',
+      },
+    ],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
+  },
+  icons: {
+    icon: '/icon.svg',
+    shortcut: '/icon.svg',
+    apple: '/icon.svg',
+  },
+  manifest: '/manifest.webmanifest',
+};
+
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  themeColor: '#fbf9f5',
+  colorScheme: 'light',
 };
 
 export default function RootLayout({
@@ -22,8 +112,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body className="flex min-h-screen flex-col bg-alabaster text-ink">
+        <a
+          href="#main-content"
+          className="sr-only rounded-full bg-teal-deep px-5 py-3 text-sm font-semibold text-alabaster focus:not-sr-only focus:absolute focus:top-3 focus:left-3 focus:z-[60]"
+        >
+          Skip to main content
+        </a>
         <JsonLd
           data={[
             createWebSiteSchema(),
@@ -32,10 +128,12 @@ export default function RootLayout({
           ]}
         />
         <SiteHeader />
-        <main className="flex-1">{children}</main>
+        <main id="main-content" className="flex-1">
+          {children}
+        </main>
         <SiteFooter />
+        <WhatsAppButton />
       </body>
     </html>
   );
 }
-

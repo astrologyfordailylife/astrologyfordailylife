@@ -8,10 +8,31 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: '*',
         allow: '/',
-        disallow: ['/api/', '/admin/'],
+        disallow: ['/api/', '/admin/', '/_next/'],
+      },
+      // AI search + assistant crawlers explicitly welcomed for answer-engine visibility
+      {
+        userAgent: [
+          'GPTBot',
+          'ChatGPT-User',
+          'OAI-SearchBot',
+          'ClaudeBot',
+          'Claude-User',
+          'PerplexityBot',
+          'Perplexity-User',
+          'Google-Extended',
+          'Applebot-Extended',
+          'Bingbot',
+          'DuckAssistBot',
+          'meta-externalagent',
+          'Amazonbot',
+          'YouBot',
+        ],
+        allow: '/',
+        disallow: ['/api/', '/admin/', '/_next/'],
       },
     ],
-    sitemap: `${baseUrl}/sitemap.xml`,
+    sitemap: [`${baseUrl}/sitemap.xml`],
+    host: baseUrl,
   };
 }
-

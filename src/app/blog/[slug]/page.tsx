@@ -10,6 +10,7 @@ import {
   getBlogPostBySlug,
   getRelatedBlogPosts,
 } from '@/data/blog';
+import { POST_EXPANSIONS } from '@/data/blog-post-expansions';
 import { getRelatedServices } from '@/data/services';
 import { buildPageMetadata } from '@/lib/metadata';
 import { createBlogPostingSchema, createBreadcrumbSchema } from '@/lib/schema';
@@ -37,8 +38,20 @@ export async function generateMetadata({
     path: blogUrl(post.slug),
     ogType: 'article',
     ogImage: post.coverImage,
+    ogImageAlt: post.coverAlt,
     publishedTime: post.publishedAt,
     modifiedTime: post.updatedAt ?? post.publishedAt,
+    author: post.author,
+    section: post.category,
+    keywords: [
+      post.category,
+      post.title.toLowerCase(),
+      'Vedic astrology',
+      'Astro Naveen Sharma',
+      'Kundli guidance',
+      'Jyotish Shastra',
+      'online astrology consultation',
+    ],
   });
 }
 
@@ -57,6 +70,8 @@ export default async function BlogDetailPage({
   const path = blogUrl(post.slug);
   const relatedServices = getRelatedServices(post.relatedServiceSlugs);
   const relatedPosts = getRelatedBlogPosts(post.relatedPostSlugs);
+  const extraSections = POST_EXPANSIONS[post.slug] ?? [];
+  const allSections = [...post.sections, ...extraSections];
 
   return (
     <>
@@ -70,6 +85,9 @@ export default async function BlogDetailPage({
             updatedAt: post.updatedAt,
             author: post.author,
             image: post.coverImage,
+            imageAlt: post.coverAlt,
+            section: post.category,
+            keywords: [post.category, post.title, 'Vedic astrology', 'Kundli', 'Astro Naveen Sharma', 'Jyotish Shastra'],
           }),
           createBreadcrumbSchema([
             { name: 'Home', path: '/' },
@@ -134,7 +152,7 @@ export default async function BlogDetailPage({
                 In This Article
               </p>
               <ul className="mt-3 space-y-2 text-sm">
-                {post.sections.map((section) => (
+                {allSections.map((section) => (
                   <li key={section.id}>
                     <a
                       href={`#${section.id}`}
@@ -150,17 +168,19 @@ export default async function BlogDetailPage({
 
           {/* Body Sections */}
           <div className="mt-10 space-y-10 rounded-3xl border border-border-warm bg-white p-6 sm:p-10">
-            {post.sections.map((section) => (
+            {allSections.map((section) => (
               <section key={section.id} id={section.id}>
                 <h2 className="font-display text-2xl font-semibold text-teal-deep sm:text-3xl">
                   {section.heading}
                 </h2>
                 <div className="mt-4 space-y-4 text-base leading-relaxed text-slate-sage">
-                  {section.paragraphs.map((p, idx) => (
+                  {(section.paragraphs ?? []).map((p, idx) => (
                     <p key={idx}>{p}</p>
                   ))}
                 </div>
-                {section.bulletPoints && section.bulletPoints.length > 0 && (
+                {'bulletPoints' in section &&
+                  section.bulletPoints &&
+                  section.bulletPoints.length > 0 && (
                   <ul className="mt-4 space-y-2.5 border-l-2 border-copper/50 pl-5 text-sm leading-relaxed text-ink sm:text-base">
                     {section.bulletPoints.map((bp, idx) => (
                       <li key={idx}>{bp}</li>
@@ -178,7 +198,7 @@ export default async function BlogDetailPage({
               <p className="mt-2 text-sm leading-relaxed text-alabaster/80">
                 Have questions about how these principles apply to your own
                 Janam Kundli? Request a confidential online consultation with
-                Acharya Sonu Sharma Ji.
+                Astro Naveen Sharma at Astrology For Daily Life.
               </p>
               <div className="mt-5">
                 <Link

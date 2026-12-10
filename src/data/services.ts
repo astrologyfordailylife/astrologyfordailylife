@@ -1,5 +1,80 @@
 import type { ServiceItem } from '@/types/service';
 
+export const SERVICE_CATEGORY_ARTWORK: Record<
+  ServiceItem['category'],
+  { src: string; alt: string }
+> = {
+  'Relationships & Marriage': {
+    src: '/images/vedic-relationship-compatibility-kundli.svg',
+    alt: 'Vedic birth chart compatibility diagram for relationship and marriage consultations',
+  },
+  'Family & Life': {
+    src: '/images/vedic-family-guidance-north-star.svg',
+    alt: 'North Star and home constellation artwork for family harmony and life guidance',
+  },
+  'Career & Global': {
+    src: '/images/vedic-career-dashamsha-guidance.svg',
+    alt: 'Ascending steps and Dashamsha chart illustration for career and global guidance',
+  },
+};
+
+const SERVICE_ARTWORK_BY_SLUG: Record<string, { src: string; alt: string }> = {
+  'love-problem-solution': {
+    src: '/images/vedic-love-relationship-kundli-consultation.jpg',
+    alt: 'Two traditional Vedic Kundli birth charts with red rose petals and brass diya for love problem solution and relationship compatibility',
+  },
+  'husband-wife-problem-solution': {
+    src: '/images/vedic-husband-wife-harmony-astrology.jpg',
+    alt: 'Two hammered brass chai cups, white jasmine blossoms, lit diya, and folded Kundli chart on teakwood for husband-wife harmony guidance',
+  },
+  'inter-caste-love-marriage-guidance': {
+    src: '/images/vedic-inter-caste-marriage-harmony.svg',
+    alt: 'Intertwined celestial rings and sacred lotus geometry representing inter-caste love marriage compatibility and family harmony',
+  },
+  'marriage-problem-solution': {
+    src: '/images/vedic-marriage-timing-muhurat-astrology.jpg',
+    alt: 'Sacred brass kalash, marigold flowers, and Vedic Kundli chart for marriage timing and Ashtakoota matching guidance',
+  },
+  'divorce-separation-guidance': {
+    src: '/images/vedic-separation-clarity-counsel.svg',
+    alt: 'Balanced scales and guiding star geometry representing calm divorce and separation clarity guidance',
+  },
+  'family-problem-solution': {
+    src: '/images/vedic-journal-cover.jpg',
+    alt: 'Sacred Vedic books, wooden prayer mala, and brass compass representing family harmony and domestic peace guidance',
+  },
+  'black-magic-spiritual-guidance': {
+    src: '/images/vedic-spiritual-protection-yantra.svg',
+    alt: 'Sacred geometric Sri Yantra and protective golden rings for ethical spiritual protection and peace of mind',
+  },
+  'child-family-guidance': {
+    src: '/images/vedic-child-family-blessings.svg',
+    alt: 'Radiant star and protective celestial arcs representing child birth timing and family blessings consultation',
+  },
+  'health-wellbeing-astrology-guidance': {
+    src: '/images/vedic-health-wellbeing-ayurveda-jyotish.svg',
+    alt: 'Harmonious planetary rings and central lotus symbolizing health and wellbeing planetary transit guidance',
+  },
+  'visa-pr-problem-guidance': {
+    src: '/images/nri-global-online-vedic-astrology-consultation.jpg',
+    alt: 'Laptop displaying a Vedic Kundli birth chart beside an antique globe and diya for foreign travel, visa, and PR astrology guidance',
+  },
+  'job-business-problem-solution': {
+    src: '/images/vedic-career-business-dashamsha-astrology.jpg',
+    alt: 'Gold-ink Vedic Dashamsha D-10 chart, brass compass, and fountain pen on a dark walnut desk for job and business astrology',
+  },
+};
+
+export function getServiceArtwork(service: ServiceItem): {
+  src: string;
+  alt: string;
+} {
+  return (
+    SERVICE_ARTWORK_BY_SLUG[service.slug] ??
+    SERVICE_CATEGORY_ARTWORK[service.category]
+  );
+}
+
 export const SERVICES: ServiceItem[] = [
   {
     slug: 'love-problem-solution',
@@ -7,10 +82,9 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Love Problem Solution',
     category: 'Relationships & Marriage',
     icon: 'Heart',
-    seoTitle: 'Love Problem Astrology Guidance | Acharya Sonu Sharma Ji',
+    seoTitle: 'Love Problem Astrology Guidance | Astro Naveen Sharma',
     seoDescription:
-      'Personalised online Vedic astrology consultation for love relationship misunderstandings, emotional distance, and compatibility clarity with Acharya Sonu Sharma Ji.',
-    h1: 'Love Problem Solution & Relationship Guidance',
+      'Personalised online Vedic astrology consultation for love relationship misunderstandings, emotional distance, and compatibility clarity.',
     shortSummary:
       'Thoughtful Vedic horoscope perspective for misunderstandings, emotional distance, and relationship compatibility.',
     overview:
@@ -22,7 +96,7 @@ export const SERVICES: ServiceItem[] = [
       'Understanding challenging planetary periods (Dasha) affecting harmony',
     ],
     consultationApproach:
-      'Acharya Sonu Sharma Ji examines the 5th, 7th, and 11th houses along with Venus, Moon, and active Dasha periods in both partners’ birth charts (when available) to explain emotional tendencies and timing.',
+      'Astro Naveen Sharma examines the 5th, 7th, and 11th houses along with Venus, Moon, and active Dasha periods in both partners’ birth charts (when available) to explain emotional tendencies and timing.',
     whatToExpect: [
       'A confidential, judgement-free one-on-one discussion of your relationship situation',
       'Clear explanation of compatibility dynamics without fear-based predictions',
@@ -39,7 +113,7 @@ export const SERVICES: ServiceItem[] = [
       {
         question: 'Do I need my partner’s birth details for a love consultation?',
         answer:
-          'Having both birth charts helps with compatibility analysis, but if you only have your own birth details, Acharya Ji can still review your chart and relationship timing.',
+          'Having both birth charts helps with compatibility analysis, but if you only have your own birth details, Astro Naveen Sharma can still review your chart and relationship timing.',
       },
       {
         question: 'Is my relationship discussion kept private?',
@@ -54,10 +128,9 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Husband Wife Problems',
     category: 'Relationships & Marriage',
     icon: 'Users',
-    seoTitle: 'Husband Wife Problem Solution | Acharya Sonu Sharma Ji',
+    seoTitle: 'Husband Wife Problem Solution | Astro Naveen Sharma',
     seoDescription:
       'Confidential Vedic astrology consultation for married couples navigating communication gaps, trust concerns, and household harmony.',
-    h1: 'Husband Wife Problem Solution & Married Life Guidance',
     shortSummary:
       'Calm, respectful Vedic guidance for married couples seeking better understanding, patience, and household peace.',
     overview:
@@ -69,7 +142,7 @@ export const SERVICES: ServiceItem[] = [
       'Navigating difficult transit phases such as Saturn or Rahu-Ketu periods',
     ],
     consultationApproach:
-      'By analysing the 7th house, Navamsha (D-9) chart, and Moon-Mercury communication indicators, Acharya Ji helps identify why friction arises during certain periods and how patience and mindful dialogue can be supported.',
+      'By analysing the 7th house, Navamsha (D-9) chart, and Moon-Mercury communication indicators, Astro Naveen Sharma helps identify why friction arises during certain periods and how patience and mindful dialogue can be supported.',
     whatToExpect: [
       'Balanced, respectful insights that honour both partners’ dignity',
       'Understanding of favourable and sensitive time windows in married life',
@@ -91,7 +164,7 @@ export const SERVICES: ServiceItem[] = [
       {
         question: 'Are the suggested spiritual practices difficult to follow abroad?',
         answer:
-          'No. Acharya Ji recommends simple, practical observances suitable for modern households in India and overseas.',
+          'No. Astro Naveen Sharma recommends simple, practical observances suitable for modern households in India and overseas.',
       },
     ],
   },
@@ -101,10 +174,9 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Inter-Caste Love Marriage',
     category: 'Relationships & Marriage',
     icon: 'Sparkles',
-    seoTitle: 'Inter-Caste Love Marriage Guidance | Acharya Sonu Sharma Ji',
+    seoTitle: 'Inter-Caste Love Marriage Guidance | Astro Naveen Sharma',
     seoDescription:
       'Vedic astrology consultation for couples facing family opposition or timing concerns around inter-caste or inter-community love marriage.',
-    h1: 'Inter-Caste Love Marriage Guidance',
     shortSummary:
       'Supportive astrological perspective for couples navigating family acceptance, timing, and marriage compatibility.',
     overview:
@@ -116,7 +188,7 @@ export const SERVICES: ServiceItem[] = [
       'Maintaining emotional steadiness while awaiting family consensus',
     ],
     consultationApproach:
-      'Acharya Ji reviews the 5th-7th house connection, 9th house (elders and dharma), and Ashtakoota/Navamsha compatibility to provide a clear, grounded overview of strengths and sensitivities.',
+      'Astro Naveen Sharma reviews the 5th-7th house connection, 9th house (elders and dharma), and Ashtakoota/Navamsha compatibility to provide a clear, grounded overview of strengths and sensitivities.',
     whatToExpect: [
       'Honest compatibility review beyond superficial score-matching',
       'Guidance on auspicious timing windows for family dialogue',
@@ -138,7 +210,7 @@ export const SERVICES: ServiceItem[] = [
       {
         question: 'What if our families have differing opinions on astrology?',
         answer:
-          'Acharya Ji explains chart insights in plain, respectful language so you can understand the core compatibility factors without unnecessary fear.',
+          'Astro Naveen Sharma explains chart insights in plain, respectful language so you can understand the core compatibility factors without unnecessary fear.',
       },
     ],
   },
@@ -148,10 +220,9 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Family Problems',
     category: 'Family & Life',
     icon: 'Home',
-    seoTitle: 'Family Problem Astrology Guidance | Acharya Sonu Sharma Ji',
+    seoTitle: 'Family Problem Astrology Guidance | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation for family disputes, generational misunderstandings, and restoring peace at home.',
-    h1: 'Family Problem Solution & Household Harmony',
     shortSummary:
       'Compassionate Vedic guidance for household disputes, generational gaps, and restoring calm within the family.',
     overview:
@@ -163,7 +234,7 @@ export const SERVICES: ServiceItem[] = [
       'Stress during major family transitions or shared decisions',
     ],
     consultationApproach:
-      'By reviewing the 2nd house (kutumba/family), 4th house (home peace), and Moon placements, Acharya Ji offers perspective on why tensions peak during specific transits and how calm can be cultivated.',
+      'By reviewing the 2nd house (kutumba/family), 4th house (home peace), and Moon placements, Astro Naveen Sharma offers perspective on why tensions peak during specific transits and how calm can be cultivated.',
     whatToExpect: [
       'A thoughtful, non-judgemental listening ear for complex family dynamics',
       'Clarity on planetary cycles influencing household stress',
@@ -180,7 +251,7 @@ export const SERVICES: ServiceItem[] = [
       {
         question: 'Can I ask about multiple family members in one session?',
         answer:
-          'Yes. You may share birth details for key family members when booking so Acharya Ji can review the household context.',
+          'Yes. You may share birth details for key family members when booking so Astro Naveen Sharma can review the household context.',
       },
       {
         question: 'Is this service available for NRIs living away from parents?',
@@ -195,14 +266,13 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Black Magic Concerns',
     category: 'Family & Life',
     icon: 'ShieldCheck',
-    seoTitle: 'Black Magic Concerns & Spiritual Guidance | Acharya Sonu Sharma Ji',
+    seoTitle: 'Black Magic Concerns & Spiritual Guidance | Astro Naveen Sharma',
     seoDescription:
       'Ethical, grounded Vedic spiritual guidance for individuals feeling unsettled by negative energy concerns or unexplained heaviness.',
-    h1: 'Black Magic Concerns & Spiritual Protection Guidance',
     shortSummary:
       'Grounded, ethical spiritual guidance for overcoming fear, restlessness, and concerns about negative influences.',
     overview:
-      'When multiple areas of life feel unsettled at once, some people worry about negative energy or ill-intent. Acharya Sonu Sharma Ji addresses these concerns with calm, ethical clarity—never using fear, superstition, or dramatic claims.',
+      'When multiple areas of life feel unsettled at once, some people worry about negative energy or ill-intent. Astro Naveen Sharma addresses these concerns with calm, ethical clarity—never using fear, superstition, or dramatic claims.',
     concernsAddressed: [
       'Persistent anxiety or feeling weighed down by negative surroundings',
       'Worry about envy, conflict, or unsettling experiences at home',
@@ -210,7 +280,7 @@ export const SERVICES: ServiceItem[] = [
       'Understanding challenging Rahu, Ketu, or Saturn transits calmly',
     ],
     consultationApproach:
-      'Rather than jumping to supernatural conclusions, Acharya Ji first examines your horoscope for stressful planetary periods (such as Sade Sati or Rahu-Ketu dashas) and offers uplifting, traditional Vedic spiritual practices.',
+      'Rather than jumping to supernatural conclusions, Astro Naveen Sharma first examines your horoscope for stressful planetary periods (such as Sade Sati or Rahu-Ketu dashas) and offers uplifting, traditional Vedic spiritual practices.',
     whatToExpect: [
       'Calm, rational, and reassuring conversation free from fear-mongering',
       'Clear distinction between planetary stress periods and personal wellbeing needs',
@@ -227,7 +297,7 @@ export const SERVICES: ServiceItem[] = [
       {
         question: 'Will I be asked to pay for expensive rituals?',
         answer:
-          'No. Acharya Ji believes in transparent, ethical guidance and never pressures clients into costly or fear-driven rituals.',
+          'No. Astro Naveen Sharma believes in transparent, ethical guidance and never pressures clients into costly or fear-driven rituals.',
       },
       {
         question: 'How does Vedic astrology view negative energy concerns?',
@@ -242,10 +312,9 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Visa & PR Guidance',
     category: 'Career & Global',
     icon: 'Plane',
-    seoTitle: 'Visa & PR Astrology Guidance | Acharya Sonu Sharma Ji',
+    seoTitle: 'Visa & PR Astrology Guidance | Astro Naveen Sharma',
     seoDescription:
       'Vedic astrology consultation for foreign travel, overseas relocation timing, and permanent residency reflection—presented honestly without legal claims.',
-    h1: 'Visa, PR & Foreign Settlement Astrology Guidance',
     shortSummary:
       'Vedic chart perspective on overseas relocation timing, 9th and 12th house indicators, and career transitions abroad.',
     overview:
@@ -257,14 +326,14 @@ export const SERVICES: ServiceItem[] = [
       'Balancing family expectations in India with overseas settlement plans',
     ],
     consultationApproach:
-      'Acharya Ji analyses the 4th, 9th, and 12th houses along with Rahu and Dasha transitions to discuss periods traditionally associated with travel, distance from birthplace, and adaptability.',
+      'Astro Naveen Sharma analyses the 4th, 9th, and 12th houses along with Rahu and Dasha transitions to discuss periods traditionally associated with travel, distance from birthplace, and adaptability.',
     whatToExpect: [
       'Honest astrological timing perspective on foreign travel indicators',
       'Supportive spiritual guidance for patience during lengthy administrative waits',
       'Clear explanation of chart factors without false promises',
     ],
     ethicalBoundary:
-      'Important: Vedic astrology consultation is NOT immigration, legal, or visa advice. Acharya Sonu Sharma Ji never guarantees visa approval, PR approval, or immigration outcomes. Always consult a licensed immigration lawyer or registered consultant for official applications.',
+      'Important: Vedic astrology consultation is NOT immigration, legal, or visa advice. Astro Naveen Sharma never guarantees visa approval, PR approval, or immigration outcomes. Always consult a licensed immigration lawyer or registered consultant for official applications.',
     relatedSlugs: [
       'job-business-problem-solution',
       'family-problem-solution',
@@ -289,10 +358,9 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Marriage Problems',
     category: 'Relationships & Marriage',
     icon: 'Gem',
-    seoTitle: 'Marriage Problem Solution & Compatibility | Acharya Sonu Sharma Ji',
+    seoTitle: 'Marriage Problem Solution & Compatibility | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation for marriage delays, Kundli matching, and pre-marital compatibility clarity.',
-    h1: 'Marriage Problem Solution & Compatibility Consultation',
     shortSummary:
       'Detailed Janam Kundli and Navamsha analysis for marriage delays, partner compatibility, and timing clarity.',
     overview:
@@ -304,7 +372,7 @@ export const SERVICES: ServiceItem[] = [
       'Understanding favourable planetary windows for marriage',
     ],
     consultationApproach:
-      'Acharya Ji looks closely at the 7th house, Jupiter/Venus strength, Navamsha chart, and current Mahadasha-Antardasha periods to give a balanced, modern interpretation of marriage timing and compatibility.',
+      'Astro Naveen Sharma looks closely at the 7th house, Jupiter/Venus strength, Navamsha chart, and current Mahadasha-Antardasha periods to give a balanced, modern interpretation of marriage timing and compatibility.',
     whatToExpect: [
       'Clear, demystified explanation of Kundli matching and Manglik factors',
       'Realistic timing perspectives based on planetary periods',
@@ -326,7 +394,7 @@ export const SERVICES: ServiceItem[] = [
       {
         question: 'Can you clarify Manglik Dosha fears?',
         answer:
-          'Yes. Many people worry unnecessarily about Manglik indications. Acharya Ji explains whether a placement is truly active or naturally balanced in the chart.',
+          'Yes. Many people worry unnecessarily about Manglik indications. Astro Naveen Sharma explains whether a placement is truly active or naturally balanced in the chart.',
       },
     ],
   },
@@ -336,10 +404,9 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Child & Family Concerns',
     category: 'Family & Life',
     icon: 'Baby',
-    seoTitle: 'Child & Family Astrology Guidance | Acharya Sonu Sharma Ji',
+    seoTitle: 'Child & Family Astrology Guidance | Astro Naveen Sharma',
     seoDescription:
       'Supportive Vedic astrology consultation for parents seeking perspective on family planning timing, education focus, and household harmony.',
-    h1: 'Child & Family Wellbeing Guidance',
     shortSummary:
       'Warm, supportive Vedic perspective for parents on family harmony, educational focus, and generational understanding.',
     overview:
@@ -351,7 +418,7 @@ export const SERVICES: ServiceItem[] = [
       'Creating peaceful daily spiritual habits for the family',
     ],
     consultationApproach:
-      'Acharya Ji reviews the 5th house, Jupiter, and Mercury placements to discuss temperament, learning styles, and supportive family timing in a calm, reassuring manner.',
+      'Astro Naveen Sharma reviews the 5th house, Jupiter, and Mercury placements to discuss temperament, learning styles, and supportive family timing in a calm, reassuring manner.',
     whatToExpect: [
       'Respectful, parent-friendly guidance without alarming predictions',
       'Insights into temperament and supportive communication approaches',
@@ -380,17 +447,16 @@ export const SERVICES: ServiceItem[] = [
   {
     slug: 'divorce-separation-guidance',
     title: 'Divorce & Separation Guidance',
-    shortTitle: 'Divorce & Separation Guidance',
+    shortTitle: 'Divorce & Separation Astrology',
     category: 'Relationships & Marriage',
     icon: 'Scale',
-    seoTitle: 'Divorce & Separation Astrology Guidance | Acharya Sonu Sharma Ji',
+    seoTitle: 'Divorce & Separation Astrology Guidance | Astro Naveen Sharma',
     seoDescription:
       'Sensitive, confidential Vedic astrology consultation for individuals navigating separation, marital crossroads, or post-separation clarity.',
-    h1: 'Divorce & Separation Guidance',
     shortSummary:
       'Sensitive, non-judgemental consultation for individuals navigating marital crossroads, separation, or emotional healing.',
     overview:
-      'Facing separation or divorce is one of life’s most emotionally demanding transitions. Whether you are seeking clarity during a period of estrangement or looking for steadiness as you rebuild your life, Acharya Sonu Sharma Ji offers a compassionate, confidential space.',
+      'Facing separation or divorce is one of life’s most emotionally demanding transitions. Whether you are seeking clarity during a period of estrangement or looking for steadiness as you rebuild your life, Astro Naveen Sharma offers a compassionate, confidential space.',
     concernsAddressed: [
       'Emotional uncertainty during marital separation or legal proceedings',
       'Understanding planetary periods behind sudden relationship strain',
@@ -398,7 +464,7 @@ export const SERVICES: ServiceItem[] = [
       'Reflective guidance before considering a fresh chapter in life',
     ],
     consultationApproach:
-      'With utmost sensitivity, Acharya Ji reviews the 7th, 8th, and 12th houses alongside current Dasha cycles to help you understand emotional patterns and upcoming phases of stability.',
+      'With utmost sensitivity, Astro Naveen Sharma reviews the 7th, 8th, and 12th houses alongside current Dasha cycles to help you understand emotional patterns and upcoming phases of stability.',
     whatToExpect: [
       'Deeply respectful, confidential conversation without judgement',
       'Honest perspective without false promises or emotional pressure',
@@ -430,10 +496,9 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Health & Wellbeing Guidance',
     category: 'Family & Life',
     icon: 'Sun',
-    seoTitle: 'Health & Wellbeing Astrology Guidance | Acharya Sonu Sharma Ji',
+    seoTitle: 'Health & Wellbeing Astrology Guidance | Astro Naveen Sharma',
     seoDescription:
       'Holistic Vedic astrology perspective on mental peace, stress cycles, and lifestyle balance—complementing professional healthcare.',
-    h1: 'Health & Wellbeing Astrology Guidance',
     shortSummary:
       'Reflective Vedic perspective on stress cycles, inner balance, and mindful daily routines alongside medical care.',
     overview:
@@ -445,7 +510,7 @@ export const SERVICES: ServiceItem[] = [
       'Aligning daily habits with calmer, more grounded routines',
     ],
     consultationApproach:
-      'Acharya Ji examines the Ascendant, Moon strength, and planetary transits to highlight periods where rest, mindfulness, and steady routines are especially beneficial.',
+      'Astro Naveen Sharma examines the Ascendant, Moon strength, and planetary transits to highlight periods where rest, mindfulness, and steady routines are especially beneficial.',
     whatToExpect: [
       'Calm discussion focused on holistic wellbeing and peace of mind',
       'Simple lifestyle and spiritual mindfulness suggestions',
@@ -477,10 +542,9 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Job & Business Guidance',
     category: 'Career & Global',
     icon: 'Briefcase',
-    seoTitle: 'Job & Business Astrology Guidance | Acharya Sonu Sharma Ji',
+    seoTitle: 'Job & Business Astrology Guidance | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation for career crossroads, workplace stability, and business timing clarity.',
-    h1: 'Job & Business Problem Solution',
     shortSummary:
       'Strategic Vedic chart insight for career transitions, workplace stability, and entrepreneurial timing.',
     overview:
@@ -492,7 +556,7 @@ export const SERVICES: ServiceItem[] = [
       'Understanding partnership compatibility in business ventures',
     ],
     consultationApproach:
-      'Acharya Ji analyses the Dashamsha (D-10) career chart, 10th house lord, and Saturn/Mercury/Jupiter transits to discuss favourable phases for effort, skill-building, and measured decisions.',
+      'Astro Naveen Sharma analyses the Dashamsha (D-10) career chart, 10th house lord, and Saturn/Mercury/Jupiter transits to discuss favourable phases for effort, skill-building, and measured decisions.',
     whatToExpect: [
       'Structured review of your career and business planetary indicators',
       'Clarity on timing windows for new initiatives or patience',
@@ -509,7 +573,7 @@ export const SERVICES: ServiceItem[] = [
       {
         question: 'Can this consultation help me choose between two career paths?',
         answer:
-          'Acharya Ji can highlight natural strengths and planetary alignments in your chart to complement your own skills and professional research.',
+          'Astro Naveen Sharma can highlight natural strengths and planetary alignments in your chart to complement your own skills and professional research.',
       },
       {
         question: 'Do you give stock market or investment tips?',

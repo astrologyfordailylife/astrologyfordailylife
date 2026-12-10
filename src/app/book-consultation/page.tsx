@@ -1,15 +1,33 @@
+import Image from 'next/image';
 import { Lock, ShieldCheck } from 'lucide-react';
 import { BookingForm } from '@/components/forms/BookingForm';
+import { FaqAccordion } from '@/components/ui/FaqAccordion';
 import { Breadcrumbs } from '@/components/seo/Breadcrumbs';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { BOOKING_FAQS, BOOKING_SECTIONS } from '@/data/booking-content';
 import { buildPageMetadata } from '@/lib/metadata';
-import { createBreadcrumbSchema } from '@/lib/schema';
+import {
+  createBreadcrumbSchema,
+  createFaqSchema,
+  createHowToConsultationSchema,
+  createWebPageSchema,
+} from '@/lib/schema';
 
 export const metadata = buildPageMetadata({
-  title: 'Book Online Astrology Consultation | Acharya Sonu Sharma Ji',
+  title: 'Book an Online Astrology Consultation',
   description:
-    'Request a private online Vedic astrology consultation with Acharya Sonu Sharma Ji. Select your service, country, time zone, and preferred date.',
+    'Request a private online astrology consultation with Astro Naveen Sharma. Select your service, country, time zone, and preferred date in five quick steps.',
   path: '/book-consultation/',
+  keywords: [
+    'book astrology consultation',
+    'online astrologer appointment',
+    'private Kundli reading booking',
+    'Vedic astrology session booking',
+    'WhatsApp astrology consultation',
+    'online Jyotish appointment India NRI',
+  ],
+  ogImage: '/images/booking-private-online-consultation.jpg',
+  ogImageAlt: 'Linen-bound appointment journal, brass fountain pen, sandalwood mala, lit diya, and tea cup for booking an online astrology consultation',
 });
 
 export default async function BookConsultationPage({
@@ -22,10 +40,23 @@ export default async function BookConsultationPage({
   return (
     <>
       <JsonLd
-        data={createBreadcrumbSchema([
-          { name: 'Home', path: '/' },
-          { name: 'Book Consultation', path: '/book-consultation/' },
-        ])}
+        data={[
+          createWebPageSchema({
+            title: 'Book an Online Astrology Consultation',
+            description:
+              'Request a private online astrology consultation with Astro Naveen Sharma. Select your service, country, time zone, and preferred date in five quick steps.',
+            path: '/book-consultation/',
+            image: '/images/booking-private-online-consultation.jpg',
+            about: 'Online Vedic Astrology Appointment Booking',
+            speakableSelectors: ['h1', 'h2'],
+          }),
+          createHowToConsultationSchema(),
+          createBreadcrumbSchema([
+            { name: 'Home', path: '/' },
+            { name: 'Book Consultation', path: '/book-consultation/' },
+          ]),
+          createFaqSchema(BOOKING_FAQS),
+        ]}
       />
 
       <section className="bg-alabaster py-12 lg:py-18">
@@ -37,18 +68,30 @@ export default async function BookConsultationPage({
             ]}
           />
 
-          <div className="mb-10">
-            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-copper">
-              Appointment Enquiry
-            </p>
-            <h1 className="mt-3 font-display text-4xl font-semibold text-teal-deep sm:text-5xl">
-              Book a Private Online Consultation
-            </h1>
-            <p className="mt-4 text-base leading-relaxed text-slate-sage">
-              Complete the five quick steps below to request a one-on-one
-              session with Acharya Sonu Sharma Ji. Our coordinator will confirm
-              your exact slot via email or WhatsApp.
-            </p>
+          <div className="mb-8 grid items-center gap-8 lg:grid-cols-12">
+            <div className="lg:col-span-7">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-copper">
+                Appointment Enquiry
+              </p>
+              <h1 className="mt-3 font-display text-4xl font-semibold text-teal-deep sm:text-5xl">
+                Book a Private Online Consultation
+              </h1>
+              <p className="mt-4 text-base leading-relaxed text-slate-sage">
+                Complete the five quick steps below to request a one-on-one
+                session with Astro Naveen Sharma. Our coordinator will confirm
+                your exact slot via email or WhatsApp.
+              </p>
+            </div>
+            <div className="relative aspect-[16/9] overflow-hidden rounded-2xl border border-border-warm bg-white editorial-shadow lg:col-span-5">
+              <Image
+                src="/images/booking-private-online-consultation.jpg"
+                alt="Peaceful desk with open appointment journal, brass fountain pen, sandalwood mala, and lit diya for private online astrology booking"
+                fill
+                priority
+                sizes="(max-width: 1024px) 100vw, 40vw"
+                className="object-cover"
+              />
+            </div>
           </div>
 
           <BookingForm
@@ -72,6 +115,52 @@ export default async function BookConsultationPage({
               </p>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section id="booking-guide" className="border-t border-border-warm bg-white py-14 lg:py-20">
+        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-copper">
+              Booking Guide
+            </p>
+            <h2 className="mt-2 font-display text-3xl font-semibold text-teal-deep sm:text-4xl">
+              Everything to Know Before You Confirm a Slot
+            </h2>
+            <p className="mt-3 text-sm leading-relaxed text-slate-sage sm:text-base">
+              How each step works, why birth details matter, how time zones are
+              handled, what the fee covers and how to prepare for the call.
+            </p>
+          </div>
+
+          <div className="mt-12 grid gap-x-12 gap-y-10 lg:grid-cols-2">
+            {BOOKING_SECTIONS.map((section) => (
+              <article key={section.id} id={section.id} className="scroll-mt-28">
+                <h3 className="font-display text-2xl font-semibold leading-snug text-teal-deep sm:text-[1.7rem]">
+                  {section.heading}
+                </h3>
+                <div className="mt-3 space-y-3.5 text-sm leading-relaxed text-slate-sage sm:text-[15px]">
+                  {(section.paragraphs ?? []).map((paragraph, index) => (
+                    <p key={index}>{paragraph}</p>
+                  ))}
+                </div>
+              </article>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-border-warm bg-alabaster py-14 lg:py-20">
+        <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
+          <div className="mb-8 text-center">
+            <p className="text-xs font-semibold uppercase tracking-[0.2em] text-copper">
+              Booking Questions
+            </p>
+            <h2 className="mt-2 font-display text-3xl font-semibold text-teal-deep sm:text-4xl">
+              Payments, Timing and Preparation
+            </h2>
+          </div>
+          <FaqAccordion faqs={BOOKING_FAQS} />
         </div>
       </section>
     </>
