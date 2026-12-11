@@ -27,7 +27,7 @@ export const CONTACT_SECTIONS: ContentSection[] = [
     heading: 'Writing From Outside India',
     paragraphs: [
       "Clients in Canada, Australia, the United Kingdom, the United States and New Zealand are welcome to use the same form. The only difference is the scheduling note. Please give the city you will be in on the day of the appointment, and mention daylight saving if it applies in your region that week.",
-      "Response times are quoted in Indian Standard Time, which is UTC+5:30. A reply sent at 10:00 AM IST reaches a client in London in the early morning and a client in Toronto in the previous night. If you write late in your own evening, expect a reply the following day rather than an immediate one.",
+      "Enquiries can be sent at any time. Replies may not be immediate, so include your city and time zone; the appointment time will be confirmed in both IST and your local time.",
       "Language is not a barrier. Write in English or Hindi, or mix the two. Many international clients write in English but prefer the session in Hindi, or the reverse. Mention your preference in the message so the slot is scheduled appropriately.",
       "If you are travelling and your time zone will change before the session, say so. A slot confirmed for one city and taken in another is the most common avoidable scheduling error in this practice.",
     ],
@@ -38,7 +38,7 @@ export const CONTACT_SECTIONS: ContentSection[] = [
     paragraphs: [
       "Use the form on this page for a first enquiry. It keeps your details in one place, prompts you for the information that matters, and gives the coordinator a clear record. It is also the most private option, because nothing is visible to anyone else.",
       "Use email if you need to attach something small, such as a screenshot of birth details, or if you want a written record of the conversation. Keep attachments minimal and avoid sending identity documents.",
-      "Use the phone number if you need to speak to a person about scheduling rather than about the reading itself. Calls are answered during consultation hours, and if the line is busy a message is usually returned the same day.",
+      "Use the phone number or WhatsApp for scheduling questions. Enquiries are welcome 24/7; if nobody is available to reply immediately, leave a message and the coordinator will follow up.",
       "WhatsApp is convenient for short scheduling messages and is often the fastest route for international clients. It is not the right channel for a detailed personal history. Long, intimate messages sent by WhatsApp are harder to protect and easier to misread. Save the detail for the session.",
       "Whichever channel you use, be cautious of anyone claiming to represent this practice and asking for payment to a personal account, a QR code or a wallet. Payment instructions are shared only after a slot and fee are confirmed in writing.",
     ],
@@ -86,9 +86,9 @@ export const CONTACT_SECTIONS: ContentSection[] = [
   },
   {
     id: 'response-times',
-    heading: 'Response Times, Holidays and Time Differences',
+    heading: 'Reply Expectations and Time Differences',
     paragraphs: [
-      "The practice operates from India and observes Indian Standard Time. Replies usually arrive within one working day, Monday to Saturday. Sundays are reserved for scheduled consultations rather than new enquiries.",
+      "Online enquiries can be sent at any time. Most receive a reply within one working day. Appointment options are coordinated in Indian Standard Time and confirmed in your local time zone before payment.",
       "During major festivals, the reply may take an extra day. This is noted on the site when it applies. If your question is urgent, say so in the first line and the coordinator will prioritise scheduling, though the reading itself cannot be rushed.",
       "International clients should expect replies at odd hours relative to their own day. A message sent from Toronto on Monday evening may be answered early Tuesday India time, which is late Monday night in Toronto. This is normal and not a sign that the enquiry has been missed.",
       "If you have not received a reply within two working days, check your spam folder first, then send a short follow-up. Email filters occasionally treat form submissions as promotional mail.",
@@ -196,5 +196,15 @@ export const CONTACT_FAQS: FaqItem[] = [
     question: 'Do you offer consultations in Hindi?',
     answer:
       'Yes. Sessions are available in English and Hindi, and you are welcome to mix the two. Mention your preference in the enquiry so the slot is scheduled with the right language.',
+  },
+  {
+    question: 'Does sending the contact form reserve an appointment?',
+    answer:
+      'No. The form sends an enquiry only; it does not reserve a time or collect payment. The coordinator will share the fee and available appointment options, and the session is confirmed only after you accept a slot.',
+  },
+  {
+    question: 'What information should I send in my first message?',
+    answer:
+      'Briefly describe the topic, the city or time zone you will be in, and your preferred language. You may include birth date, time, and place if you are comfortable, but never send identity documents, payment-card details, or medical reports through the form.',
   },
 ];

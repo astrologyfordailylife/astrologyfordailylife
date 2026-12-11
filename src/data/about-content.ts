@@ -51,7 +51,7 @@ export const ABOUT_SECTIONS: ContentSection[] = [
     heading: 'Working With Clients Across India and Abroad',
     paragraphs: [
       "Roughly half the client list is in India, and the other half is spread across Canada, Australia, the UK, the USA and New Zealand. The questions differ in interesting ways. Indian clients often ask about family expectations, caste and community acceptance, and property within a joint family. Clients in Canada and Australia ask about permanent residency timelines, credential recognition, the pressure to return home, and marriages that were arranged across two countries.",
-      "Scheduling is built around those differences. Sessions are offered in IST, and international slots are arranged in the client's local evening or weekend where possible, so a consultation in Toronto or Melbourne does not require a 3 AM call. The booking form asks for your city and time zone so the coordinator can propose realistic slots rather than a single fixed time.",
+      "Consultation requests are accepted 24/7. Appointment times are coordinated in IST and confirmed in your local time zone, so clients in Toronto, Melbourne and elsewhere can request a time that suits their schedule. The booking form asks for your city and time zone to make scheduling clear.",
       "Language is handled simply. Sessions are available in English and Hindi, and clients are welcome to mix the two. If you think more clearly in Hindi but want the written follow-up in English, say so. The point is comprehension, not formality.",
       "For clients outside India, there is also the matter of credibility. It is reasonable to ask how a consultation works across borders, what happens if the connection drops, and how payment is handled. Those questions are answered directly before booking. A short first session is available for anyone who wants to test the fit before committing to a longer reading.",
     ],
@@ -149,5 +149,20 @@ export const ABOUT_FAQS: FaqItem[] = [
     question: 'What if I do not know my exact birth time?',
     answer:
       'Tell the coordinator before booking. Many readings can proceed from the date and place alone, with the ascendant treated as uncertain and the Moon-based Dasha used as the anchor. In some cases a birth-time rectification discussion is the better first step. Never invent a time to complete a form.',
+  },
+  {
+    question: 'Which Vedic astrology methods are used in a consultation?',
+    answer:
+      'The reading starts with the Janam Kundli and the question you bring. Navamsha (D-9), Dashamsha (D-10), and Vimshottari Dasha periods are considered when they are relevant to the topic and the accuracy of the birth details supports that level of analysis.',
+  },
+  {
+    question: 'Do I have to purchase gemstones or rituals after a reading?',
+    answer:
+      'No. The practice does not sell gemstones, yantras, or paid rituals, and a consultation is not conditional on buying a product. Any optional spiritual practices are discussed for reflection and are not presented as guaranteed fixes.',
+  },
+  {
+    question: 'Can I choose Hindi or English for my appointment?',
+    answer:
+      'Yes. Consultations are available in Hindi and English, and you may mix the two if that is more comfortable. Mention your preference when you enquire so the appointment can be arranged accordingly.',
   },
 ];

@@ -41,6 +41,21 @@ export const HOMEPAGE_FAQS: FaqItem[] = [
     answer:
       'No. Astrology consultations from Astro Naveen Sharma offer traditional spiritual and belief-based guidance for personal reflection and clarity. They do not replace licensed medical care, legal counsel, financial advisory, or official immigration services.',
   },
+  {
+    question: 'How long does a first online astrology consultation usually take?',
+    answer:
+      'A first session commonly takes about 45 to 75 minutes, depending on the question and whether one or more charts need discussion. The coordinator confirms the expected session length with the fee and available appointment options before you book.',
+  },
+  {
+    question: 'Can an astrologer predict an exact date for marriage, a job, or a move?',
+    answer:
+      'A chart can be used to discuss broader timing periods and the factors influencing a decision, but it cannot guarantee an exact event date or outcome. Decisions, other people, and institutions remain outside anyone’s control.',
+  },
+  {
+    question: 'Is it free to ask about a consultation before booking?',
+    answer:
+      'Yes. A short WhatsApp or contact-form enquiry about the process, fees, or scheduling is free. A personalised chart reading requires a booked consultation, and you are not pressured to book after making an enquiry.',
+  },
 ];
 
 export interface AeoQuickAnswer {

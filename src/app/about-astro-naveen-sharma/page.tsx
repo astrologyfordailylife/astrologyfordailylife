@@ -1,4 +1,4 @@
-import Image from 'next/image';
+﻿import Image from 'next/image';
 import Link from 'next/link';
 import {ArrowRight, Calendar, CircleCheckBig, Compass, Globe2, Lock, ShieldCheck} from 'lucide-react';
 import { Breadcrumbs } from '@/components/seo/Breadcrumbs';
@@ -31,8 +31,8 @@ export const metadata = buildPageMetadata({
     'NRI Vedic astrologer',
     'ethical spiritual consultant',
   ],
-  ogImage: '/images/astro-naveen-sharma-portrait.jpg',
-  ogImageAlt: 'Portrait of Astro Naveen Sharma, senior Indian Vedic astrologer and spiritual consultant',
+  ogImage: '/images/vedic-astrologer-naveen-sharma-portrait.webp',
+  ogImageAlt: 'Astro Naveen Sharma Vedic astrologer and spiritual consultant offering private online Jyotish consultations',
 });
 
 export default function AboutPage() {
@@ -51,7 +51,7 @@ export default function AboutPage() {
             description:
               'Meet Astro Naveen Sharma, the Vedic astrologer behind Astrology For Daily Life: consultation approach, love and marriage expertise, ethics and worldwide availability.',
             path: '/about-astro-naveen-sharma/',
-            image: '/images/astro-naveen-sharma-portrait.jpg',
+            image: '/images/vedic-astrologer-naveen-sharma-portrait.webp',
             about: 'Astro Naveen Sharma Vedic Astrologer Profile',
             speakableSelectors: ['h1', 'h2'],
           }),
@@ -95,7 +95,7 @@ export default function AboutPage() {
               <div className="mt-8 flex flex-wrap gap-4">
                 <Link
                   href="/book-consultation/"
-                  className="inline-flex items-center gap-2 rounded-full bg-copper px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-copper-hover"
+                  className="primary-cta inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold"
                 >
                   <Calendar className="h-4 w-4" aria-hidden="true" />
                   <span>Book a Consultation</span>
@@ -114,12 +114,12 @@ export default function AboutPage() {
               <div className="overflow-hidden rounded-3xl border border-border-warm bg-white p-4 text-center editorial-shadow">
                 <div className="relative aspect-[3/4] w-full overflow-hidden rounded-2xl border border-bronze/30">
                   <Image
-                    src="/images/astro-naveen-sharma-portrait.jpg"
-                    alt="Portrait of Astro Naveen Sharma, senior Indian Vedic astrologer and spiritual consultant"
+                    src="/images/vedic-astrologer-naveen-sharma-portrait.webp"
+                    alt="Astro Naveen Sharma Vedic astrologer and spiritual consultant offering private online Jyotish consultations"
                     fill
                     priority
                     sizes="(max-width: 1024px) 100vw, 40vw"
-                    className="object-cover"
+                    className="object-contain"
                   />
                 </div>
                 <div className="px-4 pt-5 pb-3">
@@ -233,7 +233,9 @@ export default function AboutPage() {
               About Working With Astro Naveen Sharma
             </h2>
           </div>
-          <FaqAccordion faqs={ABOUT_FAQS} />
+          <div id="page-faqs">
+            <FaqAccordion faqs={ABOUT_FAQS} />
+          </div>
         </div>
       </section>
 
@@ -281,4 +283,10 @@ export default function AboutPage() {
     </>
   );
 }
+
+
+
+
+
+
 

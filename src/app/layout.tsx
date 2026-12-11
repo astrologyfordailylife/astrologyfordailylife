@@ -92,9 +92,9 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: '/icon.svg',
-    shortcut: '/icon.svg',
-    apple: '/icon.svg',
+    icon: '/images/Astro Naveen Sharma Vedic Emblem.webp',
+    shortcut: '/images/Astro Naveen Sharma Vedic Emblem.webp',
+    apple: '/images/Astro Naveen Sharma Vedic Emblem.webp',
   },
   manifest: '/manifest.webmanifest',
 };
@@ -102,7 +102,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = {
   width: 'device-width',
   initialScale: 1,
-  themeColor: '#fbf9f5',
+  themeColor: '#a23c04',
   colorScheme: 'light',
 };
 

@@ -18,7 +18,11 @@ export interface ServiceItem {
   slug: string;
   title: string;
   shortTitle: string;
-  category: 'Relationships & Marriage' | 'Family & Life' | 'Career & Global';
+  category:
+    | 'Relationships & Marriage'
+    | 'Family & Life'
+    | 'Career & Global'
+    | 'Kundli & Spiritual Guidance';
   icon: ServiceIconName;
   seoTitle: string;
   seoDescription: string;

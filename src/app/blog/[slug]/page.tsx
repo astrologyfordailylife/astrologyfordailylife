@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import { ArrowRight, Calendar, Clock, User } from 'lucide-react';
 import { Breadcrumbs } from '@/components/seo/Breadcrumbs';
 import { JsonLd } from '@/components/seo/JsonLd';
+import { FaqAccordion } from '@/components/ui/FaqAccordion';
 import {
   BLOG_POSTS,
   getBlogPostBySlug,
@@ -13,7 +14,11 @@ import {
 import { POST_EXPANSIONS } from '@/data/blog-post-expansions';
 import { getRelatedServices } from '@/data/services';
 import { buildPageMetadata } from '@/lib/metadata';
-import { createBlogPostingSchema, createBreadcrumbSchema } from '@/lib/schema';
+import {
+  createBlogPostingSchema,
+  createBreadcrumbSchema,
+  createFaqSchema,
+} from '@/lib/schema';
 import { blogUrl, serviceUrl } from '@/lib/urls';
 import { formatDate } from '@/lib/utils';
 
@@ -94,6 +99,7 @@ export default async function BlogDetailPage({
             { name: 'Blog', path: '/blog/' },
             { name: post.title, path },
           ]),
+          createFaqSchema(post.faqs),
         ]}
       />
 
@@ -138,7 +144,7 @@ export default async function BlogDetailPage({
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 896px"
-              className="object-cover"
+              className="object-contain"
             />
           </div>
 
@@ -203,7 +209,7 @@ export default async function BlogDetailPage({
               <div className="mt-5">
                 <Link
                   href="/book-consultation/"
-                  className="inline-flex items-center gap-2 rounded-full bg-copper px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-copper-hover"
+                  className="primary-cta inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold"
                 >
                   <span>Book a Private Consultation</span>
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -211,6 +217,23 @@ export default async function BlogDetailPage({
               </div>
             </div>
           </div>
+
+          <section
+            id="page-faqs"
+            className="mt-12 rounded-3xl border border-border-warm bg-white p-6 sm:p-10"
+          >
+            <div className="mx-auto max-w-2xl text-center">
+              <p className="text-xs font-semibold uppercase tracking-[0.18em] text-copper">
+                Topic FAQs
+              </p>
+              <h2 className="mt-2 font-display text-2xl font-semibold text-teal-deep sm:text-3xl">
+                Questions about {post.title}
+              </h2>
+            </div>
+            <div className="mt-6">
+              <FaqAccordion faqs={post.faqs} />
+            </div>
+          </section>
 
           {/* Related Services & Articles */}
           <div className="mt-12 grid gap-8 md:grid-cols-2">

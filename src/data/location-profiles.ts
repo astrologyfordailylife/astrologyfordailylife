@@ -1,5 +1,8 @@
 import type { LocationSectionProfile } from '@/data/location-sections';
 
+const SCHEDULING_24_7 =
+  'Consultation enquiries are welcome 24/7. Appointment options are coordinated in your local time zone and confirmed in writing before booking.';
+
 /**
  * Hand-written, location-specific body copy.
  * Keyed by LocationPageData.urlSlug.
@@ -16,8 +19,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'The questions from India cluster around marriage timing and Kundli Milan, inter-caste and inter-religion love marriages, husband-wife friction in joint families, delays in a child, career shifts after a layoff, and property or ancestral matters that involve siblings. Visa and overseas settlement questions are also common, though they usually begin as a family question before they become a personal one.',
     readingFocus:
       'Family astrology runs deeper here than in most markets. The 4th house matters as much as the 7th in a marriage reading, because the marriage is often lived with parents nearby. Mangal Dosha, Kaal Sarp Dosha and Sade Sati come up constantly, and a large part of the session is spent restoring proportion to those labels rather than repeating them.',
-    scheduling:
-      'India uses one time zone (IST, UTC+5:30), so scheduling is simple. Most Indian clients choose a weekday evening after 7 PM or a Saturday slot, and festival days are usually avoided unless the question is festival-related. The confirmation states the slot in IST without conversion.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'A pressure worth naming: relatives often arrive at a reading with a verdict already prepared. A consultation is a private conversation between the astrologer and the person whose chart is being read, and family members are not briefed on what was discussed. That boundary is stated at the start and kept.',
     closing:
@@ -31,8 +33,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'The recurring questions from Canada are PR and immigration timing, marriage proposals that involve families in two countries, long-distance or arranged marriages, career and workplace shifts, and the strain of supporting ageing parents from abroad. A significant number arrive after a relationship has become a decision rather than a difficulty.',
     readingFocus:
       'For NRIs the reading leans on the 9th, 12th and 4th houses alongside the 7th, because migration, foreign residence and ties to the birthplace are chart matters in their own right. The Dasha timeline is often examined specifically for windows that suit travel, filing dates or a wedding that must fit around leave from work.',
-    scheduling:
-      'Canada spans six time zones from Newfoundland to British Columbia. Slots are offered in your local zone, and the confirmation shows both your time and IST. Evenings on the west coast fall in the Indian morning, which is why early-IST slots are kept open for Canadian clients.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'A quiet pattern: many Canadian clients have already had a reading in India, usually arranged by a parent, and have never had one they asked for themselves. The questions in those two readings are rarely the same, and it is worth saying so at the start.',
     closing:
@@ -46,8 +47,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'Questions from Australia tend to be concrete and time-bound: student visa and PR pathways, a job offer that expires, a marriage proposal where one partner is in Australia and the other in India, homesickness that has become a relationship problem, and whether to settle here or return. Family conflict questions usually involve parents who have never visited.',
     readingFocus:
       'The 12th house and 9th house readings matter as much as the 7th for this group, since residence abroad and its emotional cost are central. The session also spends real time on the Saturn periods that often coincide with the first difficult years after migration, because those years get misread as a sign that the move was wrong.',
-    scheduling:
-      'Australia runs from UTC+8 in Perth to UTC+11 in the east, with daylight saving changes that do not always line up with other countries. Slots are confirmed in your local time and IST together. Mornings in India are often evening in Australia, so the early slots are frequently the most convenient.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'One thing worth saying plainly: distance from family does not remove family expectations, it only slows the conversation. Several sessions a month are essentially about how to have a difficult conversation with a parent across a nine-hour gap.',
     closing:
@@ -61,8 +61,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'Questions from the UK include marriage timing across two cultures, inter-caste and inter-faith relationships, family expectations after a divorce, career questions in a tighter job market, and the perennial question of whether to remain in the UK or move back. A steady share involve children of immigrants negotiating with parents.',
     readingFocus:
       'For second-generation clients the session often works on identity as much as prediction: which parts of the family chart are actually being lived, and which are being carried out of duty. The 4th house and Moon sign carry disproportionate weight in those conversations, and the Dasha timeline is used to distinguish a temporary family crisis from a long pattern.',
-    scheduling:
-      'The UK runs on GMT in winter and BST in summer, so slots shift by an hour twice a year. The confirmation always states your local time explicitly. Early-morning IST slots are popular with UK clients because they land in the previous evening in Britain.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'Privacy is often a bigger concern in the UK than in India, particularly for clients who know relatives in the same community. Sessions are private by default, nothing is shared with family, and clients are welcome to use a first name only.',
     closing:
@@ -76,8 +75,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'The most common US questions are visa and green-card timing, job changes and layoffs, arranged marriage introductions coordinated across continents, relationship conflicts intensified by distance, and decisions about ageing parents who may or may not move to the US. Business owners ask about partnerships and about the timing of a launch or exit.',
     readingFocus:
       'The reading frequently separates a career question from a family one that has been dressed up as career. A client saying “should I take this job” may really be asking whether they can afford a wedding. The 2nd, 6th, 7th and 10th houses are examined together in those cases, and the Navamsha is used to check whether the career promise is durable or just a good transit.',
-    scheduling:
-      'The US spans four mainland time zones plus Alaska and Hawaii. Slots are offered in your local time with the IST equivalent shown. Late-evening IST slots correspond to US mornings, and early-morning IST slots to US evenings.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'Many US clients are paying for a reading themselves for the first time and have no family involvement at all. That freedom often produces more honest questions, and also more uncertainty about what to ask. Vague questions are fine at the start, and part of the session is spent sharpening them.',
     closing:
@@ -91,8 +89,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'Questions from New Zealand commonly involve residence and work visa timing, a marriage proposal with one partner offshore, career isolation after migrating, children’s schooling and family decisions, and loneliness that has started to affect a relationship. Distance from relatives is a factor in almost every case.',
     readingFocus:
       'The reading gives real attention to the 4th house (home, roots, emotional base) and the 12th (foreign residence, loss, inner life), since clients here have usually made a decision that changed both. Saturn and Rahu periods are examined closely because they often govern the first hard years of settlement, and clients benefit from hearing that those years are a phase with a shape rather than proof of a mistake.',
-    scheduling:
-      'New Zealand runs UTC+12 and UTC+13 in daylight saving, which makes it among the first places to see the new day. Slots are confirmed in your local time and IST. Late afternoon IST often suits New Zealand evenings.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'Because the community is small, discretion matters more here than in larger diaspora centres. Clients sometimes prefer not to name their city in the booking form, which is entirely acceptable and does not affect the chart.',
     closing:
@@ -106,8 +103,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'Marriage timing is the single most common question, usually with a family deadline attached. Others include government exam and job selection results, court cases and property disputes, husband-wife conflict in a joint family, delayed conception, and decisions about moving abroad. Navigation of in-laws and household politics comes up constantly.',
     readingFocus:
       'In NCR readings the 10th and 6th houses often get as much attention as the 7th, because career and competition are tightly bound to marriage decisions. The session usually distinguishes between a family’s preferred timeline and the chart’s, and names the gap honestly rather than smoothing it over.',
-    scheduling:
-      'Delhi runs on IST with no daylight saving. Weekday evenings and Saturday slots fill fastest. Clients working corporate hours often prefer a 9 PM slot, and festival weeks are usually avoided for anything other than festival-specific questions.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'A common pressure: a reading requested by a parent on behalf of an adult child, with the child not present. That is declined politely, because a chart read without the person’s participation tends to produce advice nobody can use.',
     closing:
@@ -121,8 +117,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'Career and salary questions, job changes and layoffs, marriage timing squeezed between work and family, husband-wife friction caused by schedules rather than by any dramatic event, and questions about moving abroad or settling in India. Couples often ask about a child’s timing alongside a promotion.',
     readingFocus:
       'The reading often separates a genuine relationship problem from simple exhaustion. The 6th and 10th houses get close attention in career matters, and the Navamsha is used to test whether a role is a good fit or merely a well-paid one. For marriage, the 7th is read with the 2nd, since money and in-law expectations are frequent sources of friction.',
-    scheduling:
-      'IST applies year-round. Weeknight slots after 9 PM are common because of office hours, and Saturday evenings fill quickly. Clients on calls with overseas teams sometimes prefer a late slot that fits both.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'A pattern here: decisions are often made quickly and regretted at leisure. The session is most useful when it slows a decision down by one Dasha season rather than adding urgency to it.',
     closing:
@@ -136,8 +131,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'Mumbai clients most often ask about career timing in a volatile industry, love marriages across community lines, husband-wife problems complicated by long commutes and cramped housing, property and inheritance disputes, and visa or overseas plans. Marathi, Hindi and English mix freely in the same session.',
     readingFocus:
       'The reading often focuses on whether a period supports a bold move or a patient one, because Mumbai punishes bad timing more visibly than slower cities. The 7th house is read with real attention to living arrangements, since couples here frequently live with parents or long distances apart.',
-    scheduling:
-      'IST applies year-round. Late evening slots suit commuters, and Sunday morning is popular with families. Because many clients work irregular hours in media and finance, rescheduling is handled without fuss.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'Mumbai clients are unusually willing to say difficult things out loud, which makes readings more productive than average. The only recurring caution is that urgency is contagious: a decision made in panic is often relitigated a month later.',
     closing:
@@ -151,8 +145,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'Career and job switching questions dominate, often tied to layoffs or a startup’s uncertain runway. Marriage timing, inter-caste relationships, long-distance marriages, and questions about settling here versus returning home are common. Students ask about exams and about the first years away from family.',
     readingFocus:
       'Because so many clients are in technical and entrepreneurial work, the 10th, 6th and 11th houses are read with care, and the Navamsha is used to test whether a career promise is a phase or a foundation. For relationship questions the 7th is read alongside the 4th, since housing and family proximity are usually part of the decision.',
-    scheduling:
-      'IST applies year-round. Weeknight slots after 8 PM are the most requested, and Saturday mornings are popular for family sessions. Clients travelling back to their home states are accommodated with a different slot rather than a cancelled session.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'A pattern worth naming: many clients here are doing well professionally and unhappy privately, and they book a “career” reading when the real question is relational. The session usually discovers this within ten minutes, and the chart supports the shift.',
     closing:
@@ -166,8 +159,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'Marriage matching and timing, job changes in IT and pharma, overseas migration to the US and UK, health questions about a parent, and property or courtroom matters are the recurring themes. Inter-religion and inter-caste marriages come up, though often framed more carefully than in some other cities.',
     readingFocus:
       'Telugu and Urdu-speaking clients sometimes have their own established Astro Naveen Sharma references, and a session that does not acknowledge that tends to lose trust. The reading therefore explains its method openly, compares where it agrees with the older reading and where it does not, and gives reasons rather than verdicts.',
-    scheduling:
-      'IST applies year-round. Evening slots on weekdays and mornings on weekends are in highest demand. Clients working US-shift hours often prefer a slot that falls before their workday begins.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'A common request is a second opinion on a dosha that a family priest has already named. That is a legitimate reason to book, and the answer is often that the dosha exists but is cancelled, mitigated or simply less decisive than it was presented.',
     closing:
@@ -181,8 +173,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'The questions tend to involve marriage timing, horoscope matching with a reluctant family consensus, career decisions in a competitive job market, children’s education and overseas study, and health matters concerning elders. Devotional practice is often already part of the client’s life, which changes the tone of the conversation about remedies.',
     readingFocus:
       'Because many Chennai clients already have a temple or family priest relationship, the reading concentrates on explanation rather than ritual advice. The chart is read for the specific question, the reasoning is shown, and remedies are discussed only as optional and never as a condition for a favourable outcome.',
-    scheduling:
-      'IST applies year-round. Early evening and Saturday morning slots are most popular. Clients calling about a relative in another country often book on behalf of the family and listen together on speaker, which is fine as long as the person whose chart it is has agreed.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'A recurring situation: an engagement has been informally agreed and someone in the family wants the chart to confirm it. The honest reading sometimes does not confirm it, and the session then has to handle disappointment carefully rather than flatter the expectation.',
     closing:
@@ -196,8 +187,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'The dominant questions are overseas settlement timing, visa and IELTS pathways, marriage proposals where the partner is abroad, husband-wife problems in a migration context, and family disputes over land or business. Court cases are also frequent, and so are questions about a child’s education abroad.',
     readingFocus:
       'The reading here is often about the timing of a departure rather than the wisdom of it. The 9th and 12th houses are examined alongside the 7th and 10th, and the Dasha is read for windows that suit filing dates, contract signing or a wedding that must happen before a visa expires.',
-    scheduling:
-      'IST applies year-round. Slots for relatives abroad are frequently requested, and the early-morning IST window is kept partly for that purpose, since it lands in the previous evening across North America.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'A pressure worth naming: the assumption that going abroad is always the better outcome. Some charts support it and some do not, and the session says so plainly even when the family has spent years planning otherwise.',
     closing:
@@ -211,8 +201,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'Business and partnership questions are unusually common: a new venture, a dispute with a partner or brother, the timing of an expansion, or whether to marry a business decision with a family one. Migration timing, marriage matching, and questions about a child’s career or overseas studies follow closely. Diamond, textile and trading families often ask about money matters directly.',
     readingFocus:
       'The 2nd, 7th, 10th and 11th houses receive particular attention in business queries, alongside the Dasha for timing of a launch or a settlement. Family money questions are read carefully and honestly, including when the chart suggests a partnership is a liability rather than an asset.',
-    scheduling:
-      'IST applies year-round. Gujarati clients abroad frequently book for their parents in India, and the slot is chosen so that both can be present on a call. Early mornings suit relatives in North America.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'One recurring pattern: a family business question that is really a succession question. Who will take over, and whether the eldest should. The chart does not decide that, but it often clarifies who is actually suited to it, which is a more useful answer than a prediction.',
     closing:
@@ -226,8 +215,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'Exam results and government job selection are among the most common topics, alongside marriage timing, dowry-related family tension, husband-wife problems, delayed children, and property matters between brothers. Students ask about competitive exams with a genuine emotional stake, not casually.',
     readingFocus:
       'The reading in MP often deals with long waiting periods, and the honest conversation is about what to do during them rather than when they end. Saturn and Rahu periods come up frequently, and the session explains what those periods actually demand rather than what they supposedly destroy.',
-    scheduling:
-      'IST applies year-round. Evenings after 7 PM and Sunday mornings are most popular. Clients in smaller towns sometimes have unreliable connectivity, so the session is confirmed by phone as well as by the call link.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'A caution worth stating: exam astrologers sometimes promise selection. No chart guarantees an exam result, and the reading here speaks about effort, preparation cycles and timing windows, never about assured outcomes.',
     closing:
@@ -241,8 +229,7 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
       'Marriage matching and timing, job questions in government and industry, family disputes over land and inheritance, husband-wife conflict, and health matters concerning children or parents. Migration to Raipur, Hyderabad, Pune or Delhi for work is a frequent background fact.',
     readingFocus:
       'The reading tends to be practical and family-centred. The 4th house and the Jupiter positions are examined closely for family harmony questions, and the Dasha is used to distinguish a passing disagreement from a structural problem in a household.',
-    scheduling:
-      'IST applies year-round. Evening slots after 8 PM are common, and Saturday or Sunday mornings suit family sessions where more than one person is present.',
+    scheduling: SCHEDULING_24_7,
     localNuance:
       'Family members often participate in the call here more than in metro cities. That can be useful, but the session still keeps the chart discussion with the person whose chart it is, and other participants are heard without being given the private details of the reading.',
     closing:

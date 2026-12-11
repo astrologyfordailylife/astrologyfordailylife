@@ -205,7 +205,9 @@ export default function LocationsHubPage() {
               Availability, Time Zones and Booking
             </h2>
           </div>
-          <FaqAccordion faqs={LOCATIONS_HUB_FAQS} />
+          <div id="page-faqs">
+            <FaqAccordion faqs={LOCATIONS_HUB_FAQS} />
+          </div>
         </div>
       </section>
     </>

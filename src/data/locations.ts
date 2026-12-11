@@ -4,8 +4,8 @@ const LANG_EN_HI = 'English and Hindi.';
 const LANG_HI_EN = 'Hindi and English.';
 const LANG_EN_HI_OR = 'Consultations are conducted in English or Hindi.';
 const LANG_EN_HI_AVAIL = 'Consultations are available in English and Hindi.';
-const SCHED_MORNING_TO_EVENING = 'Morning to evening IST appointments Monday through Saturday.';
-const SCHED_MORNING_THROUGH_EVENING = 'Morning through evening IST appointments Monday to Saturday.';
+const SCHEDULING_24_7 =
+  "Consultation requests are accepted 24/7; appointment times are confirmed in the client's local time zone.";
 
 export const LOCATIONS: LocationPageData[] = [
   // ========================
@@ -26,8 +26,7 @@ export const LOCATIONS: LocationPageData[] = [
     localContext:
       'Rooted in traditional Jyotish principles while sensitive to modern Indian lifestyles, online consultations allow clients from metropolitan hubs and tier-2 cities alike to speak privately from home without travel delays.',
     timezoneSummary: 'Indian Standard Time (IST, UTC+5:30)',
-    schedulingNote:
-      'Morning, afternoon, and evening appointment windows are coordinated Monday through Saturday in IST.',
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: LANG_EN_HI_AVAIL,
     keyFocusAreas: [
       {
@@ -90,7 +89,7 @@ export const LOCATIONS: LocationPageData[] = [
       'Whether you live in the Greater Toronto Area, Vancouver, Calgary, Ottawa, or Montreal, adjusting to new career paths, long-distance family ties, and major life decisions in Canada can bring unique questions. Online sessions offer direct, private access to traditional Vedic insight without needing a local visit.',
     timezoneSummary: 'EST / CST / MST / PST (UTC-5 to UTC-8)',
     schedulingNote:
-      'Early morning and late evening Canadian slots are arranged to align smoothly with IST consultation hours.',
+      'Consultation requests are accepted 24/7, with appointment times coordinated between your local time zone and IST.',
     languagesNote: 'Sessions are conducted online in English or Hindi.',
     keyFocusAreas: [
       {
@@ -124,7 +123,7 @@ export const LOCATIONS: LocationPageData[] = [
       {
         question: 'How are time-zone differences between Canada and India handled?',
         answer:
-          'When you submit a booking enquiry, you select your Canadian time zone (such as EST or PST), and we offer early morning or evening slots that match comfortably.',
+          "Share the city and time zone where you will take the call. The coordinator confirms an available option in your local time before booking; enquiries can be sent at any time.",
       },
       {
         question: 'Does Astro Naveen Sharma have a physical office in Canada?',
@@ -149,8 +148,7 @@ export const LOCATIONS: LocationPageData[] = [
     localContext:
       'Australia’s minimal time difference with India makes real-time online consultations especially convenient for clients in Sydney, Melbourne, Brisbane, Adelaide, and Perth. Discuss personal milestones in a calm, private setting.',
     timezoneSummary: 'AEST / ACST / AWST (UTC+8 to UTC+10/11)',
-    schedulingNote:
-      'Afternoon and evening Australian slots align naturally with daytime IST hours.',
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: LANG_EN_HI_OR,
     keyFocusAreas: [
       {
@@ -182,9 +180,9 @@ export const LOCATIONS: LocationPageData[] = [
     ],
     faqs: [
       {
-        question: 'Are evening appointments available for Sydney and Melbourne?',
+        question: 'How are appointment times coordinated for Sydney and Melbourne?',
         answer:
-          'Yes. Because AEST is only 4.5 to 5.5 hours ahead of IST, afternoon and evening slots in Australia are readily coordinated.',
+          "Share the city where you will take the call and the coordinator will confirm an available time in that local time zone before booking. No fixed daily slot is assumed.",
       },
       {
         question: 'Is birth-chart calculation adjusted for Australian birthplaces?',
@@ -209,8 +207,7 @@ export const LOCATIONS: LocationPageData[] = [
     localContext:
       'From London and Birmingham to Manchester, Leeds, and Edinburgh, clients across the UK appreciate the convenience of consulting in GMT/BST hours without compromising on traditional Vedic depth.',
     timezoneSummary: 'GMT / BST (UTC+0 / UTC+1)',
-    schedulingNote:
-      'Morning and afternoon UK appointment windows align seamlessly with afternoon and evening IST hours.',
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: LANG_EN_HI_AVAIL,
     keyFocusAreas: [
       {
@@ -242,9 +239,9 @@ export const LOCATIONS: LocationPageData[] = [
     ],
     faqs: [
       {
-        question: 'What are the best consultation hours for UK clients?',
+        question: 'Can UK clients request a consultation at any time?',
         answer:
-          'UK morning and early afternoon hours (9:00 AM – 2:30 PM GMT/BST) correspond comfortably with afternoon and evening IST consultation slots.',
+          'Yes. Consultation requests are welcome 24/7. Share your local time zone and preferred date and time; the final appointment is confirmed with you.',
       },
       {
         question: 'Can I consult in English if my family prefers modern explanations?',
@@ -269,8 +266,7 @@ export const LOCATIONS: LocationPageData[] = [
     localContext:
       'Serving clients across New York, New Jersey, Texas, California, Illinois, and beyond, our online scheduling accommodates US time zones so you can speak privately before or after your workday.',
     timezoneSummary: 'EST / CST / MST / PST (UTC-5 to UTC-8)',
-    schedulingNote:
-      'Dedicated morning and evening US slots are coordinated by prior appointment.',
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: 'Sessions are conducted in English or Hindi.',
     keyFocusAreas: [
       {
@@ -304,7 +300,7 @@ export const LOCATIONS: LocationPageData[] = [
       {
         question: 'How do US clients schedule across East and West Coast time zones?',
         answer:
-          'Simply select your US time zone in the booking form. Early morning EST/CST and late evening PST windows are regularly arranged.',
+          "Tell the coordinator the city and time zone where you will take the call. An available appointment option is confirmed in your local time before booking.",
       },
       {
         question: 'Are remedies practical for people living in the United States?',
@@ -329,8 +325,7 @@ export const LOCATIONS: LocationPageData[] = [
     localContext:
       'Living in New Zealand often means balancing tranquil surroundings with distance from extended family. Online consultations bring calm, traditional Vedic perspective directly to your home at convenient NZST/NZDT hours.',
     timezoneSummary: 'NZST / NZDT (UTC+12 / UTC+13)',
-    schedulingNote:
-      'Late afternoon and evening New Zealand slots align well with morning and afternoon IST hours.',
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: 'Available in English and Hindi.',
     keyFocusAreas: [
       {
@@ -362,9 +357,9 @@ export const LOCATIONS: LocationPageData[] = [
     ],
     faqs: [
       {
-        question: 'Can I book an evening appointment in Auckland or Wellington?',
+        question: 'Can I request an appointment at any time in Auckland or Wellington?',
         answer:
-          'Yes. New Zealand evening slots (4:30 PM – 9:30 PM NZST) align comfortably with daytime consultation hours in India.',
+          'Yes. Appointment requests are accepted 24/7. Share your local time zone and preferred date and time for confirmation.',
       },
       {
         question: 'Are all sessions one-on-one and confidential?',
@@ -393,9 +388,9 @@ export const LOCATIONS: LocationPageData[] = [
     intro:
       'Connect with Astro Naveen Sharma for personalised astrology consultation from Mumbai. Discuss relationship, marriage, family, career, and business concerns privately from home without navigating city traffic.',
     localContext:
-      'In a fast-paced commercial capital like Mumbai—spanning South Mumbai, Bandra, Andheri, Powai, Thane, and Navi Mumbai—balancing demanding careers with personal relationships can be challenging. Online sessions fit cleanly into busy weekday or Saturday schedules.',
+      'In a fast-paced commercial capital like Mumbai—spanning South Mumbai, Bandra, Andheri, Powai, Thane, and Navi Mumbai—balancing demanding careers with personal relationships can be challenging. Online sessions can be requested around work and family commitments.',
     timezoneSummary: 'IST (UTC+5:30)',
-    schedulingNote: 'Flexible daytime and evening IST slots available by appointment.',
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: 'Consultations conducted in English or Hindi.',
     keyFocusAreas: [
       {
@@ -431,9 +426,9 @@ export const LOCATIONS: LocationPageData[] = [
           'No. Consultations for Mumbai residents are conducted online via voice or video call for privacy and convenience.',
       },
       {
-        question: 'Are evening slots available after office hours in Mumbai?',
+        question: 'Can I request a consultation at any time in Mumbai?',
         answer:
-          'Yes, evening IST slots up to 8:00 PM can be requested when booking.',
+          'Yes. Consultation requests are accepted 24/7. Share your preferred local date and time, and the appointment will be coordinated with you.',
       },
     ],
     published: true,
@@ -456,7 +451,7 @@ export const LOCATIONS: LocationPageData[] = [
     localContext:
       'Delhi NCR brings together traditional family values and modern professional ambitions. Online consultations allow individuals and families across the National Capital Region to seek thoughtful Kundli and life guidance from the comfort of home.',
     timezoneSummary: 'IST (UTC+5:30)',
-    schedulingNote: SCHED_MORNING_TO_EVENING,
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: 'Available in Hindi and English.',
     keyFocusAreas: [
       {
@@ -517,7 +512,7 @@ export const LOCATIONS: LocationPageData[] = [
     localContext:
       'As a major corporate and technology hub, Gurugram residents often seek grounded clarity on career transitions, overseas opportunities, and maintaining relationship harmony alongside demanding schedules.',
     timezoneSummary: 'IST (UTC+5:30)',
-    schedulingNote: 'Convenient weekday and Saturday IST slots.',
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: LANG_EN_HI,
     keyFocusAreas: [
       {
@@ -578,7 +573,7 @@ export const LOCATIONS: LocationPageData[] = [
     localContext:
       'Many families in the Chandigarh Tricity region consult regarding marriage compatibility, inter-community love marriages, family harmony, and planetary perspectives on overseas study or relocation to Canada, Australia, or the UK.',
     timezoneSummary: 'IST (UTC+5:30)',
-    schedulingNote: 'Morning and evening IST slots Monday through Saturday.',
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: LANG_EN_HI,
     keyFocusAreas: [
       {
@@ -638,7 +633,7 @@ export const LOCATIONS: LocationPageData[] = [
     localContext:
       'Chennai has a deep appreciation for traditional knowledge, classical values, and thoughtful planning. Online consultations in clear English allow residents across Adyar, Anna Nagar, Velachery, and OMR to discuss marriage, career, and family matters privately.',
     timezoneSummary: 'IST (UTC+5:30)',
-    schedulingNote: 'Daytime and evening IST appointments available.',
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: 'Clear English (and Hindi upon request).',
     keyFocusAreas: [
       {
@@ -689,7 +684,7 @@ export const LOCATIONS: LocationPageData[] = [
     kind: 'india-location',
     parentCountryName: 'India',
     parentCountryUrlSlug: 'astrologer-in-india',
-    seoTitle: 'Vedic Astrologer in Bangalore (Bengaluru) | Astro Naveen Sharma',
+    seoTitle: 'Vedic Astrologer in Bangalore | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation in Bangalore (Bengaluru) for tech professionals, couples, and families.',
     h1: 'Online Vedic Astrology Consultation in Bangalore (Bengaluru)',
@@ -699,7 +694,7 @@ export const LOCATIONS: LocationPageData[] = [
     localContext:
       'Whether you are working in Whitefield, Koramangala, Indiranagar, or Electronic City, Bengaluru’s dynamic tech and startup culture brings frequent career pivots and inter-state relationships. Online consultations offer a calm, structured space to reflect.',
     timezoneSummary: 'IST (UTC+5:30)',
-    schedulingNote: 'Flexible online IST appointments Monday through Saturday.',
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: LANG_EN_HI,
     keyFocusAreas: [
       {
@@ -759,7 +754,7 @@ export const LOCATIONS: LocationPageData[] = [
     localContext:
       'From HITEC City and Gachibowli to Jubilee Hills and Secunderabad, Hyderabad blends deep family traditions with global career aspirations. Online sessions make it easy for individuals and families to consult together.',
     timezoneSummary: 'IST (UTC+5:30)',
-    schedulingNote: 'Daytime and evening IST slots available by prior appointment.',
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: LANG_EN_HI,
     keyFocusAreas: [
       {
@@ -820,7 +815,7 @@ export const LOCATIONS: LocationPageData[] = [
     localContext:
       'Rooted in central India’s rich spiritual heritage, residents across Madhya Pradesh value clear, respectful Jyotish consultation for marriage, family harmony, business growth, and children’s education.',
     timezoneSummary: 'IST (UTC+5:30)',
-    schedulingNote: SCHED_MORNING_THROUGH_EVENING,
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: LANG_HI_EN,
     keyFocusAreas: [
       {
@@ -881,7 +876,7 @@ export const LOCATIONS: LocationPageData[] = [
     localContext:
       'With Gujarat’s strong entrepreneurial spirit and close-knit global NRI families, clients frequently seek thoughtful perspective on business ventures, marriage compatibility, family harmony, and overseas relocation timing.',
     timezoneSummary: 'IST (UTC+5:30)',
-    schedulingNote: 'Convenient IST slots coordinated Monday through Saturday.',
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: LANG_HI_EN,
     keyFocusAreas: [
       {
@@ -942,7 +937,7 @@ export const LOCATIONS: LocationPageData[] = [
     localContext:
       'Online consultations bring direct access to experienced Vedic guidance without needing to travel outside the state, supporting families and professionals with calm, practical clarity.',
     timezoneSummary: 'IST (UTC+5:30)',
-    schedulingNote: SCHED_MORNING_TO_EVENING,
+    schedulingNote: SCHEDULING_24_7,
     languagesNote: LANG_HI_EN,
     keyFocusAreas: [
       {

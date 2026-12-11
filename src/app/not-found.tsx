@@ -2,18 +2,28 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowLeft, Calendar } from 'lucide-react';
 
+const NOT_FOUND_TITLE = 'Page Not Found (404) | Astrology For Daily Life';
+const NOT_FOUND_DESCRIPTION =
+  'The page you requested could not be found. Explore Vedic astrology consultation services, location pages, or return to the Astrology For Daily Life homepage.';
+
 export const metadata: Metadata = {
-  title: 'Page Not Found (404) | Astrology For Daily Life',
-  description:
-    'The page you requested could not be found. Explore Vedic astrology consultation services, location pages, or return to the Astrology For Daily Life homepage.',
+  title: NOT_FOUND_TITLE,
+  description: NOT_FOUND_DESCRIPTION,
   alternates: {
     canonical: '/404/',
   },
   openGraph: {
-    title: 'Page Not Found (404) | Astrology For Daily Life',
-    description:
-      'The page you requested could not be found. Explore Vedic astrology consultation services, location pages, or return to the Astrology For Daily Life homepage.',
+    title: NOT_FOUND_TITLE,
+    description: NOT_FOUND_DESCRIPTION,
     url: '/404/',
+    images: [
+      {
+        url: '/images/online-vedic-astrology-consultation.svg',
+        width: 1200,
+        height: 630,
+        alt: 'Vedic astrology consultation with Astro Naveen Sharma featuring a traditional Kundli birth chart and lit diya lamp',
+      },
+    ],
   },
   robots: {
     index: false,
@@ -46,7 +56,7 @@ export default function NotFound() {
           </Link>
           <Link
             href="/book-consultation/"
-            className="inline-flex items-center justify-center gap-2 rounded-full bg-copper px-6 py-3 text-sm font-semibold text-white hover:bg-copper-hover"
+            className="primary-cta inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold"
           >
             <Calendar className="h-4 w-4" aria-hidden="true" />
             <span>Book Consultation</span>

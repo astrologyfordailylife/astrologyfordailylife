@@ -98,7 +98,37 @@ export function SiteHeader() {
   return (
     <>
       {/* Slim utility bar: brand promise + contact access */}
-      <div className="hidden border-b border-jade-soft/60 bg-teal-deep text-alabaster md:block">
+      <div className="site-topbar border-b border-white/20 text-alabaster md:hidden">
+        <div className="mx-auto flex h-9 max-w-7xl items-center justify-between gap-1 px-2 text-[10px] leading-none sm:gap-2 sm:px-4 sm:text-[11px]">
+          <span className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap font-medium">
+            <Clock className="h-3 w-3 text-bronze" aria-hidden="true" />
+            <span>Available 24/7</span>
+          </span>
+          {SITE_CONFIG.phoneDisplay && (
+            <a
+              href={SITE_CONFIG.phoneHref}
+              className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap font-medium tracking-tight transition-colors hover:text-bronze"
+              aria-label={`Call ${SITE_CONFIG.astrologerName} at ${SITE_CONFIG.phoneDisplay}`}
+            >
+              <Phone className="h-3 w-3 text-bronze" aria-hidden="true" />
+              <span>{SITE_CONFIG.phoneDisplay}</span>
+            </a>
+          )}
+          {SITE_CONFIG.whatsappNumber && (
+            <a
+              href={SITE_CONFIG.whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap font-semibold text-bronze transition-colors hover:text-alabaster"
+              aria-label={`WhatsApp ${SITE_CONFIG.astrologerName}`}
+            >
+              <MessageCircle className="h-3 w-3" aria-hidden="true" />
+              <span>WhatsApp Now</span>
+            </a>
+          )}
+        </div>
+      </div>
+      <div className="site-topbar hidden border-b border-white/20 text-alabaster md:block">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-2 text-[11.5px] sm:px-6 lg:px-8">
           <p className="inline-flex items-center gap-1.5 font-medium tracking-wide text-bronze">
             <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
@@ -107,7 +137,7 @@ export function SiteHeader() {
           <div className="flex items-center gap-5 text-alabaster/95">
             <span className="inline-flex items-center gap-1.5">
               <Clock className="h-3.5 w-3.5 text-bronze" aria-hidden="true" />
-              <span>Mon – Sat · 10 AM – 8 PM IST</span>
+              <span>Available 24/7</span>
             </span>
             <span className="hidden items-center gap-1.5 lg:inline-flex">
               <Globe2 className="h-3.5 w-3.5 text-bronze" aria-hidden="true" />
@@ -151,8 +181,8 @@ export function SiteHeader() {
       <header
         className={`sticky top-0 z-50 transition-all duration-200 ${
           scrolled
-            ? 'border-b border-border-warm bg-alabaster/95 shadow-sm backdrop-blur-md'
-            : 'border-b border-border-warm/50 bg-alabaster/90 backdrop-blur-xs'
+            ? 'border-b border-border-warm bg-oat/95 shadow-sm backdrop-blur-md'
+            : 'border-b border-border-warm/50 bg-oat/90 backdrop-blur-xs'
         }`}
       >
         <div
@@ -164,13 +194,13 @@ export function SiteHeader() {
           {/* Desktop Navigation */}
           <nav
             aria-label="Main navigation"
-            className="hidden items-center gap-1 rounded-full border border-border-warm/80 bg-white/75 p-1 shadow-2xs backdrop-blur-xs lg:flex"
+            className="hidden items-center gap-1 rounded-full border border-border-warm/80 bg-white/75 p-1 shadow-2xs backdrop-blur-xs xl:flex"
           >
             <Link
               href="/"
               className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-all ${
                 isActive('/')
-                  ? 'bg-teal-deep font-semibold text-alabaster shadow-2xs'
+                  ? 'bg-copper font-semibold text-white shadow-2xs'
                   : 'text-ink hover:bg-oat/80 hover:text-teal-deep'
               }`}
             >
@@ -182,7 +212,7 @@ export function SiteHeader() {
               aria-label="About Astro Naveen Sharma"
               className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-all ${
                 isActive('/about-astro-naveen-sharma')
-                  ? 'bg-teal-deep font-semibold text-alabaster shadow-2xs'
+                  ? 'bg-copper font-semibold text-white shadow-2xs'
                   : 'text-ink hover:bg-oat/80 hover:text-teal-deep'
               }`}
             >
@@ -204,7 +234,7 @@ export function SiteHeader() {
                 }
                 className={`inline-flex whitespace-nowrap items-center gap-1 rounded-full px-3.5 py-1.5 text-sm font-medium transition-all ${
                   isActive('/services') || openDropdown === 'services'
-                    ? 'bg-teal-deep font-semibold text-alabaster shadow-2xs'
+                    ? 'bg-copper font-semibold text-white shadow-2xs'
                     : 'text-ink/80 hover:bg-oat/80 hover:text-teal-deep'
                 }`}
               >
@@ -232,7 +262,7 @@ export function SiteHeader() {
                       href="/services/"
                       className="inline-flex items-center gap-1 rounded-full border border-border-warm bg-alabaster px-3 py-1 text-xs font-semibold text-teal-deep transition-colors hover:border-copper hover:text-copper"
                     >
-                      <span>View all 11</span>
+                      <span>View all {SERVICES_DROPDOWN.items.length}</span>
                       <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </Link>
                   </div>
@@ -289,7 +319,7 @@ export function SiteHeader() {
                 }
                 className={`inline-flex whitespace-nowrap items-center gap-1 rounded-full px-3.5 py-1.5 text-sm font-medium transition-all ${
                   isLocationActive || openDropdown === 'locations'
-                    ? 'bg-teal-deep font-semibold text-alabaster shadow-2xs'
+                    ? 'bg-copper font-semibold text-white shadow-2xs'
                     : 'text-ink/80 hover:bg-oat/80 hover:text-teal-deep'
                 }`}
               >
@@ -352,7 +382,7 @@ export function SiteHeader() {
               href="/blog/"
               className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-all ${
                 isActive('/blog')
-                  ? 'bg-teal-deep font-semibold text-alabaster shadow-2xs'
+                  ? 'bg-copper font-semibold text-white shadow-2xs'
                   : 'text-ink hover:bg-oat/80 hover:text-teal-deep'
               }`}
             >
@@ -363,7 +393,7 @@ export function SiteHeader() {
               href="/contact/"
               className={`whitespace-nowrap rounded-full px-3.5 py-1.5 text-sm font-medium transition-all ${
                 isActive('/contact')
-                  ? 'bg-teal-deep font-semibold text-alabaster shadow-2xs'
+                  ? 'bg-copper font-semibold text-white shadow-2xs'
                   : 'text-ink hover:bg-oat/80 hover:text-teal-deep'
               }`}
             >
@@ -377,20 +407,20 @@ export function SiteHeader() {
               <a
                 href={SITE_CONFIG.phoneHref}
                 aria-label={`Call ${SITE_CONFIG.astrologerName} at ${SITE_CONFIG.phoneDisplay}`}
-                className="hidden items-center gap-2 whitespace-nowrap rounded-full border border-teal-deep/20 bg-white/80 px-4 py-2 text-sm font-semibold text-teal-deep transition-all hover:border-teal-deep hover:bg-oat lg:inline-flex"
+                className="hidden items-center gap-2 whitespace-nowrap rounded-full border border-teal-deep/20 bg-white/80 px-4 py-2 text-sm font-semibold text-teal-deep transition-all hover:border-teal-deep hover:bg-oat xl:inline-flex"
               >
                 <Phone className="h-4 w-4 text-copper" aria-hidden="true" />
-                <span className="hidden xl:inline">{SITE_CONFIG.phoneDisplay}</span>
-                <span className="xl:hidden">Call</span>
+                <span className="hidden 2xl:inline">{SITE_CONFIG.phoneDisplay}</span>
+                <span className="2xl:hidden">Call</span>
               </a>
             )}
             <Link
               href="/book-consultation/"
-              className="hidden items-center gap-2 whitespace-nowrap rounded-full bg-copper px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:bg-copper-hover hover:shadow-md lg:inline-flex xl:px-5"
+              className="primary-cta hidden items-center gap-2 whitespace-nowrap rounded-full px-4 py-2.5 text-sm font-semibold xl:inline-flex 2xl:px-5"
             >
               <Calendar className="h-4 w-4" aria-hidden="true" />
-              <span className="xl:hidden">Book</span>
-              <span className="hidden xl:inline">Book Consultation</span>
+              <span className="2xl:hidden">Book</span>
+              <span className="hidden 2xl:inline">Book Consultation</span>
             </Link>
 
             <button
@@ -398,7 +428,7 @@ export function SiteHeader() {
               aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
               aria-expanded={mobileOpen}
               onClick={() => setMobileOpen(!mobileOpen)}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border-warm bg-white text-teal-deep transition-colors hover:bg-oat lg:hidden"
+              className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border-warm bg-white text-teal-deep transition-colors hover:bg-oat xl:hidden"
             >
               {mobileOpen ? (
                 <X className="h-5 w-5" aria-hidden="true" />
@@ -411,7 +441,7 @@ export function SiteHeader() {
 
         {/* Mobile Navigation Drawer */}
         {mobileOpen && (
-          <div className="dropdown-enter max-h-[calc(100vh-4.5rem)] overflow-y-auto border-t border-border-warm bg-alabaster px-4 py-5 shadow-lg lg:hidden">
+          <div className="dropdown-enter max-h-[calc(100vh-4.5rem)] overflow-y-auto border-t border-border-warm bg-alabaster px-4 py-5 shadow-lg xl:hidden">
             <nav aria-label="Mobile navigation" className="flex flex-col gap-1">
               <Link
                 href="/"
@@ -542,7 +572,7 @@ export function SiteHeader() {
               <div className="mt-3 space-y-2.5 border-t border-border-warm pt-4">
                 <Link
                   href="/book-consultation/"
-                  className="flex w-full items-center justify-center gap-2 rounded-full bg-copper px-5 py-3.5 text-base font-semibold text-white hover:bg-copper-hover"
+                  className="primary-cta flex w-full items-center justify-center gap-2 rounded-full px-5 py-3.5 text-base font-semibold"
                 >
                   <Calendar className="h-4 w-4" aria-hidden="true" />
                   <span>Book a Private Consultation</span>

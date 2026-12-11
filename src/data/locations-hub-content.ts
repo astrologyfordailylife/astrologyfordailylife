@@ -16,8 +16,8 @@ export const LOCATIONS_HUB_SECTIONS: ContentSection[] = [
     id: 'time-zones',
     heading: 'Time Zones, Scheduling and International Slots',
     paragraphs: [
-      "Sessions are coordinated in Indian Standard Time, which is UTC+5:30. For clients in Canada, Australia, the United Kingdom, the United States and New Zealand, the coordinator converts the slot into the client's local time and confirms it in writing before payment.",
-      "In practice, the most requested international slots fall in the client's evening or weekend. A client in Toronto can usually be offered a slot between 6:00 and 9:00 PM Eastern, which corresponds to early morning in India. A client in Melbourne is often scheduled in the morning local time. A client in London has the widest overlap and can usually choose from several afternoon or evening options.",
+      "Consultation requests are accepted 24/7. Appointment times are coordinated in Indian Standard Time (UTC+5:30), converted to your local time zone, and confirmed in writing before booking.",
+      "Share your preferred date, time and city. The coordinator will confirm current availability and provide the appointment time in both your local time zone and IST.",
       "If you are booking from a country with daylight saving, mention the exact city rather than only the country. The coordinator will confirm the offset on the date of the appointment, because it changes twice a year in several of the countries served.",
       "Rescheduling is possible with reasonable notice. Sessions missed without notice are treated as completed, because the slot was reserved and the chart was prepared.",
     ],
@@ -56,7 +56,7 @@ export const LOCATIONS_HUB_SECTIONS: ContentSection[] = [
     id: 'how-to-book',
     heading: 'How to Book From Your City',
     paragraphs: [
-      "The process is the same everywhere. Choose your country or city page, read the local scheduling note, and submit the enquiry form with your birth details, your main question, your city and your time zone. Nothing is charged at that stage.",
+      "The process is the same everywhere. Choose your country or city page and submit the enquiry form with your birth details, your main question, your city and your time zone. Consultation enquiries are accepted 24/7, and nothing is charged at that stage.",
       "The coordinator reviews the enquiry, confirms that the question suits this practice, and replies with the fee and two or three available slots in your local time. You confirm one, complete the payment, and receive the call details.",
       "Before the session, keep your birth details and a short timeline of the situation ready. Choose a quiet room. If you are in a country with daylight saving, mention the city rather than only the country so the slot is converted correctly.",
       "After the session, you are welcome to send one short follow-up question by message at no charge. A new question, or a request to read another person's chart in detail, is booked as a new session.",
@@ -87,9 +87,9 @@ export const LOCATIONS_HUB_SECTIONS: ContentSection[] = [
     id: 'booking-calendar',
     heading: 'A Practical Booking Calendar Across Time Zones',
     paragraphs: [
-      "Indian Standard Time is UTC+5:30. Toronto is usually nine and a half hours behind, London five and a half hours behind, Melbourne four and a half hours ahead, Auckland six and a half hours ahead, and New York nine and a half hours behind. These offsets shift with daylight saving, which is why the coordinator confirms the exact time rather than relying on a fixed rule.",
-      "In practice, the easiest international windows are the client's early morning and the client's evening. A Toronto client can often be scheduled between 6:00 and 9:00 PM Eastern, which is early morning in India. A Melbourne client is usually offered a morning local slot. A London client has the widest choice and can often take an afternoon or early evening slot.",
-      "Weekends are the most requested and fill first. If your question is urgent, ask for the earliest available slot rather than a specific day. If your schedule is flexible, say so; the coordinator can often fit you into a cancellation within a day or two.",
+      "Indian Standard Time is UTC+5:30. Time differences vary by city and may shift with daylight saving, which is why the coordinator confirms the exact time rather than relying on a fixed rule.",
+      "Consultation requests are accepted 24/7. Share your city, time zone and preferred date and time; current appointment availability is confirmed in both local time and IST before booking.",
+      "If your question has a deadline, include it in your enquiry. Appointment options depend on current availability, and the coordinator will confirm a suitable time rather than promise an unverified slot.",
       "If you are travelling, give the city you will be in on the day of the session, not your home city. A slot confirmed for Delhi and taken in Dubai will be wrong by an hour and a half, which is exactly the kind of avoidable confusion the confirmation step is meant to prevent.",
     ],
   },
@@ -140,7 +140,7 @@ export const LOCATIONS_HUB_SECTIONS: ContentSection[] = [
     paragraphs: [
       "The consultation fee is quoted in Indian rupees and does not change based on where the client lives. International clients are given the equivalent in a method their bank supports at the time of confirmation. The coordinator explains the options before payment, because exchange fees and card processing vary by country.",
       "Nothing is charged on the website. No card details are stored, and no payment is taken before a slot is confirmed in writing. If you are asked for payment to a personal account, a QR code or a wallet by anyone claiming to represent this practice, treat it as fraud and report it to the contact address on this site.",
-      "Prices are not increased for clients abroad, and there is no surcharge for evening or weekend slots. A longer session costs more because it takes more time, not because of geography.",
+      "The fee is based on session length and complexity, not on where you are calling from or the appointment time. A longer session costs more because it takes more time, not because of geography.",
       "If a payment fails or a transaction is reversed by your bank, the slot is held for two working days while the issue is resolved. After that it is released to the next client on the waiting list.",
     ],
   },
@@ -159,9 +159,9 @@ export const LOCATIONS_HUB_SECTIONS: ContentSection[] = [
     heading: 'Peak Periods and When to Book Early',
     paragraphs: [
       "Demand rises predictably. The weeks before a marriage season, the period after Diwali, the start of the academic year in India, and the holiday weeks in North America and Europe are all busy.",
-      "If your question is tied to a deadline, such as a visa filing window, a court date or a family conversation before a wedding, book at least two weeks ahead. The consultation needs time to be useful, and a session three days before a deadline leaves no room to act on the guidance.",
-      "Outside those periods, availability is usually good within two to five days. If you are flexible about the day and can accept an evening slot, the coordinator can often fit you in sooner.",
-      "Clients in different time zones should expect that the busiest local evenings may be full, and may be offered an alternative window a day later. That is a scheduling constraint rather than a lack of willingness.",
+      "If your question is tied to a deadline, such as a visa filing window, a court date or a family conversation before a wedding, include that date in your enquiry so it can be considered when appointment options are confirmed.",
+      "Consultation enquiries are accepted 24/7. Appointment availability varies, and the coordinator confirms current options and the correct local time before booking.",
+      "For international clients, include the city where you will take the call. This helps the coordinator confirm the time zone and daylight-saving offset for the appointment date.",
     ],
   },
 ];
@@ -175,7 +175,7 @@ export const LOCATIONS_HUB_FAQS: FaqItem[] = [
   {
     question: 'Which countries do you serve?',
     answer:
-      'India, Canada, Australia, the United Kingdom, the United States and New Zealand. Sessions are scheduled in the client\u2019s local time zone wherever possible, including evenings and weekends.',
+      'India, Canada, Australia, the United Kingdom, the United States and New Zealand. Consultation enquiries are accepted 24/7, and appointment times are confirmed in the client\u2019s local time zone.',
   },
   {
     question: 'How do I know which time zone to select?',
@@ -191,5 +191,20 @@ export const LOCATIONS_HUB_FAQS: FaqItem[] = [
     question: 'Do you offer consultations in other Indian cities?',
     answer:
       'Yes. The city pages cover the most requested locations, but clients from any Indian city can book. The consultation is online, so your location only affects scheduling and the local context discussed in the reading.',
+  },
+  {
+    question: 'Can I request an online consultation at any time of day?',
+    answer:
+      'You can send an enquiry at any time. The coordinator confirms an appointment option in your local time zone before booking; a request does not mean that a particular time is already reserved.',
+  },
+  {
+    question: 'What birth-place details should I provide if I live abroad?',
+    answer:
+      'Provide the city and country where you were born, along with your birth date and the local time recorded at birth if available. Do not convert the birth time yourself; share the original details and mention if the time is approximate.',
+  },
+  {
+    question: 'Can I book from a city that is not listed on the locations page?',
+    answer:
+      'Yes. The listed city and country pages are examples of the locations served, not a complete list of eligible clients. You can enquire from elsewhere and the coordinator will confirm whether a suitable online appointment can be arranged.',
   },
 ];

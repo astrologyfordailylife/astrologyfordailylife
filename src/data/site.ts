@@ -14,20 +14,18 @@ export const SITE_CONFIG: SiteConfig = {
   astrologerName: 'Astro Naveen Sharma',
   brandShortName: 'Astrology Daily',
   fullTitle:
-    'Astrology For Daily Life | Vedic Astrologer Astro Naveen Sharma',
+    'Astrology For Daily Life | Astro Naveen Sharma',
   tagline: 'Astrology Guidance for a Better Life',
   description:
     'Astrology For Daily Life offers personalised Vedic astrology guidance from Astro Naveen Sharma for love, marriage, family, career and everyday problems, with private online consultations worldwide.',
   siteUrl:
-    process.env.NEXT_PUBLIC_SITE_URL ?? 'https://astrologyfordailylife.com',
+    process.env.NEXT_PUBLIC_SITE_URL ?? 'https://www.astrologyfordailylife.com',
   email: rawEmail,
   phoneDisplay,
   phoneHref: `tel:+${whatsappNumber || phoneDisplay.replace(/[^0-9]/g, '')}`,
   whatsappNumber,
   whatsappHref: `https://wa.me/${whatsappNumber}?text=${encodeURIComponent('Hello Astro Naveen Sharma, I would like to book an astrology consultation.')}`,
-  consultationHours:
-    process.env.NEXT_PUBLIC_CONSULTATION_HOURS ??
-    'Monday – Saturday, 10:00 AM – 8:00 PM IST (International time zones accommodated by prior appointment)',
+  consultationHours: 'Online consultation enquiries accepted 24/7 worldwide',
   isContactVerified: hasRealContact,
   languages: ['English', 'Hindi'],
   social: {

@@ -1,3 +1,4 @@
+import { Suspense } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight } from 'lucide-react';
@@ -89,7 +90,7 @@ export default function BlogPage() {
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 50vw"
-                  className="object-cover"
+                  className="object-contain"
                 />
               </Link>
               <div className="flex flex-col justify-center p-7 sm:p-10 lg:col-span-6">
@@ -127,7 +128,15 @@ export default function BlogPage() {
 
       <section className="bg-oat/40 py-14 lg:py-18">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <BlogListingClient posts={BLOG_POSTS} />
+          <Suspense
+            fallback={
+              <div className='editorial-shadow flex items-center justify-center rounded-2xl border border-border-warm bg-white p-10 text-center text-slate-sage'>
+                Loading blog articles&hellip;
+              </div>
+            }
+          >
+            <BlogListingClient posts={BLOG_POSTS} />
+          </Suspense>
         </div>
       </section>
 
@@ -173,7 +182,9 @@ export default function BlogPage() {
               About the Articles and the Method
             </h2>
           </div>
-          <FaqAccordion faqs={BLOG_HUB_FAQS} />
+          <div id="page-faqs">
+            <FaqAccordion faqs={BLOG_HUB_FAQS} />
+          </div>
         </div>
       </section>
     </>

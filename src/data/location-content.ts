@@ -13,10 +13,20 @@ export function getLocationContent(data: LocationPageData): PageContent {
   );
   const faqs = [
     ...data.faqs,
+    {
+      question: `Is an online astrology consultation limited to people in ${data.name}?`,
+      answer:
+        `No. The consultation is online, so people in nearby cities or elsewhere can also enquire. This location page explains local context and scheduling; it does not restrict who may request a session.`,
+    },
+    {
+      question: `What location details should I share when booking from ${data.name}?`,
+      answer:
+        'Share the city and time zone where you will take the call so the appointment can be confirmed locally. For chart preparation, provide your birthplace separately from your current location, along with your recorded birth date and time if known.',
+    },
     stdFaqs.birthTime(),
     stdFaqs.confidentiality('this consultation'),
     stdFaqs.fees(),
-  ].slice(0, 6);
+  ];
   return content(
     data.intro,
     [

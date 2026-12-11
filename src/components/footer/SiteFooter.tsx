@@ -10,6 +10,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import { BrandLogo } from '@/components/ui/BrandLogo';
+import { FooterFaqGuide } from '@/components/footer/FooterFaqGuide';
 import { SITE_CONFIG } from '@/data/site';
 import {
   FOOTER_LEGAL_LINKS,
@@ -34,13 +35,13 @@ export function SiteFooter() {
   );
 
   return (
-    <footer className="border-t border-jade-deep bg-teal-deep text-alabaster">
+    <footer className="border-t border-jade-deep bg-jade-deep text-alabaster">
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8 lg:py-16">
         {/* Elevated Consultation Strip */}
-        <div className="relative mb-12 flex flex-col justify-between gap-6 overflow-hidden rounded-3xl border border-bronze/30 bg-jade-deep/85 p-6 shadow-lg sm:p-8 lg:flex-row lg:items-center">
+        <div className="footer-cta-panel relative mb-12 flex flex-col justify-between gap-6 overflow-hidden rounded-3xl border border-bronze/30 p-6 shadow-lg sm:p-8 lg:flex-row lg:items-center">
           <div className="celestial-grid-bg pointer-events-none absolute inset-0 opacity-20" />
           <div className="relative max-w-xl">
-            <p className="inline-flex items-center gap-2 rounded-full border border-bronze/30 bg-teal-deep/70 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-bronze">
+            <p className="inline-flex items-center gap-2 rounded-full border border-bronze/30 bg-jade-deep/70 px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.18em] text-bronze">
               <span>Private Online Vedic Astrology &bull; English &amp; Hindi</span>
             </p>
             <h2 className="mt-3 font-display text-2xl font-semibold text-alabaster sm:text-3xl">
@@ -54,7 +55,7 @@ export function SiteFooter() {
           <div className="relative flex flex-wrap items-center gap-3">
             <Link
               href="/book-consultation/"
-              className="inline-flex items-center gap-2 rounded-full bg-copper px-6 py-3 text-sm font-semibold text-white shadow-sm transition-all hover:bg-copper-hover hover:shadow-md"
+              className="footer-cta inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold"
             >
               <Calendar className="h-4 w-4" aria-hidden="true" />
               <span>Book Consultation</span>
@@ -79,6 +80,8 @@ export function SiteFooter() {
             </a>
           </div>
         </div>
+
+        <FooterFaqGuide />
 
         {/* Main Footer Grid */}
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-12">
@@ -299,13 +302,6 @@ export function SiteFooter() {
               </li>
             </ul>
           </div>
-          <p className="mt-5 rounded-xl border border-jade-soft/45 bg-jade-deep/35 px-4 py-3 text-[11px] leading-relaxed text-alabaster/80">
-            Disclaimer: Astrology guidance offered by {SITE_CONFIG.brandName}{' '}
-            and {SITE_CONFIG.astrologerName} is traditional, belief-based
-            spiritual guidance intended for personal reflection. It does not
-            constitute medical, psychological, legal, financial, or immigration
-            advice, and specific outcomes are never guaranteed.
-          </p>
         </div>
       </div>
     </footer>

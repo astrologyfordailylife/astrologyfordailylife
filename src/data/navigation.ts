@@ -13,8 +13,10 @@ export const SERVICES_DROPDOWN: NavDropdownGroup = {
     { label: 'Marriage Problems', href: '/services/marriage-problem-solution/' },
     { label: 'Child & Family Concerns', href: '/services/child-family-guidance/' },
     { label: 'Divorce & Separation Guidance', href: '/services/divorce-separation-guidance/' },
-    { label: 'Health & Wellbeing Guidance', href: '/services/health-wellbeing-astrology-guidance/' },
+    { label: 'Health & Peace of Mind', href: '/services/health-wellbeing-astrology-guidance/' },
     { label: 'Job & Business Guidance', href: '/services/job-business-problem-solution/' },
+    { label: 'Money & Financial Concerns', href: '/services/money-financial-concerns-astrology/' },
+    { label: 'Grah Dasha & Kaal Sarp Dosh', href: '/services/grah-dasha-kaal-sarp-dosh-guidance/' },
   ],
 };
 

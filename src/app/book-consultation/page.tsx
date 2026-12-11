@@ -160,7 +160,9 @@ export default async function BookConsultationPage({
               Payments, Timing and Preparation
             </h2>
           </div>
-          <FaqAccordion faqs={BOOKING_FAQS} />
+          <div id="page-faqs">
+            <FaqAccordion faqs={BOOKING_FAQS} />
+          </div>
         </div>
       </section>
     </>

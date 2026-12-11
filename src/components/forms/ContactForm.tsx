@@ -277,7 +277,7 @@ export function ContactForm() {
         <input
           id="contact-time"
           type="text"
-          placeholder="e.g., Weekdays after 6:00 PM EST"
+          placeholder="e.g., Any time (24/7) or your preferred local time"
           value={form.preferredTime}
           onChange={(e) => setForm({ ...form, preferredTime: e.target.value })}
           className="mt-1.5 w-full rounded-xl border border-border-warm bg-alabaster px-4 py-2.5 text-sm text-ink focus:border-copper focus:outline-none"
@@ -313,7 +313,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={submitting}
-        className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-copper px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-copper-hover disabled:opacity-60 sm:w-auto"
+        className="primary-cta inline-flex w-full items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold sm:w-auto"
       >
         {submitting ? (
           <>

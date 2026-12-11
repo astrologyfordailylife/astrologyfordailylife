@@ -164,4 +164,14 @@ export const BLOG_HUB_FAQS: FaqItem[] = [
     answer:
       'The blog is currently in English, while consultations are available in English and Hindi. If you would prefer Hindi guidance, mention it in your enquiry and the session will be conducted accordingly.',
   },
+  {
+    question: 'Can I use a blog article to interpret my own birth chart?',
+    answer:
+      'The articles explain general Jyotish concepts, but they cannot account for every placement and timing period in an individual chart. Use them as background reading, not as a personalised prediction or substitute for professional advice.',
+  },
+  {
+    question: 'How can I suggest a question for a future astrology article?',
+    answer:
+      'Send a topic suggestion through the contact form. Questions that recur across readers—such as how chart matching works or what details to prepare—help guide future educational articles.',
+  },
 ];

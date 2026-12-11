@@ -35,7 +35,7 @@ export function LongFormArticle({
               </div>
               {showTableOfContents && tocSections.length > 3 && (
                 <nav aria-label="On this page" className="editorial-shadow mt-6 rounded-2xl border border-border-warm bg-white p-6">
-                  <p className="text-xs font-semibold uppercase tracking-[0.18em] text-copper">On this page</p>
+                  <p className="text-center text-xs font-semibold uppercase tracking-[0.18em] text-copper sm:text-left">On this page</p>
                   <ol className="mt-4 grid gap-2 text-sm sm:grid-cols-2">
                     {tocSections.map((s, idx) => (
                       <li key={s.id}>
@@ -55,7 +55,7 @@ export function LongFormArticle({
               )}
             </div>
             <div className="lg:col-span-4">
-              <div className="dark-celestial-bg editorial-shadow sticky top-28 overflow-hidden rounded-2xl border border-bronze/30 p-6 text-alabaster">
+              <div className="dark-celestial-bg editorial-shadow sticky top-28 overflow-hidden rounded-2xl border border-bronze/30 p-6 text-center text-alabaster lg:text-left">
                 <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-bronze">
                   1-on-1 Vedic Consultation
                 </p>
@@ -63,7 +63,7 @@ export function LongFormArticle({
                 <p className="mt-2 text-sm leading-relaxed text-alabaster/80">{ctaText}</p>
                 <Link
                   href={ctaHref}
-                  className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-copper px-6 py-3.5 text-sm font-semibold text-white shadow-md shadow-copper/20 transition-all hover:-translate-y-0.5 hover:bg-copper-hover"
+                  className="primary-cta mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full px-6 py-3.5 text-sm font-semibold"
                 >
                   <Calendar className="h-4 w-4" aria-hidden="true" /><span>{ctaLabel}</span>
                 </Link>
@@ -101,8 +101,8 @@ export function LongFormArticle({
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             {relatedServices && relatedServices.length > 0 && (
               <div>
-                <h2 className="flex items-center gap-2 font-display text-3xl font-semibold text-teal-deep"><BookOpen className="h-6 w-6 text-copper" aria-hidden="true" />Related consultations</h2>
-                <div className="mt-6 flex flex-wrap gap-3">
+                <h2 className="flex items-center justify-center gap-2 text-center font-display text-3xl font-semibold text-teal-deep sm:justify-start sm:text-left"><BookOpen className="h-6 w-6 text-copper" aria-hidden="true" />Related consultations</h2>
+                <div className="mt-6 flex flex-wrap justify-center gap-3 sm:justify-start">
                   {relatedServices.map((s) => (
                     <Link key={s.slug} href={serviceUrl(s.slug)} className="inline-flex items-center gap-1.5 rounded-full border border-border-warm bg-alabaster px-4 py-2 text-sm font-medium text-teal-deep transition-colors hover:border-copper hover:text-copper">
                       <span>{s.shortTitle}</span><ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -113,8 +113,8 @@ export function LongFormArticle({
             )}
             {relatedLocations && relatedLocations.length > 0 && (
               <div className="mt-10">
-                <h2 className="flex items-center gap-2 font-display text-3xl font-semibold text-teal-deep"><MapPin className="h-6 w-6 text-copper" aria-hidden="true" />Consultations by location</h2>
-                <div className="mt-6 flex flex-wrap gap-3">
+                <h2 className="flex items-center justify-center gap-2 text-center font-display text-3xl font-semibold text-teal-deep sm:justify-start sm:text-left"><MapPin className="h-6 w-6 text-copper" aria-hidden="true" />Consultations by location</h2>
+                <div className="mt-6 flex flex-wrap justify-center gap-3 sm:justify-start">
                   {relatedLocations.map((l) => (
                     <Link key={l.urlSlug} href={locationUrl(l.urlSlug)} className="inline-flex items-center gap-1.5 rounded-full border border-border-warm bg-alabaster px-4 py-2 text-sm font-medium text-teal-deep transition-colors hover:border-copper hover:text-copper">
                       <span>{l.name}</span><ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -127,7 +127,7 @@ export function LongFormArticle({
         </section>
       ) : null}
 
-      <section className="bg-alabaster py-14 lg:py-18">
+      <section id="page-faqs" className="bg-alabaster py-14 lg:py-18">
         <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
           <h2 className="mb-8 text-center font-display text-3xl font-semibold text-teal-deep">{faqHeading}</h2>
           <FaqAccordion faqs={content.faqs} />

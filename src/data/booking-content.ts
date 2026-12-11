@@ -10,7 +10,7 @@ export const BOOKING_SECTIONS: ContentSection[] = [
       "Step one is the service. Choosing an area such as love, marriage, family, career or overseas settlement tells the astrologer which houses and periods to prepare. If you are unsure, choose the closest option and describe the situation in the notes. The service can be adjusted before the session.",
       "Step two is your birth details. Date, time and place of birth are the foundation of the chart. The time matters because it fixes the ascendant and the house structure. The place matters because it converts local clock time into the sidereal positions used in Vedic astrology.",
       "Step three is your location and time zone. This is not marketing information. It determines which slot can be offered and helps the astrologer understand the family and cultural context of the question.",
-      "Step four is your preferred date or window. You can give a specific date, a range, or simply say evenings and weekends. The coordinator will confirm what is available rather than promising a slot that does not exist.",
+      "Step four is your preferred date or window. Consultation enquiries are accepted 24/7. Share a date and time that works for you, and the coordinator will confirm current availability before booking.",
       "Step five is your question and contact details. Two or three sentences are enough. The form does not ask for documents, and payment is not collected here.",
     ],
   },
@@ -28,7 +28,7 @@ export const BOOKING_SECTIONS: ContentSection[] = [
     id: 'choosing-service',
     heading: 'Choosing a Service and the Right Session Length',
     paragraphs: [
-      "The eleven services on this site are starting points, not rigid categories. Real situations overlap. A client asking about a delayed marriage may also be asking about a family property dispute, because the two are connected in the household. Mention both and the session will be shaped around the actual question.",
+      "The service areas on this site are starting points, not rigid categories. Real situations overlap. A client asking about a delayed marriage may also be asking about a family property dispute, because the two are connected in the household. Mention both and the session will be shaped around the actual question.",
       "As a rough guide, a single focused question fits in forty-five to sixty minutes. A compatibility reading involving two charts needs seventy-five to ninety minutes. Family or property matters involving several relatives may need longer again, or two sessions spaced a few weeks apart.",
       "If you are unsure, book the shorter option and describe the situation fully. The coordinator will tell you if the session needs to be extended before payment. It is better to adjust upward at the booking stage than to run out of time in the middle of an important question.",
       "Do not book multiple services for the same session unless the questions are genuinely connected. A session split between five unrelated questions is shallow for all five. Two focused sessions are usually better value than one crowded one.",
@@ -41,7 +41,7 @@ export const BOOKING_SECTIONS: ContentSection[] = [
       "All scheduling is coordinated in Indian Standard Time, UTC+5:30. The coordinator converts your requested window into IST, finds an available slot, and confirms the time back to you in both zones. If the two do not match, the confirmation is wrong and should be queried before payment.",
       "Daylight saving is the most common source of error. The United Kingdom, Canada, the United States, Australia and New Zealand all change their clocks at different dates. A slot that worked in March may be an hour off in April. Mention your city rather than only your country so the offset can be checked for the actual date.",
       "If you are travelling, give the city you will be in on the day of the session. A booking made for Delhi and taken in Dubai will be wrong by an hour and a half.",
-      "The most requested slots are weekday evenings and weekend mornings in the client's local time. These fill first. If your question is urgent, ask for the earliest available slot rather than a specific day, and mention that you can accept a short-notice cancellation.",
+      "Consultation enquiries are accepted 24/7, and appointment options depend on current availability. If your question has a deadline, mention it in the form so the coordinator can take it into account when confirming a time.",
     ],
   },
   {
@@ -115,7 +115,7 @@ export const BOOKING_FAQS: FaqItem[] = [
   {
     question: 'How soon can I get an appointment?',
     answer:
-      'Most enquiries are answered within one working day, and the earliest available slot is often within two to five days. Weekend and evening slots fill first, so mention any flexibility you have.',
+      'You can submit an enquiry at any time. The coordinator will reply with current appointment options and confirm the selected time in your local time zone before booking.',
   },
   {
     question: 'What if I do not know my birth time?',
@@ -141,5 +141,20 @@ export const BOOKING_FAQS: FaqItem[] = [
     question: 'Do you offer a shorter introductory session?',
     answer:
       'Yes, on request. A short call can be arranged to discuss the question and the method before committing to a full reading, which is useful if you are booking a consultation for the first time.',
+  },
+  {
+    question: 'What should I include in a consultation booking enquiry?',
+    answer:
+      'Share the topic you want to discuss, your date and place of birth, and your birth time if you know it. Add your preferred language and local time zone, plus two or three priority questions. Do not guess missing birth details.',
+  },
+  {
+    question: 'How is my appointment time confirmed if I live in another time zone?',
+    answer:
+      'Mention the city and time zone where you will be on the appointment date. The coordinator will send the proposed time in your local zone for confirmation before payment, so you can check it against your calendar.',
+  },
+  {
+    question: 'What should I do if I need to change a confirmed appointment?',
+    answer:
+      'Contact the coordinator as early as possible and include your confirmed appointment details. A change is not final until a new time is agreed in writing; any applicable rescheduling arrangements will be explained before it is changed.',
   },
 ];

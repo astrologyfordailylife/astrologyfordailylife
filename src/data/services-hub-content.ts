@@ -6,7 +6,7 @@ export const SERVICES_HUB_SECTIONS: ContentSection[] = [
     id: 'how-to-choose-a-service',
     heading: 'How to Choose the Right Consultation Area',
     paragraphs: [
-      "Most people arrive knowing the feeling but not the label. They know something is wrong at home, or that a relationship has stalled, or that a decision cannot be delayed any longer. The eleven consultation areas on this page exist to help you name the question accurately, because the accuracy of the question decides the usefulness of the answer.",
+      "Most people arrive knowing the feeling but not the label. They know something is wrong at home, or that a relationship has stalled, or that a decision cannot be delayed any longer. The consultation areas on this page exist to help you name the question accurately, because the accuracy of the question decides the usefulness of the answer.",
       "Start with the person at the centre of the situation. If the question is about a partner and the future of the relationship, the love and marriage areas apply. If it is about a marriage that has already happened, husband-wife and family areas are usually the better fit. If the question concerns a document, a move abroad or a job, the visa and career areas will read different houses entirely.",
       "It is also common to book one area and discover in the first ten minutes that another is the real subject. That is not a problem. The astrologer will say so and adjust the reading, because the fee is for the session, not for a fixed script. What matters is that you describe the situation honestly rather than choosing the service that sounds most dramatic.",
     ],
@@ -28,7 +28,7 @@ export const SERVICES_HUB_SECTIONS: ContentSection[] = [
     paragraphs: [
       "Family problem solution covers the friction that builds inside a shared home: property disputes between siblings, parents who feel ignored, a daughter-in-law who feels judged, a household that has been tense since a death or a marriage. The fourth house, its lord, the Moon and the eighth house for shared resources are read together with the Dasha periods of the people involved. The aim is to locate the pressure accurately instead of blaming one person for a family weather system.",
       "Child and family guidance deals with questions about children: education, health, behaviour, delayed conception, and the anxiety parents carry about a child who seems to be struggling. The reading looks at the fifth house for children, the fifth house of the child's own chart where available, and the Dasha periods running for both parent and child. It stays carefully away from medical diagnosis and refers families to a doctor where that is the right step.",
-      "Health and wellbeing astrology guidance is offered as a reflective, complementary practice. It examines the sixth house for illness and daily discipline, the Moon for emotional health, and the Dasha for periods of physical strain. It does not diagnose, treat or replace medical care, and any guidance is framed as support for rest, routine and stress management rather than as a cure.",
+      "Health and peace of mind guidance is offered as a reflective, complementary practice focused on lifestyle and emotional calm. It does not diagnose, treat or replace medical care; please consult a qualified doctor for medical problems.",
       "Black magic and spiritual guidance addresses a question that many clients are embarrassed to ask. The reading examines whether the chart actually supports the fear, what the Dasha is doing, and which practical steps are appropriate. Where the evidence points to a medical, legal or psychological issue, the client is told clearly. The practice does not sell protection rituals or claim to detect curses for a fee.",
     ],
   },
@@ -38,6 +38,15 @@ export const SERVICES_HUB_SECTIONS: ContentSection[] = [
     paragraphs: [
       "Job and business problem solution covers promotion delays, sudden job loss, a business that has stopped growing, partnership disputes and the decision to leave a stable role for something uncertain. The tenth house, its lord, the Dashamsha chart and the Dasha are read together. Clients often discover that the difficulty is not a lack of ability but a period that rewards consolidation rather than expansion.",
       "Visa and PR problem guidance is a distinctly modern service. Families ask about student visas, work permits, permanent residency applications, sponsorship delays and the emotional cost of waiting. The reading looks at the ninth house for long journeys and fortune, the twelfth for settlement abroad, the tenth for career in a new country, and the Dasha windows that favour applications and travel. It cannot guarantee an approval, and it does not pretend to understand immigration law. It helps with timing and with the decision of whether to stay, wait or return.",
+      "Money and financial concerns guidance offers a Jyotish perspective on questions about money, financial pressure and the timing of personal decisions. It is not investment, tax, legal or financial advice, and no income, profit or debt-relief outcome is promised.",
+    ],
+  },
+  {
+    id: 'kundli-dasha-guidance',
+    heading: 'Janam Kundli, Grah Dasha and Kaal Sarp Dosh',
+    paragraphs: [
+      "This consultation explains the structure of a Janam Kundli, the timing of Mahadasha and Antardasha periods, and the traditional interpretation of Kaal Sarp Dosh. Each placement is considered in the context of the whole chart rather than presented as a frightening verdict.",
+      "The purpose is understanding, not fear. No prediction is guaranteed, and the practice does not pressure clients to buy gemstones, rituals or paid remedies.",
     ],
   },
   {
@@ -135,18 +144,33 @@ export const SERVICES_HUB_FAQS: FaqItem[] = [
       'Often yes, because real situations rarely fit a single label. Tell the coordinator both concerns when you enquire and the session length will be adjusted if needed. A very broad enquiry may be split into two sessions so that neither question is rushed.',
   },
   {
-    question: 'Do all eleven services cost the same?',
+    question: 'Do consultation fees differ by service?',
     answer:
       'No. Fees depend on the length and complexity of the reading. A single focused question costs less than a full compatibility reading involving two charts and several divisional charts. The fee is always stated before you confirm the appointment.',
   },
   {
     question: 'Are services available outside India?',
     answer:
-      'Yes. All eleven services are delivered online by voice or video call, and clients in Canada, Australia, the UK, the USA and New Zealand are scheduled in their local time zone wherever possible.',
+      'Yes. Consultations are delivered online by voice or video call, and clients in Canada, Australia, the UK, the USA and New Zealand are scheduled in their local time zone wherever possible.',
   },
   {
     question: 'Will I be asked to buy gemstones or rituals?',
     answer:
       'No. The practice does not sell gemstones, yantras, talismans or paid rituals, and does not make results conditional on buying anything. Any spiritual suggestion offered is simple, optional and free to practise at home.',
+  },
+  {
+    question: 'Can one consultation cover concerns from more than one service area?',
+    answer:
+      'Often, yes. Tell the coordinator the main concern and any connected questions when you enquire. The session can then be scoped appropriately; if several topics need detailed chart analysis, the coordinator will explain whether more time or a separate session is advisable.',
+  },
+  {
+    question: 'What birth information helps the astrologer prepare for a service?',
+    answer:
+      'Your birth date, recorded birth time if known, and birthplace help prepare the chart. For compatibility topics, the other person’s details can also help when they are genuinely available and shared with their knowledge. An uncertain time should be identified as uncertain.',
+  },
+  {
+    question: 'Are the service descriptions a promise of a particular result?',
+    answer:
+      'No. Each description explains the chart factors and questions a consultation may cover. Astrology is offered as belief-based perspective for reflection; it cannot guarantee a marriage, reconciliation, visa, job, health outcome, or another person’s choices.',
   },
 ];

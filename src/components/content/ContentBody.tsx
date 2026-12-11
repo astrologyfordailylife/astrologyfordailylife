@@ -15,15 +15,15 @@ function SectionBlock({ section }: { section: ContentSection }) {
       <Heading
         className={
           section.level === 3
-            ? 'font-display text-2xl font-semibold text-teal-deep'
-            : 'font-display text-3xl font-semibold text-teal-deep sm:text-[2rem]'
+            ? 'font-display text-center text-2xl font-semibold text-teal-deep sm:text-left'
+            : 'font-display text-center text-3xl font-semibold text-teal-deep sm:text-left sm:text-[2rem]'
         }
       >
         {section.heading}
       </Heading>
 
       {section.lead && (
-        <p className="mt-3 text-base leading-relaxed text-teal-deep/90 sm:text-lg">
+        <p className="mt-3 text-center text-base leading-relaxed text-teal-deep/90 sm:text-left sm:text-lg">
           {section.lead}
         </p>
       )}
@@ -170,7 +170,7 @@ export function QuickAnswer({ text }: { text: string }) {
 export function KeyTakeaways({ items }: { items: string[] }) {
   return (
     <div className="editorial-shadow rounded-2xl border border-border-warm bg-white p-6">
-      <h2 className="font-display text-2xl font-semibold text-teal-deep">
+      <h2 className="font-display text-center text-2xl font-semibold text-teal-deep sm:text-left">
         Key takeaways
       </h2>
       <ul className="mt-4 space-y-2.5">

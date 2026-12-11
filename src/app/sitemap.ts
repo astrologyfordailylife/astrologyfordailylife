@@ -12,7 +12,7 @@ const imageUrl = (path: string) => `${BASE_URL}${path}`;
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticImages: Record<string, string[]> = {
     '/': [
-      imageUrl('/images/astro-naveen-sharma-vedic-astrologer-hero.jpg'),
+      imageUrl('/images/astro-naveen-sharma-vedic-astrologer-hero.png'),
       imageUrl('/images/vedic-relationship-compatibility-home-section.jpg'),
       imageUrl('/images/vedic-celestial-hero.jpg'),
     ],

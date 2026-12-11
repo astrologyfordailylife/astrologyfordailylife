@@ -7,7 +7,7 @@ Production-ready Next.js (App Router, TypeScript strict mode, Tailwind CSS v4) w
 - **Website title:** Astrology For Daily Life | Vedic Astrologer Astro Naveen Sharma
 - **Tagline:** Astrology Guidance for a Better Life
 - **Primary H1:** Astrology Guidance & Solutions for a Better Life
-- **Domain:** https://astrologyfordailylife.com
+- **Domain:** https://www.astrologyfordailylife.com
 
 ## Architecture Overview
 
@@ -65,7 +65,7 @@ Production-ready Next.js (App Router, TypeScript strict mode, Tailwind CSS v4) w
 
 ## Deployment
 
-Deploy to Vercel, Netlify, or any Node.js host supporting Next.js 16 App Router. Set `NEXT_PUBLIC_SITE_URL=https://astrologyfordailylife.com` and the verified `NEXT_PUBLIC_*` contact variables in the hosting dashboard before building so canonicals, Open Graph URLs and structured data resolve correctly.
+Deploy to Vercel, Netlify, or any Node.js host supporting Next.js 16 App Router. Set `NEXT_PUBLIC_SITE_URL=https://www.astrologyfordailylife.com` and the verified `NEXT_PUBLIC_*` contact variables in the hosting dashboard before building so canonicals, Open Graph URLs and structured data resolve correctly.
 
 ## Content Integrity Policy
 

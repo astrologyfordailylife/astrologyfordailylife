@@ -222,7 +222,7 @@ export function getCitySections(
       heading: 'Timing, Time Zones and Booking From ' + name,
       paragraphs: [
         p.scheduling,
-        'Slots are offered in ' + timezoneSummary + ', and the confirmation message always states both your local time and IST so there is no confusion on the day. Evening and weekend slots are kept for clients outside India, and early-morning IST slots are available for those in western time zones.',
+        'Appointment options are coordinated in ' + timezoneSummary + '. The written confirmation includes both your local time and IST, and the appointment is agreed before payment.',
       ],
     });
     sections.push({

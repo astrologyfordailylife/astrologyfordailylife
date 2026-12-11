@@ -78,6 +78,7 @@ export default function ContactPage() {
                   src="/images/contact-astro-naveen-sharma-study.jpg"
                   alt="Sunlit Vedic astrologer reception study with white lotus and jasmine in a copper bowl, brass bell, and palm-leaf manuscripts"
                   fill
+                  priority
                   sizes="(max-width: 1024px) 100vw, 40vw"
                   className="object-cover"
                 />
@@ -127,7 +128,7 @@ export default function ContactPage() {
                   <Clock className="mt-0.5 h-5 w-5 shrink-0 text-copper" />
                   <div>
                     <p className="text-xs font-semibold uppercase tracking-wider text-slate-sage">
-                      Consultation Hours
+                      Availability
                     </p>
                     <p className="text-sm text-ink">
                       {SITE_CONFIG.consultationHours}
@@ -213,7 +214,9 @@ export default function ContactPage() {
               Replies, Privacy and Scheduling
             </h2>
           </div>
-          <FaqAccordion faqs={CONTACT_FAQS} />
+          <div id="page-faqs">
+            <FaqAccordion faqs={CONTACT_FAQS} />
+          </div>
         </div>
       </section>
     </>

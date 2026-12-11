@@ -5,63 +5,75 @@ export const SERVICE_CATEGORY_ARTWORK: Record<
   { src: string; alt: string }
 > = {
   'Relationships & Marriage': {
-    src: '/images/vedic-relationship-compatibility-kundli.svg',
+    src: '/images/vedic-love-marriage-ritual.webp',
     alt: 'Vedic birth chart compatibility diagram for relationship and marriage consultations',
   },
   'Family & Life': {
-    src: '/images/vedic-family-guidance-north-star.svg',
-    alt: 'North Star and home constellation artwork for family harmony and life guidance',
+    src: '/images/vedic-family-harmony-consultation.webp',
+    alt: 'Family gathered at home with Vedic astrology books and a Kundli chart, representing household harmony guidance',
   },
   'Career & Global': {
-    src: '/images/vedic-career-dashamsha-guidance.svg',
+    src: '/images/vedic-global-journey-consultation.webp',
     alt: 'Ascending steps and Dashamsha chart illustration for career and global guidance',
+  },
+  'Kundli & Spiritual Guidance': {
+    src: '/images/vedic-spiritual-consultation.webp',
+    alt: 'Vedic astrology chart and diya representing Janam Kundli and planetary-period guidance',
   },
 };
 
 const SERVICE_ARTWORK_BY_SLUG: Record<string, { src: string; alt: string }> = {
   'love-problem-solution': {
-    src: '/images/vedic-love-relationship-kundli-consultation.jpg',
-    alt: 'Two traditional Vedic Kundli birth charts with red rose petals and brass diya for love problem solution and relationship compatibility',
+    src: '/images/vedic-kundli-compatibility-guidance.webp',
+    alt: 'A couple reviewing Vedic Kundli compatibility charts together',
   },
   'husband-wife-problem-solution': {
-    src: '/images/vedic-husband-wife-harmony-astrology.jpg',
-    alt: 'Two hammered brass chai cups, white jasmine blossoms, lit diya, and folded Kundli chart on teakwood for husband-wife harmony guidance',
+    src: '/images/vedic-love-marriage-ritual.webp',
+    alt: 'A couple discussing relationship compatibility beside Vedic Kundli charts and a lit diya',
   },
   'inter-caste-love-marriage-guidance': {
-    src: '/images/vedic-inter-caste-marriage-harmony.svg',
+    src: '/images/vedic-astrology-emblem-logo.webp',
     alt: 'Intertwined celestial rings and sacred lotus geometry representing inter-caste love marriage compatibility and family harmony',
   },
   'marriage-problem-solution': {
-    src: '/images/vedic-marriage-timing-muhurat-astrology.jpg',
+    src: '/images/vedic-wedding-rituals-matching.webp',
     alt: 'Sacred brass kalash, marigold flowers, and Vedic Kundli chart for marriage timing and Ashtakoota matching guidance',
   },
   'divorce-separation-guidance': {
-    src: '/images/vedic-separation-clarity-counsel.svg',
+    src: '/images/vedic-journal-family-guidance.webp',
     alt: 'Balanced scales and guiding star geometry representing calm divorce and separation clarity guidance',
   },
   'family-problem-solution': {
-    src: '/images/vedic-journal-cover.jpg',
-    alt: 'Sacred Vedic books, wooden prayer mala, and brass compass representing family harmony and domestic peace guidance',
+    src: '/images/vedic-family-harmony-consultation.webp',
+    alt: 'A multigenerational family gathered at home with a Vedic astrology chart, representing household harmony and family guidance',
   },
   'black-magic-spiritual-guidance': {
-    src: '/images/vedic-spiritual-protection-yantra.svg',
-    alt: 'Sacred geometric Sri Yantra and protective golden rings for ethical spiritual protection and peace of mind',
+    src: '/images/vedic-spiritual-consultation.webp',
+    alt: 'Vedic astrology charts, a brass diya, and planetary imagery arranged for a spiritual consultation',
   },
   'child-family-guidance': {
-    src: '/images/vedic-child-family-blessings.svg',
-    alt: 'Radiant star and protective celestial arcs representing child birth timing and family blessings consultation',
+    src: '/images/vedic-family-study-guidance.webp',
+    alt: 'Parents helping their children study beside a Kundli chart, representing supportive child and family guidance',
   },
   'health-wellbeing-astrology-guidance': {
-    src: '/images/vedic-health-wellbeing-ayurveda-jyotish.svg',
+    src: '/images/vedic-meditation-spiritual-healing.webp',
     alt: 'Harmonious planetary rings and central lotus symbolizing health and wellbeing planetary transit guidance',
   },
   'visa-pr-problem-guidance': {
-    src: '/images/nri-global-online-vedic-astrology-consultation.jpg',
+    src: '/images/vedic-visa-pr-foreign-settlement.webp',
     alt: 'Laptop displaying a Vedic Kundli birth chart beside an antique globe and diya for foreign travel, visa, and PR astrology guidance',
   },
   'job-business-problem-solution': {
-    src: '/images/vedic-career-business-dashamsha-astrology.jpg',
+    src: '/images/vedic-career-business-consultation.webp',
     alt: 'Gold-ink Vedic Dashamsha D-10 chart, brass compass, and fountain pen on a dark walnut desk for job and business astrology',
+  },
+  'money-financial-concerns-astrology': {
+    src: '/images/vedic-career-business-consultation.webp',
+    alt: 'Vedic career chart and desk representing reflective guidance for money and financial concerns',
+  },
+  'grah-dasha-kaal-sarp-dosh-guidance': {
+    src: '/images/vedic-spiritual-consultation.webp',
+    alt: 'Vedic astrology chart and diya for understanding Grah Dasha and Kaal Sarp Dosh',
   },
 };
 
@@ -120,6 +132,11 @@ export const SERVICES: ServiceItem[] = [
         answer:
           'Yes. Every relationship consultation is strictly confidential and conducted privately online.',
       },
+      {
+        question: 'Can an astrology consultation decide whether I should continue a relationship?',
+        answer:
+          'No. A reading can help you reflect on compatibility patterns, communication, and timing, but the decision belongs to you. It does not replace honest conversation or professional support where safety is a concern.',
+      },
     ],
   },
   {
@@ -165,6 +182,11 @@ export const SERVICES: ServiceItem[] = [
         question: 'Are the suggested spiritual practices difficult to follow abroad?',
         answer:
           'No. Astro Naveen Sharma recommends simple, practical observances suitable for modern households in India and overseas.',
+      },
+      {
+        question: 'What should I prepare before a husband-wife consultation?',
+        answer:
+          'Write down the main recurring disagreement, when it began, and what you hope to understand. You can attend individually; a spouse’s birth details may add context when they are available and shared appropriately.',
       },
     ],
   },
@@ -212,6 +234,11 @@ export const SERVICES: ServiceItem[] = [
         answer:
           'Astro Naveen Sharma explains chart insights in plain, respectful language so you can understand the core compatibility factors without unnecessary fear.',
       },
+      {
+        question: 'Can astrology make my family accept an inter-caste relationship?',
+        answer:
+          'No chart reading can guarantee another person’s acceptance. A consultation can discuss compatibility, timing, and ways to approach family conversations calmly; the family’s response remains their own choice.',
+      },
     ],
   },
   {
@@ -258,6 +285,11 @@ export const SERVICES: ServiceItem[] = [
         answer:
           'Yes. Many overseas clients consult regarding family harmony across time zones and long-distance responsibilities.',
       },
+      {
+        question: 'Can one session cover conflict involving several family members?',
+        answer:
+          'You can discuss a wider family situation, but begin with the main decision or relationship causing concern. Share only relevant birth details, and the coordinator can advise if the scope needs additional time.',
+      },
     ],
   },
   {
@@ -266,7 +298,7 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Black Magic Concerns',
     category: 'Family & Life',
     icon: 'ShieldCheck',
-    seoTitle: 'Black Magic Concerns & Spiritual Guidance | Astro Naveen Sharma',
+    seoTitle: 'Black Magic Concerns & Guidance | Astro Naveen Sharma',
     seoDescription:
       'Ethical, grounded Vedic spiritual guidance for individuals feeling unsettled by negative energy concerns or unexplained heaviness.',
     shortSummary:
@@ -303,6 +335,11 @@ export const SERVICES: ServiceItem[] = [
         question: 'How does Vedic astrology view negative energy concerns?',
         answer:
           'Often, intense planetary transits create mental heaviness or obstacles. Understanding these cycles alongside calming spiritual habits helps restore confidence and clarity.',
+      },
+      {
+        question: 'Will a consultation confirm that someone has caused spiritual harm?',
+        answer:
+          'A consultation will not present an unverified cause as fact or use fear to sell a remedy. It can discuss your concerns respectfully, offer a grounded chart perspective, and encourage practical or qualified support when needed.',
       },
     ],
   },
@@ -350,6 +387,11 @@ export const SERVICES: ServiceItem[] = [
         answer:
           'It explores traditional planetary indicators for travel, overseas work, and timing cycles so you can reflect on your plans with calm and preparedness.',
       },
+      {
+        question: 'Can a chart reading determine whether my visa application will succeed?',
+        answer:
+          'No. A reading cannot decide or guarantee an immigration outcome. It may discuss traditional timing indicators for planning, while eligibility, documents, and decisions remain with the relevant authorities and qualified immigration advisers.',
+      },
     ],
   },
   {
@@ -358,7 +400,7 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Marriage Problems',
     category: 'Relationships & Marriage',
     icon: 'Gem',
-    seoTitle: 'Marriage Problem Solution & Compatibility | Astro Naveen Sharma',
+    seoTitle: 'Marriage Problem & Compatibility | Astro Naveen Sharma',
     seoDescription:
       'Online Vedic astrology consultation for marriage delays, Kundli matching, and pre-marital compatibility clarity.',
     shortSummary:
@@ -395,6 +437,11 @@ export const SERVICES: ServiceItem[] = [
         question: 'Can you clarify Manglik Dosha fears?',
         answer:
           'Yes. Many people worry unnecessarily about Manglik indications. Astro Naveen Sharma explains whether a placement is truly active or naturally balanced in the chart.',
+      },
+      {
+        question: 'Is Guna Milan the only method used for marriage compatibility?',
+        answer:
+          'No. Guna Milan is one part of a broader review. Relevant factors can include both 7th houses, Navamsha charts, planetary strengths, and timing periods; a score alone is not treated as a marriage verdict.',
       },
     ],
   },
@@ -442,6 +489,11 @@ export const SERVICES: ServiceItem[] = [
         answer:
           'No. Medical and developmental matters must always be guided by qualified healthcare professionals.',
       },
+      {
+        question: 'Can a consultation help parents think about a child’s education?',
+        answer:
+          'A chart can be discussed as one reflective perspective on learning interests and timing, not as a fixed career forecast. A child’s own preferences, education, and qualified guidance should lead decisions.',
+      },
     ],
   },
   {
@@ -450,7 +502,7 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Divorce & Separation Astrology',
     category: 'Relationships & Marriage',
     icon: 'Scale',
-    seoTitle: 'Divorce & Separation Astrology Guidance | Astro Naveen Sharma',
+    seoTitle: 'Divorce & Separation | Astro Naveen Sharma',
     seoDescription:
       'Sensitive, confidential Vedic astrology consultation for individuals navigating separation, marital crossroads, or post-separation clarity.',
     shortSummary:
@@ -488,19 +540,24 @@ export const SERVICES: ServiceItem[] = [
         answer:
           'No. Legal rights, custody, and settlements must always be handled by a qualified family law attorney.',
       },
+      {
+        question: 'Can astrology decide whether I should reconcile or separate?',
+        answer:
+          'No. The consultation cannot make that decision for you. It can help you reflect on relationship patterns and timing, while your safety, wishes, qualified counselling, and legal advice remain central.',
+      },
     ],
   },
   {
     slug: 'health-wellbeing-astrology-guidance',
-    title: 'Health & Wellbeing Astrology Guidance',
-    shortTitle: 'Health & Wellbeing Guidance',
+    title: 'Health & Peace of Mind',
+    shortTitle: 'Health & Peace of Mind',
     category: 'Family & Life',
     icon: 'Sun',
-    seoTitle: 'Health & Wellbeing Astrology Guidance | Astro Naveen Sharma',
+    seoTitle: 'Health & Peace of Mind Guidance | Astro Naveen Sharma',
     seoDescription:
-      'Holistic Vedic astrology perspective on mental peace, stress cycles, and lifestyle balance—complementing professional healthcare.',
+      'Reflective spiritual guidance for lifestyle and peace of mind, alongside advice from qualified medical professionals.',
     shortSummary:
-      'Reflective Vedic perspective on stress cycles, inner balance, and mindful daily routines alongside medical care.',
+      'Lifestyle aur mann ki shanti par spiritual guidance. Medical problems ke liye doctor ki salah lein.',
     overview:
       'Periods of intense work pressure or emotional strain often affect sleep, energy, and peace of mind. Vedic astrology looks at the Lagna (ascendant), Moon, and 6th house cycles to encourage mindful routines and spiritual calm.',
     concernsAddressed: [
@@ -522,6 +579,7 @@ export const SERVICES: ServiceItem[] = [
       'black-magic-spiritual-guidance',
       'family-problem-solution',
       'job-business-problem-solution',
+      'grah-dasha-kaal-sarp-dosh-guidance',
     ],
     faqs: [
       {
@@ -533,6 +591,113 @@ export const SERVICES: ServiceItem[] = [
         question: 'How does an astrology wellbeing session help?',
         answer:
           'It offers reflective insight into stressful life phases and encourages calming spiritual routines that support emotional steadiness.',
+      },
+      {
+        question: 'Can I discuss wellbeing while continuing medical treatment?',
+        answer:
+          'Yes, as a separate reflective conversation about routines and personal balance. Astrology does not diagnose, treat, or replace medical care; continue to follow the advice of your qualified healthcare providers.',
+      },
+    ],
+  },
+  {
+    slug: 'money-financial-concerns-astrology',
+    title: 'Money & Financial Concerns',
+    shortTitle: 'Money & Financial Concerns',
+    category: 'Career & Global',
+    icon: 'Scale',
+    seoTitle: 'Money & Financial Concerns Astrology Guidance | Astro Naveen Sharma',
+    seoDescription:
+      'Reflective Vedic guidance for money concerns and financial decision timing, with no investment advice or guaranteed outcomes.',
+    shortSummary:
+      'Paise, aarthik pareshaniyon aur financial decisions se jude sawalon par jyotishiya guidance.',
+    overview:
+      'Financial uncertainty can make everyday choices feel difficult. A Vedic astrology consultation offers a reflective perspective on chart themes and timing around money concerns, while practical financial decisions remain grounded in qualified professional advice.',
+    concernsAddressed: [
+      'Reflecting on periods of financial uncertainty or pressure',
+      'Understanding chart themes related to income, resources, and expenses',
+      'Considering the timing of work or business decisions',
+      'Finding a calmer perspective before making a practical financial decision',
+    ],
+    consultationApproach:
+      'Astro Naveen Sharma reviews relevant houses, planetary periods, and the wider birth chart to discuss timing and personal patterns without recommending investments or financial products.',
+    whatToExpect: [
+      'A private discussion of your financial concerns and the question you want to explore',
+      'A chart-based perspective on timing, explained without promises',
+      'A clear reminder to use qualified financial advice for practical decisions',
+    ],
+    ethicalBoundary:
+      'This service does not provide financial, investment, tax, or legal advice and cannot guarantee income, profits, debt relief, or financial outcomes. Consult a qualified professional before making financial decisions.',
+    relatedSlugs: [
+      'job-business-problem-solution',
+      'visa-pr-problem-guidance',
+      'grah-dasha-kaal-sarp-dosh-guidance',
+    ],
+    faqs: [
+      {
+        question: 'Can astrology guarantee financial success or debt relief?',
+        answer:
+          'No. A reading can offer a reflective perspective on chart themes and timing, but it cannot guarantee income, profits, debt relief, or any financial outcome.',
+      },
+      {
+        question: 'Do you provide stock, investment, or tax advice?',
+        answer:
+          'No. Please consult a qualified financial or tax professional for those decisions. This service is spiritual and interpretive guidance only.',
+      },
+      {
+        question: 'What should I bring to a money concerns consultation?',
+        answer:
+          'Bring your accurate birth details and a clear description of the decision or concern. Do not share account numbers, passwords, or other sensitive financial credentials.',
+      },
+    ],
+  },
+  {
+    slug: 'grah-dasha-kaal-sarp-dosh-guidance',
+    title: 'Grah Dasha & Kaal Sarp Dosh',
+    shortTitle: 'Grah Dasha & Kaal Sarp Dosh',
+    category: 'Kundli & Spiritual Guidance',
+    icon: 'Sparkles',
+    seoTitle: 'Grah Dasha & Kaal Sarp Dosh Guidance | Astro Naveen Sharma',
+    seoDescription:
+      'Understand your Janam Kundli, planetary periods, and the traditional meaning of Kaal Sarp Dosh through a calm Vedic astrology reading.',
+    shortSummary:
+      'Janam Kundali, grahon ki dasha aur Kaal Sarp Dosh ka jyotishiya mahatva samjhein.',
+    overview:
+      'A Vedic astrology reading can explain the structure of your Janam Kundli, the timing of Mahadasha and Antardasha periods, and how Kaal Sarp Dosh is traditionally interpreted. The whole chart is considered so that no single placement is presented as a frightening or certain prediction.',
+    concernsAddressed: [
+      'Understanding planetary periods shown in a Janam Kundli',
+      'Learning how Mahadasha and Antardasha are interpreted for timing',
+      'Understanding the traditional meaning of Kaal Sarp Dosh in the full chart',
+      'Getting a calm explanation when online dosha claims cause worry',
+    ],
+    consultationApproach:
+      'Astro Naveen Sharma reviews the complete birth chart, relevant planetary periods, and Rahu-Ketu placements together, explaining traditional interpretations in context rather than treating one combination as a verdict.',
+    whatToExpect: [
+      'A clear explanation of your Kundli and the relevant Dasha periods',
+      'A balanced discussion of Kaal Sarp Dosh and other chart factors',
+      'Optional, simple spiritual reflection without pressure to buy remedies',
+    ],
+    ethicalBoundary:
+      'Astrology is interpretive guidance, not a guarantee or diagnosis. No dosha is used to create fear, predict certain harm, or pressure you into buying gemstones, rituals, or remedies.',
+    relatedSlugs: [
+      'health-wellbeing-astrology-guidance',
+      'black-magic-spiritual-guidance',
+      'money-financial-concerns-astrology',
+    ],
+    faqs: [
+      {
+        question: 'What does Kaal Sarp Dosh mean in a birth chart?',
+        answer:
+          'It is a traditional astrological interpretation involving the Rahu-Ketu axis. Its significance is considered in the context of the whole chart, not as a standalone prediction.',
+      },
+      {
+        question: 'Does a difficult Dasha mean something bad will definitely happen?',
+        answer:
+          'No. Planetary periods are interpreted as themes and timing, not certainty. A reading should explain the full chart without fear-based predictions.',
+      },
+      {
+        question: 'Will I be asked to buy a remedy or ritual?',
+        answer:
+          'No. The consultation does not sell gemstones, rituals, or paid remedies, and no outcome is made conditional on purchasing anything.',
       },
     ],
   },
@@ -579,6 +744,11 @@ export const SERVICES: ServiceItem[] = [
         question: 'Do you give stock market or investment tips?',
         answer:
           'No. We do not provide financial or investment advice. Consultations focus on personal career timing and spiritual clarity.',
+      },
+      {
+        question: 'Can a consultation compare a job change with starting a business?',
+        answer:
+          'It can discuss chart-based career themes and timing for the options you are weighing. Skills, finances, market research, contracts, and professional advice should guide the practical decision; no business or employment outcome is guaranteed.',
       },
     ],
   },

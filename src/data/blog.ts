@@ -3,6 +3,23 @@ import type { BlogPost } from '@/types/blog';
 export const BLOG_POSTS: BlogPost[] = [
   {
     slug: 'understanding-relationship-compatibility-vedic-astrology',
+    faqs: [
+      {
+        question: 'Are sun signs enough to judge relationship compatibility?',
+        answer:
+          'No. A Vedic compatibility discussion may consider both Moons and Nakshatras, the 7th houses, Venus, Navamsha charts, and current timing periods. No single sign or placement can describe an entire relationship.',
+      },
+      {
+        question: 'What birth details are useful for comparing two charts?',
+        answer:
+          'The date, recorded local time, and birthplace for each person give the most complete comparison. If a partner’s details are not available, a reading can still focus on your own chart and relationship patterns, with that limitation stated clearly.',
+      },
+      {
+        question: 'Can a compatibility reading guarantee that a relationship will last?',
+        answer:
+          'No. Chart comparison can offer a traditional perspective on temperament, communication, and timing, but it cannot guarantee an outcome or replace the choices and conversations of the people involved.',
+      },
+    ],
     title: 'Understanding Relationship Compatibility Through Vedic Astrology',
     seoTitle: 'Relationship Compatibility in Vedic Astrology',
     seoDescription:
@@ -12,8 +29,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readingTime: '6 min read',
     author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
-    coverImage: '/images/vedic-relationship-compatibility-blog.svg',
-    coverAlt: 'Concentric lunar and Venusian planetary orbits representing emotional compatibility in Vedic astrology',
+    coverImage: '/blogs-images/Vedic Astrology Relationship Harmony.webp',
+    coverAlt: 'Featured article graphic for understanding relationship compatibility through Vedic astrology',
     excerpt:
       'True compatibility in Jyotish goes far deeper than popular sun-sign comparisons. Discover how emotional rhythm, communication, and timing shape partnership harmony.',
     featured: true,
@@ -60,6 +77,23 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'how-kundli-matching-works-vedic-astrology',
+    faqs: [
+      {
+        question: 'Is 18 out of 36 points a good Kundli match?',
+        answer:
+          'Eighteen is a commonly used reference point in Ashtakoota Guna Milan, not a final verdict. A fuller assessment also considers both charts, Navamsha, relevant dosha factors, timing, and the couple’s real-life circumstances.',
+      },
+      {
+        question: 'Does Manglik Dosha always prevent a marriage?',
+        answer:
+          'No. Manglik indications need to be assessed in the whole chart, including possible cancellations and supporting factors. A single label should not be used by itself to accept or reject a proposal.',
+      },
+      {
+        question: 'What information is needed for a Kundli matching reading?',
+        answer:
+          'The birth date, local birth time if known, and birthplace for both people are useful. If a time is uncertain, share the uncertainty rather than guessing; the astrologer can explain which parts of the comparison remain reliable.',
+      },
+    ],
     title: 'How Kundli Matching Works in Vedic Astrology',
     seoTitle: 'How Kundli Matching Works in Vedic Astrology',
     seoDescription:
@@ -69,8 +103,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readingTime: '5 min read',
     author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
-    coverImage: '/images/vedic-kundli-matching-ashtakoota.svg',
-    coverAlt: 'North Indian Lagna and Ashtakoota Kundli matching chart illustration for marriage compatibility',
+    coverImage: '/blogs-images/Vedic Kundli Matching and Marriage Harmony.webp',
+    coverAlt: 'Vedic Kundli matching and marriage harmony illustrated with astrology charts',
     excerpt:
       'Ashtakoota Guna Milan is widely known, yet an accurate marriage compatibility review requires examining both charts holistically.',
     sections: [
@@ -106,6 +140,23 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'understanding-marriage-delays-astrology',
+    faqs: [
+      {
+        question: 'Which chart factors are considered when discussing marriage timing?',
+        answer:
+          'A traditional reading may review the 7th house and its lord, Venus or Jupiter where relevant, the Navamsha, and the running Dasha periods. The factors are considered together rather than using one placement as a fixed prediction.',
+      },
+      {
+        question: 'Can astrology give an exact date for marriage?',
+        answer:
+          'Astrology cannot guarantee an exact wedding date. It may be used to discuss broader supportive or demanding periods, while proposals, personal decisions, family circumstances, and practical arrangements determine what actually happens.',
+      },
+      {
+        question: 'Does a delay in marriage mean that marriage will not happen?',
+        answer:
+          'A delay alone does not establish that conclusion. In Jyotish, timing is considered alongside the full chart and lived circumstances; a reading should explain uncertainty without creating fear or promising a specific result.',
+      },
+    ],
     title: 'Understanding Marriage Delays Through Vedic Astrology',
     seoTitle: 'Understanding Marriage Delays in Vedic Astrology',
     seoDescription:
@@ -115,8 +166,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readingTime: '5 min read',
     author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
-    coverImage: '/images/vedic-marriage-timing-astrology.svg',
-    coverAlt: 'Brass celestial calendar and planetary orbits representing marriage timing and Dasha periods in Vedic astrology',
+    coverImage: '/blogs-images/Understanding Marriage Delays Through Vedic Astrology.webp',
+    coverAlt: 'Understanding marriage delays through Vedic astrology with planetary timing and Kundli charts',
     excerpt:
       'Delays in marriage can feel discouraging, especially amid family expectations. In Jyotish, delayed timing often reflects maturation rather than denial.',
     sections: [
@@ -151,6 +202,23 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'important-factors-before-marriage',
+    faqs: [
+      {
+        question: 'What should a couple discuss before getting married?',
+        answer:
+          'Alongside any chart reading, couples benefit from discussing values, communication, finances, family boundaries, location, and expectations about daily life. Astrology should support thoughtful conversation, not replace mutual consent or practical planning.',
+      },
+      {
+        question: 'Should a couple decide to marry based only on Kundli matching?',
+        answer:
+          'No. Kundli matching is one traditional perspective, not a substitute for knowing each other, freely choosing the relationship, and discussing practical compatibility. A score alone cannot decide whether a marriage is right for two people.',
+      },
+      {
+        question: 'What can a broader compatibility review add beyond a score?',
+        answer:
+          'A broader review can explain the factors behind the score, consider Navamsha and timing, and identify topics the couple may want to discuss. It cannot remove the need for honest communication or guarantee marital happiness.',
+      },
+    ],
     title: 'Important Factors to Consider Before Marriage',
     seoTitle: 'Important Factors Before Marriage | Astro Naveen Sharma',
     seoDescription:
@@ -160,8 +228,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readingTime: '5 min read',
     author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
-    coverImage: '/images/vedic-pre-marriage-factors-checklist.svg',
-    coverAlt: 'Dual North Indian Kundli squares connected by a golden bridge symbolizing pre-marriage planetary alignment',
+    coverImage: '/blogs-images/Vedic Astrology Before Marriage Checklist.webp',
+    coverAlt: 'Vedic astrology before-marriage checklist with Kundli and compatibility factors',
     excerpt:
       'Before marriage, a personalised Vedic reading looks at the 7th house, marriage-related houses, planetary periods, family readiness, and compatibility between the couple.',
     sections: [
@@ -212,6 +280,23 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },  {
     slug: 'career-professional-life-vedic-astrology',
+    faqs: [
+      {
+        question: 'Which houses and charts are often considered for career questions?',
+        answer:
+          'A Vedic career discussion commonly considers the 10th house and its lord, supporting houses such as the 6th and 11th, and the Dashamsha (D-10) when birth-time accuracy allows. The running Dasha is used for timing context.',
+      },
+      {
+        question: 'Can a birth chart choose the right career for me?',
+        answer:
+          'A chart may be discussed as one reflective input about work preferences, strengths, and timing. It cannot choose a profession for you or replace your skills, interests, research, and advice from qualified career professionals.',
+      },
+      {
+        question: 'Can astrology guarantee a job offer or promotion?',
+        answer:
+          'No. A consultation cannot guarantee hiring, promotion, or business success. It can discuss traditional timing indicators while preparation, qualifications, employer decisions, and market conditions remain decisive.',
+      },
+    ],
     title: 'Career and Professional Life in Vedic Astrology',
     seoTitle: 'Career and Professional Life in Vedic Astrology',
     seoDescription:
@@ -221,8 +306,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readingTime: '6 min read',
     author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
-    coverImage: '/images/blog-career-dashamsha-astrology.svg',
-    coverAlt: 'Ascending golden Dashamsha steps and compass star representing career direction in Vedic astrology',
+    coverImage: '/blogs-images/Vedic Astrology Career Path Guide.webp',
+    coverAlt: 'Vedic astrology career path guide with 10th house and Dashamsha chart',
     excerpt:
       'From choosing between employment and entrepreneurship to navigating workplace transitions, discover how the 10th house and D-10 chart frame professional timing.',
     sections: [
@@ -253,6 +338,23 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'what-to-expect-online-astrology-consultation',
+    faqs: [
+      {
+        question: 'What happens during an online Vedic astrology consultation?',
+        answer:
+          'After a private enquiry and appointment confirmation, you speak with the astrologer by voice or video. The session focuses on your main question, relevant chart factors, timing context, and practical reflection; it is not a guaranteed prediction.',
+      },
+      {
+        question: 'What should I prepare before an online astrology session?',
+        answer:
+          'Have your birth date, local birth time if known, and birthplace ready. Write down two or three priority questions and a short timeline of the situation, and use a quiet place with a reliable connection.',
+      },
+      {
+        question: 'Can I ask questions during the consultation?',
+        answer:
+          'Yes. The session is a conversation, so you can ask for chart terms or timing to be explained in plain language. Preparing your main questions in advance helps leave enough time to discuss the most important points.',
+      },
+    ],
     title: 'What to Expect During an Online Astrology Consultation',
     seoTitle: 'What to Expect in an Online Astrology Consultation',
     seoDescription:
@@ -262,8 +364,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readingTime: '4 min read',
     author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
-    coverImage: '/images/online-astrology-consultation-preparation.svg',
-    coverAlt: 'Consultation notebook and Vedic birth chart checklist for preparing an online astrology session',
+    coverImage: '/blogs-images/Online Astrology Consultation Guide.webp',
+    coverAlt: 'Online astrology consultation guide with birth chart and preparation checklist',
     excerpt:
       'New to online Jyotish consultations? Here is how to prepare your birth details, frame clear questions, and get the most from your private session.',
     sections: [
@@ -295,6 +397,23 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'vedic-astrology-consultation-for-nris',
+    faqs: [
+      {
+        question: 'Can I speak with a Vedic astrologer online from another country?',
+        answer:
+          'Yes. Online voice or video consultations can be requested from overseas. Share the city and time zone where you will take the call so the coordinator can propose and confirm a suitable appointment time.',
+      },
+      {
+        question: 'Do I need to convert my birth time to Indian Standard Time?',
+        answer:
+          'No. Share the birth date, recorded local time, and birthplace as they were recorded. Do not convert the time yourself; mention if it is approximate so the chart can be assessed with appropriate limits.',
+      },
+      {
+        question: 'Can family members in India join an overseas consultation?',
+        answer:
+          'If you would like a family member to join, mention it when enquiring and confirm that everyone is comfortable participating. The coordinator can clarify the format before the appointment is confirmed.',
+      },
+    ],
     title: 'Vedic Astrology Consultation for NRIs & Global Families',
     seoTitle: 'Vedic Astrology Consultation for NRIs | Astro Naveen Sharma',
     seoDescription:
@@ -304,8 +423,8 @@ export const BLOG_POSTS: BlogPost[] = [
     readingTime: '5 min read',
     author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
-    coverImage: '/images/nri-global-online-vedic-astrology.svg',
-    coverAlt: 'Connected world time zones globe illustration for NRI and international online Vedic astrology consultations',
+    coverImage: '/blogs-images/Vedic Astrology Career Path Guide.webp',
+    coverAlt: 'Vedic astrology consultation guide for NRIs and global families',
     excerpt:
       'Living abroad brings rewarding opportunities alongside unique family and cultural questions. Learn how online consultations bridge time zones seamlessly.',
     sections: [

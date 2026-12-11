@@ -105,7 +105,7 @@ export default async function LocationLandingPage({ params }: { params: Promise<
               <p className="mt-5 text-base leading-relaxed text-slate-sage sm:text-lg">{data.intro}</p>
               <p className="mt-3 text-base leading-relaxed text-slate-sage">{data.localContext}</p>
               <div className="mt-8 flex flex-wrap gap-3.5">
-                <Link href={`/book-consultation/?country=${encodeURIComponent(data.parentCountryName ?? data.name)}`} className="inline-flex items-center gap-2 rounded-full bg-copper px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-copper-hover">
+                <Link href={`/book-consultation/?country=${encodeURIComponent(data.parentCountryName ?? data.name)}`} className="primary-cta inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold">
                   <Calendar className="h-4 w-4" aria-hidden="true" /><span>Book Consultation in {data.name}</span>
                 </Link>
                 <Link href="/services/" className="inline-flex items-center gap-2 rounded-full border border-teal-deep/25 bg-white px-6 py-3.5 text-sm font-semibold text-teal-deep transition-colors hover:bg-oat"><span>Explore Services</span></Link>

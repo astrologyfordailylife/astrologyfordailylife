@@ -20,7 +20,7 @@ import { serviceUrl } from '@/lib/urls';
 export const metadata = buildPageMetadata({
   title: 'Astrology Services – Love, Marriage & Family Solutions',
   description:
-    'Personalised online Vedic astrology services from Astro Naveen Sharma: love, husband-wife harmony, marriage matching, family peace, career and spiritual guidance.',
+    'Personalised online Vedic astrology services from Astro Naveen Sharma: love, marriage, family, career and spiritual guidance.',
   path: '/services/',
   keywords: [
     'love problem solution',
@@ -30,6 +30,10 @@ export const metadata = buildPageMetadata({
     'family problem solution astrology',
     'career business astrology',
     'visa PR astrology guidance',
+    'money and financial concerns astrology',
+    'Grah Dasha astrology guidance',
+    'Kaal Sarp Dosh consultation',
+    'health and peace of mind guidance',
     'Kundli matching specialist',
     'online astrology services',
   ],
@@ -42,6 +46,7 @@ export default function ServicesOverviewPage() {
     'Relationships & Marriage',
     'Family & Life',
     'Career & Global',
+    'Kundli & Spiritual Guidance',
   ] as const;
 
   return (
@@ -52,7 +57,7 @@ export default function ServicesOverviewPage() {
             type: 'CollectionPage',
             title: 'Astrology Services – Love, Marriage & Family Solutions',
             description:
-              'Personalised online Vedic astrology services from Astro Naveen Sharma: love, husband-wife harmony, marriage matching, family peace, career and spiritual guidance.',
+              'Personalised online Vedic astrology services from Astro Naveen Sharma: love, marriage, family, career and spiritual guidance.',
             path: '/services/',
             image: '/images/vedic-relationship-compatibility-kundli.svg',
             about: 'Vedic Astrology Consultation Services',
@@ -89,7 +94,7 @@ export default function ServicesOverviewPage() {
           <div className="mt-7 flex flex-nowrap items-center justify-center gap-2 sm:gap-3.5 lg:justify-start">
             <Link
               href="/book-consultation/"
-              className="inline-flex shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-copper px-3.5 py-2.5 text-[11px] font-semibold text-white shadow-sm transition-colors hover:bg-copper-hover min-[375px]:px-4 min-[375px]:text-xs sm:gap-2 sm:px-6 sm:py-3 sm:text-sm"
+              className="primary-cta inline-flex shrink-0 items-center justify-center gap-1.5 whitespace-nowrap rounded-full px-3.5 py-2.5 text-[11px] font-semibold min-[375px]:px-4 min-[375px]:text-xs sm:gap-2 sm:px-6 sm:py-3 sm:text-sm"
             >
               <Calendar className="h-3.5 w-3.5 shrink-0 sm:h-4 sm:w-4" aria-hidden="true" />
               <span>Book a Consultation</span>
@@ -105,7 +110,7 @@ export default function ServicesOverviewPage() {
       </section>
 
       <section aria-label="Consultation service categories" className="border-b border-border-warm bg-white py-10">
-        <div className="mx-auto grid max-w-7xl gap-5 px-4 sm:px-6 md:grid-cols-3 lg:px-8">
+        <div className="mx-auto grid max-w-7xl gap-5 px-4 sm:px-6 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
           {categories.map((category) => {
             const artwork = SERVICE_CATEGORY_ARTWORK[category];
             const categoryId = category.toLowerCase().replace(/ & /g, '-').replace(/\s+/g, '-');
@@ -120,8 +125,9 @@ export default function ServicesOverviewPage() {
                     src={artwork.src}
                     alt={artwork.alt}
                     fill
+                    quality={90}
                     sizes="(max-width: 768px) 100vw, 33vw"
-                    className="object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                    className="object-cover"
                   />
                 </div>
                 <div className="flex items-center justify-between p-4">
@@ -164,8 +170,9 @@ export default function ServicesOverviewPage() {
                               src={artwork.src}
                               alt={artwork.alt}
                               fill
+                              quality={90}
                               sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                              className="object-cover transition-transform duration-300 group-hover:scale-105"
+                              className="object-cover"
                             />
                           </Link>
                           <div className="p-6 pb-0">
@@ -241,7 +248,9 @@ export default function ServicesOverviewPage() {
               Frequently Asked Questions About Services
             </h2>
           </div>
-          <FaqAccordion faqs={SERVICES_HUB_FAQS} />
+          <div id="page-faqs">
+            <FaqAccordion faqs={SERVICES_HUB_FAQS} />
+          </div>
         </div>
       </section>
 
@@ -257,7 +266,7 @@ export default function ServicesOverviewPage() {
           <div className="mt-6">
             <Link
               href="/book-consultation/"
-              className="inline-flex items-center gap-2 rounded-full bg-copper px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-copper-hover"
+              className="primary-cta inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold"
             >
               <Calendar className="h-4 w-4" aria-hidden="true" />
               <span>Book a Private Consultation</span>

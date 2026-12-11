@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, Search } from 'lucide-react';
@@ -12,7 +12,10 @@ interface BlogListingClientProps {
   posts: BlogPost[];
 }
 
-const POSTS_PER_PAGE = 4;
+const POSTS_PER_PAGE = 6;
+
+const listingPosts = (posts: BlogPost[]) =>
+  posts.filter((post) => !post.featured);
 
 export function BlogListingClient({ posts }: BlogListingClientProps) {
   const [selectedCategory, setSelectedCategory] = useState<'All' | BlogCategory>(
@@ -21,14 +24,40 @@ export function BlogListingClient({ posts }: BlogListingClientProps) {
   const [query, setQuery] = useState('');
   const [page, setPage] = useState(1);
 
+  // Support deep links like /blog/?q=marriage (the SearchAction target).
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    const initialQuery = params.get('q') ?? '';
+    if (initialQuery) {
+      setQuery(initialQuery);
+    }
+  }, []);
+
+  // Keep the input in sync and update the URL (so /blog/?q=... is shareable).
+  const handleQueryChange = (value: string) => {
+    setQuery(value);
+    setPage(1);
+    const params = new URLSearchParams(window.location.search);
+    const trimmed = value.trim();
+    if (trimmed) {
+      params.set('q', trimmed);
+    } else {
+      params.delete('q');
+    }
+    const search = params.toString();
+    window.history.replaceState(null, '', search ? `/blog/?${search}` : '/blog/');
+  };
+
   const categories = useMemo(() => {
-    const unique = Array.from(new Set(posts.map((p) => p.category)));
+    const unique = Array.from(
+      new Set(listingPosts(posts).map((post) => post.category)),
+    );
     return ['All', ...unique] as const;
   }, [posts]);
 
   const filteredPosts = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return posts.filter((post) => {
+    return listingPosts(posts).filter((post) => {
       const matchesCat =
         selectedCategory === 'All' || post.category === selectedCategory;
       const matchesQuery =
@@ -83,8 +112,7 @@ export function BlogListingClient({ posts }: BlogListingClientProps) {
             type="search"
             value={query}
             onChange={(e) => {
-              setQuery(e.target.value);
-              setPage(1);
+              handleQueryChange(e.target.value);
             }}
             placeholder="Search articles..."
             aria-label="Search astrology articles"
@@ -104,7 +132,7 @@ export function BlogListingClient({ posts }: BlogListingClientProps) {
           </p>
         </div>
       ) : (
-        <div className="grid gap-7 md:grid-cols-2">
+        <div className="grid gap-7 md:grid-cols-2 lg:grid-cols-3">
           {paginated.map((post) => (
             <article
               key={post.slug}
@@ -118,8 +146,8 @@ export function BlogListingClient({ posts }: BlogListingClientProps) {
                   src={post.coverImage}
                   alt={post.coverAlt}
                   fill
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                  className="object-cover"
+                  sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                  className="object-contain"
                 />
               </Link>
               <div className="flex flex-1 flex-col justify-between p-6">

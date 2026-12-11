@@ -69,7 +69,7 @@ export function createOrganizationSchema() {
     legalName: SITE_CONFIG.brandName,
     slogan: SITE_CONFIG.tagline,
     url: buildCanonicalUrl('/'),
-    logo: { '@type': 'ImageObject', url: `${base()}/icon.svg` },
+    logo: { '@type': 'ImageObject', url: `${base()}/images/Astro Naveen Sharma Vedic Emblem.webp` },
     description: SITE_CONFIG.description,
     knowsLanguage: SITE_CONFIG.languages,
     areaServed: SITE_CONFIG.servedCountries.map((c) => ({ '@type': 'Country', name: c })),
@@ -102,7 +102,7 @@ export function createServiceSchema(options: {
 }) {
   const imageUrl = options.image
     ? (options.image.startsWith('http') ? options.image : `${base()}${options.image}`)
-    : `${base()}/images/astro-naveen-sharma-vedic-astrologer-hero.jpg`;
+    : `${base()}/images/astro-naveen-sharma-vedic-astrologer-hero.png`;
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -147,10 +147,6 @@ export function createLocalBusinessSchema(options: { name: string; urlSlug: stri
     areaServed: { '@type': 'AdministrativeArea', name: options.areaName },
     ...(options.country ? { address: { '@type': 'PostalAddress', addressCountry: options.country } } : {}),
     priceRange: 'INR',
-    openingHoursSpecification: {
-      '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],
-      opens: '10:00', closes: '20:00',
-    },
   };
 }
 
@@ -189,7 +185,7 @@ export function createBlogPostingSchema(options: {
     datePublished: options.publishedAt,
     dateModified: options.updatedAt ?? options.publishedAt,
     author: { '@type': 'Person', '@id': `${base()}/about-astro-naveen-sharma/#person`, name: options.author },
-    publisher: { '@type': 'Organization', '@id': `${base()}/#organization`, name: SITE_CONFIG.brandName, logo: { '@type': 'ImageObject', url: `${base()}/icon.svg` } },
+    publisher: { '@type': 'Organization', '@id': `${base()}/#organization`, name: SITE_CONFIG.brandName, logo: { '@type': 'ImageObject', url: `${base()}/images/Astro Naveen Sharma Vedic Emblem.webp` } },
     image: [{
       '@type': 'ImageObject',
       url: imageUrl,
@@ -246,7 +242,7 @@ export function createHomeWebPageSchema() {
     publisher: { '@id': `${base()}/#organization` },
     primaryImageOfPage: {
       '@type': 'ImageObject',
-      url: `${base()}/images/astro-naveen-sharma-vedic-astrologer-hero.jpg`,
+      url: `${base()}/images/astro-naveen-sharma-vedic-astrologer-hero.png`,
     },
     about: { '@type': 'Thing', name: 'Vedic Astrology, Love & Marriage Problem Solutions' },
     speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#hero-heading', '#aeo-quick-answers', '#quick-answer'] },

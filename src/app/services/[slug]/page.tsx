@@ -82,7 +82,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
               <h1 id="hero-heading" className="mt-4 font-display text-4xl font-semibold text-teal-deep sm:text-5xl">{service.title}</h1>
               <p className="mt-5 text-base leading-relaxed text-slate-sage sm:text-lg">{service.overview}</p>
               <div className="mt-7 flex flex-wrap gap-3.5">
-                <Link href={`/book-consultation/?service=${encodeURIComponent(service.slug)}`} className="inline-flex items-center gap-2 rounded-full bg-copper px-7 py-3.5 text-sm font-semibold text-white transition-colors hover:bg-copper-hover">
+                <Link href={`/book-consultation/?service=${encodeURIComponent(service.slug)}`} className="primary-cta inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold">
                   <Calendar className="h-4 w-4" aria-hidden="true" /><span>Book Consultation for This Topic</span>
                 </Link>
                 <Link href="/contact/" className="inline-flex items-center gap-2 rounded-full border border-teal-deep/25 bg-white px-6 py-3.5 text-sm font-semibold text-teal-deep transition-colors hover:bg-oat"><span>Ask a Question</span></Link>
@@ -94,6 +94,7 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
                   src={artwork.src}
                   alt={artwork.alt}
                   fill
+                  quality={90}
                   sizes="(max-width: 1024px) 100vw, 33vw"
                   className="object-cover"
                 />

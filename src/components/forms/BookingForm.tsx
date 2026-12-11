@@ -23,10 +23,11 @@ const TIMEZONES = [
 ];
 
 const TIME_SLOTS = [
-  'Morning (8:00 AM – 12:00 PM local)',
-  'Afternoon (12:00 PM – 4:00 PM local)',
-  'Evening (4:00 PM – 8:00 PM local)',
-  'Late Evening (8:00 PM – 10:00 PM local)',
+  'Any time (flexible preference)',
+  'Morning (local time)',
+  'Afternoon (local time)',
+  'Evening (local time)',
+  'Overnight (local time)',
 ];
 
 interface BookingFormProps {
@@ -524,7 +525,7 @@ export function BookingForm({
           <button
             type="submit"
             disabled={submitting}
-            className="inline-flex items-center gap-2 rounded-full bg-copper px-7 py-3 text-sm font-semibold text-white transition-colors hover:bg-copper-hover disabled:opacity-60"
+            className="primary-cta inline-flex items-center gap-2 rounded-full px-7 py-3 text-sm font-semibold"
           >
             {submitting ? (
               <>

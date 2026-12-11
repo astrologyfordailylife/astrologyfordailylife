@@ -1,3 +1,5 @@
+import type { FaqItem } from '@/types/site';
+
 export type BlogCategory =
   | 'Love & Relationships'
   | 'Marriage & Compatibility'
@@ -31,6 +33,7 @@ export interface BlogPost {
   excerpt: string;
   featured?: boolean;
   sections: BlogSection[];
+  faqs: FaqItem[];
   relatedServiceSlugs: string[];
   relatedPostSlugs: string[];
 }
