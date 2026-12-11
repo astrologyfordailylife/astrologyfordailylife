@@ -31,8 +31,8 @@ export const metadata = buildPageMetadata({
     'Indian astrologer in New Zealand',
     'NRI astrology consultation',
   ],
-  ogImage: '/images/locations-worldwide-online-astrology.jpg',
-  ogImageAlt: 'Antique brass armillary sphere on world map beside pocket watch, tablet star chart, and lit diya for global online astrology consultations',
+  ogImage: '/images/vedic-global-journey-consultation.webp',
+  ogImageAlt: 'Vedic astrology consultation with a globe and birth chart representing clients in different countries',
 });
 
 export default function LocationsHubPage() {
@@ -49,7 +49,7 @@ export default function LocationsHubPage() {
             description:
               'Online Vedic astrology consultations across India, Canada, Australia, the UK, the US and New Zealand, plus major Indian cities, scheduled around your time zone.',
             path: '/locations/',
-            image: '/images/locations-worldwide-online-astrology.jpg',
+            image: '/images/vedic-global-journey-consultation.webp',
             about: 'Global Online Vedic Astrology Consultation Locations',
             speakableSelectors: ['h1', 'h2'],
           }),
@@ -84,8 +84,8 @@ export default function LocationsHubPage() {
             </div>
             <div className="relative aspect-[16/9] overflow-hidden rounded-2xl border border-border-warm bg-oat lg:col-span-5">
               <Image
-                src="/images/locations-worldwide-online-astrology.jpg"
-                alt="Antique brass armillary sphere on a world map beside a pocket watch, celestial star chart tablet, and lit diya for worldwide online consultations"
+                src="/images/vedic-global-journey-consultation.webp"
+                alt="Vedic astrology consultation with a globe and birth chart representing clients in different countries"
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 42vw"

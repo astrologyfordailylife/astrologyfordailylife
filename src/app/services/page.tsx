@@ -37,7 +37,7 @@ export const metadata = buildPageMetadata({
     'Kundli matching specialist',
     'online astrology services',
   ],
-  ogImage: '/images/vedic-relationship-compatibility-kundli.svg',
+  ogImage: '/images/vedic-kundli-compatibility-guidance.webp',
   ogImageAlt: 'Vedic birth chart compatibility diagram for love, marriage, family, and career astrology services',
 });
 
@@ -59,7 +59,7 @@ export default function ServicesOverviewPage() {
             description:
               'Personalised online Vedic astrology services from Astro Naveen Sharma: love, marriage, family, career and spiritual guidance.',
             path: '/services/',
-            image: '/images/vedic-relationship-compatibility-kundli.svg',
+            image: '/images/vedic-kundli-compatibility-guidance.webp',
             about: 'Vedic Astrology Consultation Services',
             speakableSelectors: ['h1', 'h2'],
           }),

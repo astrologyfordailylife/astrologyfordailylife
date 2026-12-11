@@ -5,36 +5,36 @@ import { getServiceArtwork, SERVICES } from '@/data/services';
 import { SITE_CONFIG } from '@/data/site';
 import { blogUrl, buildCanonicalUrl, locationUrl, serviceUrl } from '@/lib/urls';
 
-const CONTENT_UPDATED = new Date('2026-12-09T00:00:00.000Z');
+const CONTENT_UPDATED = new Date('2026-12-11T00:00:00.000Z');
 const BASE_URL = SITE_CONFIG.siteUrl.replace(/\/+$/, '');
 const imageUrl = (path: string) => `${BASE_URL}${path}`;
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticImages: Record<string, string[]> = {
     '/': [
-      imageUrl('/images/astro-naveen-sharma-vedic-astrologer-hero.png'),
-      imageUrl('/images/vedic-relationship-compatibility-home-section.jpg'),
-      imageUrl('/images/vedic-celestial-hero.jpg'),
+      imageUrl('/images/vedic-astrologer-online-consultation.webp'),
+      imageUrl('/images/vedic-family-harmony-consultation.webp'),
+      imageUrl('/images/vedic-global-journey-consultation.webp'),
     ],
     '/about-astro-naveen-sharma/': [
-      imageUrl('/images/astro-naveen-sharma-portrait.jpg'),
+      imageUrl('/images/vedic-astrologer-naveen-sharma-portrait.webp'),
     ],
     '/services/': [
-      imageUrl('/images/vedic-relationship-compatibility-kundli.svg'),
-      imageUrl('/images/vedic-family-guidance-north-star.svg'),
-      imageUrl('/images/vedic-career-dashamsha-guidance.svg'),
+      imageUrl('/images/vedic-kundli-compatibility-guidance.webp'),
+      imageUrl('/images/vedic-family-harmony-consultation.webp'),
+      imageUrl('/images/vedic-career-business-consultation.webp'),
     ],
     '/locations/': [
-      imageUrl('/images/locations-worldwide-online-astrology.jpg'),
+      imageUrl('/images/vedic-visa-pr-foreign-settlement.webp'),
     ],
     '/blog/': [
-      imageUrl('/images/vedic-relationship-compatibility-blog.svg'),
+      imageUrl('/blogs-images/Vedic Astrology Relationship Harmony.webp'),
     ],
     '/contact/': [
-      imageUrl('/images/contact-astro-naveen-sharma-study.jpg'),
+      imageUrl('/images/vedic-astrologer-online-consultation.webp'),
     ],
     '/book-consultation/': [
-      imageUrl('/images/booking-private-online-consultation.jpg'),
+      imageUrl('/images/vedic-astrologer-online-consultation.webp'),
     ],
   };
 
@@ -73,8 +73,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     images: [
       imageUrl(
         loc.kind === 'country' && loc.urlSlug !== 'astrologer-in-india'
-          ? '/images/online-vedic-astrology-consultation.svg'
-          : '/images/vedic-astrology-consultation-hero-art.svg',
+        ? '/images/vedic-global-journey-consultation.webp'
+        : '/images/vedic-astrologer-online-consultation.webp',
       ),
     ],
   }));

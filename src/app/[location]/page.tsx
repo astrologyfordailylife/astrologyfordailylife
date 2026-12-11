@@ -32,8 +32,8 @@ export async function generateMetadata({ params }: { params: Promise<{ location:
   if (!data) return {};
   const locationImage =
     data.kind === 'country' && data.urlSlug !== 'astrologer-in-india'
-      ? '/images/online-vedic-astrology-consultation.svg'
-      : '/images/vedic-astrology-consultation-hero-art.svg';
+      ? '/images/vedic-global-journey-consultation.webp'
+      : '/images/vedic-astrologer-online-consultation.webp';
   return buildPageMetadata({
     title: data.seoTitle,
     description: data.seoDescription,
@@ -74,8 +74,8 @@ export default async function LocationLandingPage({ params }: { params: Promise<
 
   const locationImage =
     data.kind === 'country' && data.urlSlug !== 'astrologer-in-india'
-      ? '/images/online-vedic-astrology-consultation.svg'
-      : '/images/vedic-astrology-consultation-hero-art.svg';
+      ? '/images/vedic-global-journey-consultation.webp'
+      : '/images/vedic-astrologer-online-consultation.webp';
 
   return (
     <>
@@ -116,8 +116,8 @@ export default async function LocationLandingPage({ params }: { params: Promise<
                 <Image
                   src={
                     data.kind === 'country' && data.urlSlug !== 'astrologer-in-india'
-                      ? '/images/online-vedic-astrology-consultation.svg'
-                      : '/images/vedic-astrology-consultation-hero-art.svg'
+                      ? '/images/vedic-global-journey-consultation.webp'
+                      : '/images/vedic-astrologer-online-consultation.webp'
                   }
                   alt={`Online Vedic astrology consultation for clients in ${data.name} with live Kundli chart analysis`}
                   fill

@@ -26,8 +26,8 @@ export const metadata = buildPageMetadata({
     'online astrologer phone number',
     'book astrology consultation',
   ],
-  ogImage: '/images/contact-astro-naveen-sharma-study.jpg',
-  ogImageAlt: 'Sunlit Vedic astrologer reception table with white lotus flowers in a copper bowl, brass bell, and palm-leaf manuscripts',
+  ogImage: '/images/vedic-astrologer-online-consultation.webp',
+  ogImageAlt: 'Astro Naveen Sharma discussing a Vedic birth chart with a client during an online consultation',
 });
 
 export default function ContactPage() {
@@ -41,7 +41,7 @@ export default function ContactPage() {
             description:
               'Get in touch with Astro Naveen Sharma for private online astrology consultation enquiries across India, Canada, Australia, the UK, USA, and New Zealand.',
             path: '/contact/',
-            image: '/images/contact-astro-naveen-sharma-study.jpg',
+            image: '/images/vedic-astrologer-online-consultation.webp',
             about: 'Contact Astro Naveen Sharma',
             speakableSelectors: ['h1', 'h2'],
           }),
@@ -75,8 +75,8 @@ export default function ContactPage() {
 
               <div className="relative mt-8 aspect-[16/9] overflow-hidden rounded-2xl border border-border-warm bg-white editorial-shadow">
                 <Image
-                  src="/images/contact-astro-naveen-sharma-study.jpg"
-                  alt="Sunlit Vedic astrologer reception study with white lotus and jasmine in a copper bowl, brass bell, and palm-leaf manuscripts"
+                  src="/images/vedic-astrologer-online-consultation.webp"
+                  alt="Astro Naveen Sharma discussing a Vedic birth chart with a client during an online consultation"
                   fill
                   priority
                   sizes="(max-width: 1024px) 100vw, 40vw"

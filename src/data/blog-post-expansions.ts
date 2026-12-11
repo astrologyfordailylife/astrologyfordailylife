@@ -1,6 +1,47 @@
 import type { ContentSection } from '@/types/content';
 
 export const POST_EXPANSIONS: Record<string, ContentSection[]> = {
+  'inter-caste-love-marriage-family-guidance': [
+    {
+      id: 'talking-through-differences',
+      heading: 'Talk Through the Differences Before They Become Assumptions',
+      paragraphs: [
+        'Couples sometimes postpone practical conversations because they expect family opposition to be the only challenge. In reality, a shared relationship can include different customs, languages, expectations around festivals, and ideas about caring for parents. Discussing these subjects early is not a test of love; it is a way to make everyday expectations visible.',
+        'Try comparing what each of you means by family involvement. One partner may expect regular visits and shared decisions, while the other may understand independence as a sign of respect. Neither expectation is automatically correct. Ask what each person needs, where there is room to adapt, and which boundaries are important to maintain.',
+        'It is also useful to name the practical details: where you might live, how household costs will be managed, whether either person expects to relocate, and which traditions you want to carry forward. A relationship can honour both backgrounds without requiring either partner to erase their identity.',
+        'If a subject becomes too difficult to resolve alone, consider speaking with a qualified couples counsellor or another neutral professional. That support can help you listen and negotiate; it is separate from any astrological reading.',
+      ],
+    },
+    {
+      id: 'astrology-without-social-bias',
+      heading: 'Use Astrology Without Turning It Into a Social Verdict',
+      paragraphs: [
+        'Traditional chart matching has often been used within family-led marriage decisions. When a couple is already in a relationship, the same methods should be applied with care: they may offer a symbolic lens on temperament and timing, but they cannot measure a person’s character by caste, community, or family status.',
+        'A meaningful consultation explains which chart factors are being considered and how much weight they carry. It should not present a single Guna score, Manglik label, or planetary placement as proof that a relationship must continue or end. The couple’s consent and lived experience remain central.',
+        'Before sharing someone else’s birth details, ask for their permission. A partner can choose to participate in a joint reading, share only their own details, or decline entirely. Respecting that choice is part of treating the relationship seriously.',
+        'If you hear an absolute prediction, ask what evidence and tradition it relies on, what could alter the interpretation, and what the astrologer cannot know. A practitioner who welcomes reasonable questions is more helpful than one who asks you to accept a verdict without explanation.',
+      ],
+    },
+    {
+      id: 'making-a-family-plan',
+      heading: 'Make a Family Plan Together, Not Under Pressure',
+      paragraphs: [
+        'There is no single script for telling a family about a relationship. A plan can start with the relative most likely to listen, followed by a wider conversation when both partners feel prepared. Agree in advance on who will speak, what you want the family to understand, and what you will do if the discussion turns disrespectful.',
+        'A first conversation does not need to settle every question about a wedding. It can simply make the relationship known and leave space for people to process the news. Give each other time afterwards to talk privately about what went well, what felt difficult, and whether the next step should happen soon or later.',
+        'Family acceptance may take time, and some relatives may not agree. The couple should decide together how much ongoing contact is healthy and what boundaries to set. No astrological timing window can remove the need for practical planning, mutual support, and a willingness to make decisions.',
+        'If a meeting is arranged with an astrologer or elder, confirm that both partners are comfortable attending and that the purpose is clear. It should not become a setting where one person is pressured into a decision they do not want.',
+      ],
+    },
+    {
+      id: 'questions-for-a-consultation',
+      heading: 'Questions to Bring to a Marriage Guidance Session',
+      paragraphs: [
+        'A focused session is more useful when you know what kind of clarity you are seeking. You might ask how the astrologer approaches compatibility beyond a score, what can be assessed if a birth time is uncertain, or how a timing discussion should be understood without treating it as a guaranteed date.',
+        'You can also ask how the session will handle privacy, whether both partners need to attend, and whether any suggested practice is optional. The answers should be straightforward. You should not be asked to buy a product or accept a ritual as the price of being told whether your relationship is valid.',
+        'Most importantly, bring questions that support your own conversation: What do we still need to discuss? How can we approach our families respectfully? What practical decisions have we not made yet? A chart may prompt reflection, but the couple decides what to do with that reflection.',
+      ],
+    },
+  ],
   'understanding-relationship-compatibility-vedic-astrology': [
     {
       id: 'moon-nakshatra',
@@ -212,6 +253,26 @@ export const POST_EXPANSIONS: Record<string, ContentSection[]> = {
         "A common pattern is a strong ninth house with a weaker tenth in the early years abroad, and a profiler that improves after Saturn or Jupiter moves through a supportive point. Clients often describe three difficult years followed by a breakthrough that feels sudden but was years in preparation.",
         "Credential recognition is a recurring issue. The chart cannot process a degree equivalency, but it can show when the effort of re-qualification is worth making and when a different route is more likely to succeed.",
         "Families should be careful with these readings. A chart that suggests a good career abroad does not mean a move should be made immediately, and it does not remove the practical requirements of a visa or a job offer.",
+      ],
+    },
+    {
+      id: 'job-change-checklist',
+      heading: 'A Practical Checklist Before Changing Jobs',
+      paragraphs: [
+        'A favourable period in an astrology reading is not a substitute for checking whether a new role is viable. Before resigning, review the written offer, compensation, benefits, probation terms, work location, notice period, and the stability of the employer. Where anything is unclear, get the details in writing and seek qualified advice if needed.',
+        'Compare the role with your actual priorities. A higher title may come with a longer commute, less flexibility, or work that does not build the skills you want. Make a short list of non-negotiables and trade-offs, then discuss the offer with someone who understands your profession and finances.',
+        'If you are still searching, treat a timing discussion as a prompt to prepare: refresh your portfolio, update your CV, reconnect with trusted contacts, and set a realistic application routine. These steps improve readiness regardless of what a chart suggests.',
+        'For a difficult workplace, separate the decision to leave from the decision about when to leave. If your health or safety is at risk, seek appropriate professional help promptly rather than waiting for an astrological window.',
+      ],
+    },
+    {
+      id: 'starting-a-small-business',
+      heading: 'Starting or Restructuring a Small Business',
+      paragraphs: [
+        'Entrepreneurial questions involve more than timing. Before committing savings, test the business idea with potential customers, estimate fixed and variable costs, understand regulatory requirements, and decide how long you can operate before the venture needs to earn a reliable income.',
+        'If you are considering a business partner, discuss ownership, decision-making authority, workload, access to accounts, and how either person can exit. Put the agreement in writing with help from a qualified legal or financial professional. A chart comparison cannot replace due diligence or a clear contract.',
+        'Astrology can be used as a reflective framework for choosing when to review a plan or take a measured step. It cannot predict demand, guarantee profit, or remove market risk. Avoid borrowing or investing money you cannot afford to lose based solely on a forecast.',
+        'A grounded reading should leave you with questions to investigate and a realistic next step—not pressure to launch immediately. Revisit the plan against actual customer feedback and financial results as the business develops.',
       ],
     },
   ],

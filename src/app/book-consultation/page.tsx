@@ -26,8 +26,8 @@ export const metadata = buildPageMetadata({
     'WhatsApp astrology consultation',
     'online Jyotish appointment India NRI',
   ],
-  ogImage: '/images/booking-private-online-consultation.jpg',
-  ogImageAlt: 'Linen-bound appointment journal, brass fountain pen, sandalwood mala, lit diya, and tea cup for booking an online astrology consultation',
+  ogImage: '/images/vedic-astrologer-online-consultation.webp',
+  ogImageAlt: 'Astro Naveen Sharma discussing a Vedic birth chart with a client during an online consultation',
 });
 
 export default async function BookConsultationPage({
@@ -46,7 +46,7 @@ export default async function BookConsultationPage({
             description:
               'Request a private online astrology consultation with Astro Naveen Sharma. Select your service, country, time zone, and preferred date in five quick steps.',
             path: '/book-consultation/',
-            image: '/images/booking-private-online-consultation.jpg',
+            image: '/images/vedic-astrologer-online-consultation.webp',
             about: 'Online Vedic Astrology Appointment Booking',
             speakableSelectors: ['h1', 'h2'],
           }),
@@ -84,8 +84,8 @@ export default async function BookConsultationPage({
             </div>
             <div className="relative aspect-[16/9] overflow-hidden rounded-2xl border border-border-warm bg-white editorial-shadow lg:col-span-5">
               <Image
-                src="/images/booking-private-online-consultation.jpg"
-                alt="Peaceful desk with open appointment journal, brass fountain pen, sandalwood mala, and lit diya for private online astrology booking"
+                src="/images/vedic-astrologer-online-consultation.webp"
+                alt="Astro Naveen Sharma discussing a Vedic birth chart with a client during an online consultation"
                 fill
                 priority
                 sizes="(max-width: 1024px) 100vw, 40vw"

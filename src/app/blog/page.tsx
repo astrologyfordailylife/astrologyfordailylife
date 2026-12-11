@@ -33,8 +33,8 @@ export const metadata = buildPageMetadata({
     'Dashamsha D-10 career astrology',
     'NRI Vedic astrology guide',
   ],
-  ogImage: '/images/vedic-relationship-compatibility-blog.svg',
-  ogImageAlt: 'Concentric lunar and Venusian planetary orbits representing Vedic astrology articles and relationship guides',
+  ogImage: '/blogs-images/Vedic Astrology Relationship Harmony.webp',
+  ogImageAlt: 'Illustration for a guide to relationship compatibility through Vedic astrology',
 });
 
 export default function BlogPage() {
@@ -50,7 +50,7 @@ export default function BlogPage() {
             description:
               'Read thoughtful articles on Vedic astrology, Kundli matching, relationship compatibility, marriage timing, and online consultations for India and NRIs.',
             path: '/blog/',
-            image: '/images/vedic-relationship-compatibility-blog.svg',
+            image: '/blogs-images/Vedic Astrology Relationship Harmony.webp',
             about: 'Vedic Astrology Articles & Kundli Guides',
             speakableSelectors: ['h1', 'h2'],
           }),

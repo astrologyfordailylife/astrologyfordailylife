@@ -24,7 +24,7 @@ export function buildPageMetadata({
   path,
   keywords = [],
   ogType = 'website',
-  ogImage = '/images/online-vedic-astrology-consultation.svg',
+  ogImage = '/images/vedic-astrologer-online-consultation.webp',
   ogImageAlt,
   noIndex = false,
   publishedTime,

@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     url: '/404/',
     images: [
       {
-        url: '/images/online-vedic-astrology-consultation.svg',
+        url: '/images/vedic-astrologer-online-consultation.webp',
         width: 1200,
         height: 630,
         alt: 'Vedic astrology consultation with Astro Naveen Sharma featuring a traditional Kundli birth chart and lit diya lamp',

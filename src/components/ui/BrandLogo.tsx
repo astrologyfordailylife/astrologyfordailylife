@@ -21,7 +21,7 @@ export function BrandLogo({ inverted = false }: BrandLogoProps) {
         }`}
       >
         <Image
-          src="/images/Astro Naveen Sharma Vedic Emblem.webp"
+          src="/images/astro-naveen-sharma-vedic-emblem.webp"
           alt="Astro Naveen Sharma Vedic Emblem"
           width={40}
           height={40}

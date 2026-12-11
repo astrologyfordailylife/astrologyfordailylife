@@ -62,7 +62,7 @@ export const metadata: Metadata = {
     description: SITE_CONFIG.description,
     images: [
       {
-        url: `${SITE_CONFIG.siteUrl.replace(/\/+$/, '')}/images/online-vedic-astrology-consultation.svg`,
+        url: `${SITE_CONFIG.siteUrl.replace(/\/+$/, '')}/images/vedic-astrologer-online-consultation.webp`,
         width: 1200,
         height: 630,
         alt: 'Vedic astrology consultation with Astro Naveen Sharma featuring a traditional Kundli birth chart and lit diya lamp',
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     description: SITE_CONFIG.description,
     images: [
       {
-        url: `${SITE_CONFIG.siteUrl.replace(/\/+$/, '')}/images/online-vedic-astrology-consultation.svg`,
+        url: `${SITE_CONFIG.siteUrl.replace(/\/+$/, '')}/images/vedic-astrologer-online-consultation.webp`,
         alt: 'Vedic astrology consultation with Astro Naveen Sharma featuring a traditional Kundli birth chart and lit diya lamp',
       },
     ],
@@ -92,9 +92,9 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: '/images/Astro Naveen Sharma Vedic Emblem.webp',
-    shortcut: '/images/Astro Naveen Sharma Vedic Emblem.webp',
-    apple: '/images/Astro Naveen Sharma Vedic Emblem.webp',
+    icon: '/images/astro-naveen-sharma-vedic-emblem.webp',
+    shortcut: '/images/astro-naveen-sharma-vedic-emblem.webp',
+    apple: '/images/astro-naveen-sharma-vedic-emblem.webp',
   },
   manifest: '/manifest.webmanifest',
 };

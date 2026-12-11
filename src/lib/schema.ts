@@ -20,7 +20,7 @@ export function createPersonSchema() {
     name: SITE_CONFIG.astrologerName,
     jobTitle: 'Vedic Astrologer & Spiritual Consultant',
     url: buildCanonicalUrl('/about-astro-naveen-sharma/'),
-    image: `${base()}/images/astro-naveen-sharma-portrait.jpg`,
+    image: `${base()}/images/vedic-astrologer-naveen-sharma-portrait.webp`,
     worksFor: { '@type': 'Organization', '@id': `${base()}/#organization`, name: SITE_CONFIG.brandName, url: buildCanonicalUrl('/') },
     description:
       'Vedic astrologer offering personalised online astrology consultations for love, marriage, husband-wife, family, health and career concerns.',
@@ -69,7 +69,7 @@ export function createOrganizationSchema() {
     legalName: SITE_CONFIG.brandName,
     slogan: SITE_CONFIG.tagline,
     url: buildCanonicalUrl('/'),
-    logo: { '@type': 'ImageObject', url: `${base()}/images/Astro Naveen Sharma Vedic Emblem.webp` },
+    logo: { '@type': 'ImageObject', url: `${base()}/images/astro-naveen-sharma-vedic-emblem.webp` },
     description: SITE_CONFIG.description,
     knowsLanguage: SITE_CONFIG.languages,
     areaServed: SITE_CONFIG.servedCountries.map((c) => ({ '@type': 'Country', name: c })),
@@ -102,7 +102,7 @@ export function createServiceSchema(options: {
 }) {
   const imageUrl = options.image
     ? (options.image.startsWith('http') ? options.image : `${base()}${options.image}`)
-    : `${base()}/images/astro-naveen-sharma-vedic-astrologer-hero.png`;
+    : `${base()}/images/vedic-astrologer-online-consultation.webp`;
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -138,7 +138,7 @@ export function createLocalBusinessSchema(options: { name: string; urlSlug: stri
     '@id': `${base()}/${options.urlSlug}/#localbusiness`,
     name: `${SITE_CONFIG.astrologerName} – ${options.name}`,
     url: buildCanonicalUrl(`/${options.urlSlug}/`),
-    image: `${base()}/images/astro-naveen-sharma-portrait.jpg`,
+    image: `${base()}/images/vedic-astrologer-naveen-sharma-portrait.webp`,
     telephone: SITE_CONFIG.phoneDisplay,
     description: `Private online Vedic astrology consultations for clients in ${options.areaName}. Serving people searching for an astrologer near me in ${options.areaName} via secure voice and video call.`,
     provider: { '@type': 'Person', '@id': `${base()}/about-astro-naveen-sharma/#person`, name: SITE_CONFIG.astrologerName },
@@ -185,7 +185,7 @@ export function createBlogPostingSchema(options: {
     datePublished: options.publishedAt,
     dateModified: options.updatedAt ?? options.publishedAt,
     author: { '@type': 'Person', '@id': `${base()}/about-astro-naveen-sharma/#person`, name: options.author },
-    publisher: { '@type': 'Organization', '@id': `${base()}/#organization`, name: SITE_CONFIG.brandName, logo: { '@type': 'ImageObject', url: `${base()}/images/Astro Naveen Sharma Vedic Emblem.webp` } },
+    publisher: { '@type': 'Organization', '@id': `${base()}/#organization`, name: SITE_CONFIG.brandName, logo: { '@type': 'ImageObject', url: `${base()}/images/astro-naveen-sharma-vedic-emblem.webp` } },
     image: [{
       '@type': 'ImageObject',
       url: imageUrl,
@@ -242,7 +242,7 @@ export function createHomeWebPageSchema() {
     publisher: { '@id': `${base()}/#organization` },
     primaryImageOfPage: {
       '@type': 'ImageObject',
-      url: `${base()}/images/astro-naveen-sharma-vedic-astrologer-hero.png`,
+      url: `${base()}/images/vedic-astrologer-online-consultation.webp`,
     },
     about: { '@type': 'Thing', name: 'Vedic Astrology, Love & Marriage Problem Solutions' },
     speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#hero-heading', '#aeo-quick-answers', '#quick-answer'] },

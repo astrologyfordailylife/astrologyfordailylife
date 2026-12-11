@@ -32,8 +32,8 @@ const SERVICE_ARTWORK_BY_SLUG: Record<string, { src: string; alt: string }> = {
     alt: 'A couple discussing relationship compatibility beside Vedic Kundli charts and a lit diya',
   },
   'inter-caste-love-marriage-guidance': {
-    src: '/images/vedic-astrology-emblem-logo.webp',
-    alt: 'Intertwined celestial rings and sacred lotus geometry representing inter-caste love marriage compatibility and family harmony',
+    src: '/images/vedic-astrologer-online-consultation.webp',
+    alt: 'Astro Naveen Sharma reviewing a Vedic birth chart during a private online consultation',
   },
   'marriage-problem-solution': {
     src: '/images/vedic-wedding-rituals-matching.webp',
@@ -64,8 +64,8 @@ const SERVICE_ARTWORK_BY_SLUG: Record<string, { src: string; alt: string }> = {
     alt: 'Laptop displaying a Vedic Kundli birth chart beside an antique globe and diya for foreign travel, visa, and PR astrology guidance',
   },
   'job-business-problem-solution': {
-    src: '/images/vedic-career-business-consultation.webp',
-    alt: 'Gold-ink Vedic Dashamsha D-10 chart, brass compass, and fountain pen on a dark walnut desk for job and business astrology',
+    src: '/images/vedic-global-journey-consultation.webp',
+    alt: 'Vedic astrology guidance for overseas career opportunities, with a birth chart and globe',
   },
   'money-financial-concerns-astrology': {
     src: '/images/vedic-career-business-consultation.webp',

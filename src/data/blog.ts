@@ -2,6 +2,99 @@ import type { BlogPost } from '@/types/blog';
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'inter-caste-love-marriage-family-guidance',
+    faqs: [
+      {
+        question: 'Can Vedic astrology decide whether an inter-caste marriage should happen?',
+        answer:
+          'No. A chart reading cannot make that decision for a couple or their families. At most, it offers a traditional perspective on compatibility and timing; consent, safety, shared values, and the couple’s own choices come first.',
+      },
+      {
+        question: 'Can astrology guarantee that both families will accept the relationship?',
+        answer:
+          'No. Astrology cannot control another person’s response or guarantee family approval. A reading may help a couple reflect on timing and prepare for a respectful conversation, but acceptance depends on the people involved.',
+      },
+      {
+        question: 'What birth details are useful for a compatibility discussion?',
+        answer:
+          'If both partners freely agree to share them, their recorded birth dates, local birth times, and birthplaces can support a fuller chart comparison. If a time is uncertain or details are unavailable, say so; do not guess or share someone’s private information without permission.',
+      },
+    ],
+    title: 'Inter-Caste Love Marriage: Compatibility, Family Conversations & Vedic Astrology',
+    seoTitle: 'Inter-Caste Love Marriage Guidance | Vedic Astrology',
+    seoDescription:
+      'A respectful guide to inter-caste love marriage, family conversations, consent, and how Vedic astrology may offer perspective without promising approval.',
+    category: 'Marriage & Compatibility',
+    publishedAt: '2026-12-11',
+    readingTime: '8 min read',
+    author: 'Astro Naveen Sharma',
+    authorRole: 'Vedic Astrologer & Spiritual Consultant',
+    coverImage: '/images/vedic-family-harmony-consultation.webp',
+    coverAlt: 'A couple discussing marriage compatibility with a Vedic astrologer and Kundli chart',
+    excerpt:
+      'Inter-caste couples often balance commitment with family expectations. Learn how to keep consent, practical planning, and respectful conversation at the centre while treating astrology as perspective—not a verdict.',
+    sections: [
+      {
+        id: 'love-across-communities',
+        heading: 'A Relationship Is More Than a Community Difference',
+        paragraphs: [
+          'When two people from different castes or communities choose a relationship, the questions they face can involve family tradition, social expectations, language, faith, and where they will build a life together. Those are real conversations, but they do not determine a couple’s worth or the quality of their commitment.',
+          'A useful starting point is to speak directly with one another about what each person wants, what feels difficult, and what support they can offer each other. A horoscope cannot have that conversation on a couple’s behalf, and no compatibility score should override either person’s freely expressed choice.',
+        ],
+      },
+      {
+        id: 'what-chart-comparison-can-offer',
+        heading: 'What a Vedic Chart Comparison Can—and Cannot—Offer',
+        paragraphs: [
+          'In Jyotish, a compatibility discussion may consider both birth charts, the Moon and Nakshatra, the 7th house and its lord, Venus, Navamsha (D-9), and relevant planetary periods. Ashtakoota Guna Milan may be one reference point, but it is not a complete assessment of two people or their future.',
+          'A careful reading describes the tradition being used, explains uncertainty, and treats each factor in context. It does not label a community as favourable or unfavourable, predict that a family must agree, or claim that a ritual can change someone else’s decision. If the birth time is uncertain, that limitation should be made clear before discussing fine chart details.',
+        ],
+      },
+      {
+        id: 'preparing-family-conversations',
+        heading: 'Preparing for a Respectful Family Conversation',
+        paragraphs: [
+          'Before speaking with relatives, agree as a couple on the essentials: whether both of you want marriage, what you are ready to share, which questions you still need to resolve, and what boundaries you will keep if the conversation becomes heated. A shared plan can prevent one partner from carrying the entire emotional burden.',
+          'Choose a calm time and, if helpful, begin with a trusted relative who is willing to listen. Explain the relationship in your own words, make room for genuine questions, and avoid turning the discussion into a contest over who is right. It can help to discuss practical matters openly, including living arrangements, finances, religious or cultural customs, and how each family will be included.',
+          'There is no obligation to disclose private birth details, messages, or personal history to relatives. Share only what both partners are comfortable sharing. A chart reading can be one optional way to structure a conversation, not a document that either family is entitled to demand.',
+        ],
+      },
+      {
+        id: 'compatibility-beyond-kundli-score',
+        heading: 'Compatibility Beyond a Kundli Score',
+        paragraphs: [
+          'A lasting partnership is shaped by everyday behaviour as well as tradition: how partners handle disagreement, share responsibilities, make financial decisions, and respond when one family needs support. These questions deserve direct answers rather than being left to a score or prediction.',
+          'If you do compare charts, use the discussion to identify topics worth exploring—not to issue a pass-or-fail verdict. Ask what a particular factor is traditionally understood to mean, what other chart details could change that interpretation, and where the astrologer is uncertain. Then compare those reflections with what you know from your real relationship.',
+        ],
+        bulletPoints: [
+          'Can both partners express disagreement without fear or pressure?',
+          'Have you discussed where you will live and how family responsibilities will be shared?',
+          'Are both people choosing the relationship freely and able to set boundaries?',
+          'Does any proposed spiritual practice feel voluntary, affordable, and safe?',
+        ],
+      },
+      {
+        id: 'choosing-support',
+        heading: 'Choosing Support That Respects Your Autonomy',
+        paragraphs: [
+          'A supportive consultation should explain its limits, respect confidentiality, and leave decisions with the couple. Be cautious of anyone who promises guaranteed approval, predicts harm to frighten you, or insists that expensive gemstones, rituals, or payments are necessary to secure a marriage.',
+          'If family opposition involves threats, coercion, or immediate danger, prioritise personal safety and seek help from trusted people or qualified local support. Astrology is not a substitute for counselling, legal advice, or emergency assistance. A session is appropriate only when it feels voluntary and does not increase risk.',
+          'For couples who want a traditional perspective, an inter-caste love-marriage consultation can review compatibility and possible timing for family dialogue while keeping the discussion grounded. It should help you think more clearly—not tell you whom you must marry or promise how another person will respond.',
+        ],
+      },
+    ],
+    relatedServiceSlugs: [
+      'inter-caste-love-marriage-guidance',
+      'marriage-problem-solution',
+      'family-problem-solution',
+    ],
+    relatedPostSlugs: [
+      'important-factors-before-marriage',
+      'how-kundli-matching-works-vedic-astrology',
+      'understanding-relationship-compatibility-vedic-astrology',
+    ],
+  },
+  {
     slug: 'understanding-relationship-compatibility-vedic-astrology',
     faqs: [
       {
@@ -303,7 +396,8 @@ export const BLOG_POSTS: BlogPost[] = [
       'How Vedic astrology examines the 10th house, Dashamsha (D-10) chart, and planetary periods to offer clarity on career crossroads.',
     category: 'Career & Business',
     publishedAt: '2026-10-15',
-    readingTime: '6 min read',
+    updatedAt: '2026-12-11',
+    readingTime: '9 min read',
     author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
     coverImage: '/blogs-images/Vedic Astrology Career Path Guide.webp',
@@ -423,7 +517,7 @@ export const BLOG_POSTS: BlogPost[] = [
     readingTime: '5 min read',
     author: 'Astro Naveen Sharma',
     authorRole: 'Vedic Astrologer & Spiritual Consultant',
-    coverImage: '/blogs-images/Vedic Astrology Career Path Guide.webp',
+    coverImage: '/blogs-images/Vedic Astrology for Global Families.webp',
     coverAlt: 'Vedic astrology consultation guide for NRIs and global families',
     excerpt:
       'Living abroad brings rewarding opportunities alongside unique family and cultural questions. Learn how online consultations bridge time zones seamlessly.',
