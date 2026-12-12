@@ -26,6 +26,9 @@ export const metadata: Metadata = {
   creator: SITE_CONFIG.astrologerName,
   publisher: SITE_CONFIG.brandName,
   category: 'Astrology & Spiritual Guidance',
+  verification: {
+    google: 'wamSaNPgIsScM93bFGmGuwGqAJYf60xkbK99Z2u9cx0',
+  },
   keywords: [
     'astrology for daily life',
     'astrology guidance',
