@@ -244,6 +244,10 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
     readingFocus:
       'In a French‑based consultation the seventh house and its lord receive prominent attention, especially where marriage, long‑term partnership, or cross‑border relationships are concerned. The ninth house—luck, higher learning, and foreign travel—is also examined, since many clients have ties to India or are considering relocation. The tenth house and its lord reflect career, public reputation, and professional mobility, which is particularly relevant for clients navigating the French job market or considering a move abroad. The Dasha system is carefully mapped to the client\'s current period, looking for planetary periods that activate marriage‑related houses, career‑shifting influences, or family‑focused themes. Navamsha (D‑9) chart analysis is standard, especially for marriage‑related questions, as it provides a deeper layer of compatibility assessment. Transits of Jupiter (the great benefic) and Saturn (the taskmaster) are monitored for timing, as Jupiter often signals expansion, opportunity, and favourable windows, while Saturn may indicate delays, karmic lessons, or necessary restrictions. The astrologer will typically highlight periods that “favor” certain actions rather than guaranteeing outcomes, honoring the method\'s ethical language of tendencies and probabilities. For clients in France, the practical question is often “when is a good time to initiate this conversation, file this application, or have this difficult family discussion,” and the reading aims to provide a realistic window based on the chart rather than a deterministic prediction.',
     scheduling: SCHEDULING_24_7,
+    localNuance:
+      'For clients balancing family expectations in India with an independent life in France, the reading keeps both contexts in view without assuming that one should take priority.',
+    closing:
+      'If you are in France and the question involves a decision across borders, bring the dates and people affected. That gives the reading a practical starting point.',
   },
 
   'astrologer-in-germany': {
