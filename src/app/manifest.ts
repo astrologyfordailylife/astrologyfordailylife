@@ -12,12 +12,12 @@ export default function manifest(): MetadataRoute.Manifest {
     theme_color: '#0e2623',
     icons: [
       {
-        src: '/images/astro-naveen-sharma-vedic-emblem.webp',
+        src: '/images/vedic-om-symbol-logo.webp',
         sizes: 'any',
         type: 'image/webp',
       },
       {
-        src: '/images/astro-naveen-sharma-vedic-emblem.webp',
+        src: '/images/vedic-om-symbol-logo.webp',
         sizes: 'any',
         type: 'image/webp',
         purpose: 'maskable',

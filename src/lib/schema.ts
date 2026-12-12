@@ -69,7 +69,7 @@ export function createOrganizationSchema() {
     legalName: SITE_CONFIG.brandName,
     slogan: SITE_CONFIG.tagline,
     url: buildCanonicalUrl('/'),
-    logo: { '@type': 'ImageObject', url: `${base()}/images/astro-naveen-sharma-vedic-emblem.webp` },
+    logo: { '@type': 'ImageObject', url: `${base()}/images/vedic-om-symbol-logo.webp` },
     description: SITE_CONFIG.description,
     knowsLanguage: SITE_CONFIG.languages,
     areaServed: SITE_CONFIG.servedCountries.map((c) => ({ '@type': 'Country', name: c })),
@@ -185,7 +185,7 @@ export function createBlogPostingSchema(options: {
     datePublished: options.publishedAt,
     dateModified: options.updatedAt ?? options.publishedAt,
     author: { '@type': 'Person', '@id': `${base()}/about-astro-naveen-sharma/#person`, name: options.author },
-    publisher: { '@type': 'Organization', '@id': `${base()}/#organization`, name: SITE_CONFIG.brandName, logo: { '@type': 'ImageObject', url: `${base()}/images/astro-naveen-sharma-vedic-emblem.webp` } },
+    publisher: { '@type': 'Organization', '@id': `${base()}/#organization`, name: SITE_CONFIG.brandName, logo: { '@type': 'ImageObject', url: `${base()}/images/vedic-om-symbol-logo.webp` } },
     image: [{
       '@type': 'ImageObject',
       url: imageUrl,

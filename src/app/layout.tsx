@@ -92,9 +92,9 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: '/images/astro-naveen-sharma-vedic-emblem.webp',
-    shortcut: '/images/astro-naveen-sharma-vedic-emblem.webp',
-    apple: '/images/astro-naveen-sharma-vedic-emblem.webp',
+    icon: '/images/vedic-om-symbol-logo.webp',
+    shortcut: '/images/vedic-om-symbol-logo.webp',
+    apple: '/images/vedic-om-symbol-logo.webp',
   },
   manifest: '/manifest.webmanifest',
 };

@@ -21,11 +21,11 @@ export function BrandLogo({ inverted = false }: BrandLogoProps) {
         }`}
       >
         <Image
-          src="/images/astro-naveen-sharma-vedic-emblem.webp"
-          alt="Astro Naveen Sharma Vedic Emblem"
+          src="/images/vedic-om-symbol-logo.webp"
+          alt="Vedic Om symbol, logo of Astrology For Daily Life"
           width={40}
           height={40}
-          className="object-contain"
+          className="rounded-full object-contain"
         />
       </span>
       <span className="flex min-w-0 flex-col leading-tight">
