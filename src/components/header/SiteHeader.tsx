@@ -98,7 +98,7 @@ export function SiteHeader() {
   return (
     <>
       {/* Slim utility bar: brand promise + contact access */}
-      <div className="site-topbar border-b border-white/20 text-alabaster md:hidden">
+      <div className="border-b border-jade-soft/60 bg-teal-deep text-alabaster md:hidden">
         <div className="mx-auto flex h-9 max-w-7xl items-center justify-between gap-1 px-2 text-[10px] leading-none sm:gap-2 sm:px-4 sm:text-[11px]">
           <span className="inline-flex shrink-0 items-center gap-1 whitespace-nowrap font-medium">
             <Clock className="h-3 w-3 text-bronze" aria-hidden="true" />
@@ -128,7 +128,7 @@ export function SiteHeader() {
           )}
         </div>
       </div>
-      <div className="site-topbar hidden border-b border-white/20 text-alabaster md:block">
+      <div className="hidden border-b border-jade-soft/60 bg-teal-deep text-alabaster md:block">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-2 text-[11.5px] sm:px-6 lg:px-8">
           <p className="inline-flex items-center gap-1.5 font-medium tracking-wide text-bronze">
             <Sparkles className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />

@@ -300,7 +300,7 @@ const TRUST_STRIP_SECTION = (
       <div className='grid grid-cols-3 divide-x divide-white/20'>
         {CREDIBILITY_STATS.map((stat) => (
           <div key={stat.label} className='flex flex-col items-center px-2 text-center'>
-            <span className='font-display text-lg font-bold leading-tight text-[#fff2c7] sm:text-2xl'>
+            <span className='font-display text-lg font-bold leading-tight text-bronze sm:text-2xl'>
               {stat.value}
             </span>
             <span className='mt-1 text-[10px] leading-snug text-alabaster/85 sm:text-sm'>

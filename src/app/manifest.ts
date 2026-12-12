@@ -8,8 +8,8 @@ export default function manifest(): MetadataRoute.Manifest {
     description: `${SITE_CONFIG.tagline} Private online Vedic astrology consultations with ${SITE_CONFIG.astrologerName}.`,
     start_url: '/',
     display: 'standalone',
-    background_color: '#fff7eb',
-    theme_color: '#a23c04',
+    background_color: '#fbf9f5',
+    theme_color: '#0e2623',
     icons: [
       {
         src: '/images/astro-naveen-sharma-vedic-emblem.webp',
