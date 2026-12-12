@@ -235,4 +235,154 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
     closing:
       'If you are in Chhattisgarh and the family is involved in the question, it helps to say at the start who is taking part and who is not.',
   },
+
+  'astrologer-in-france': {
+    context:
+      'France hosts one of Europe\'s largest and most established Vedic astrology communities, with significant populations of Indian immigrants, NRIs, and second-generation descendants who maintain deep cultural connections to Jyotish traditions. The French Indian community, particularly in Paris, Lyon, Marseille, Nice, and Toulouse, often bridges two worlds: the pragmatic, forward-looking culture of France and the ancient, tradition-bound wisdom of Vedic astrology. Many consult regularly not only for personal guidance but also to maintain family ties, arrange marriages across continents, and navigate the unique challenges of diaspora life. Online consultations have made Vedic astrology accessible even in smaller French cities and rural areas, though the majority of serious practitioners and clients remain concentrated in the major metropolitan areas where Indian cultural centers, temples, and community associations provide support networks. The community\'s relationship with astrology is nuanced—while some approach it as a spiritual tradition passed down through generations, others view it as a practical decision-making tool especially relevant during major life transitions such as marriage, career changes, or settlement questions. Seasonal festivals like Diwali, Holi, and Navratri often see spikes in consultation requests, as these times are traditionally considered auspicious for new beginnings, financial investments, and family ceremonies. The French timezone (CET/CEST) also means that scheduling sessions requires careful coordination, especially for those with family in India where IST (UTC+5:30) creates a significant time difference that often influences when calls can realistically take place.',
+    commonQuestions:
+      'Clients based in France frequently raise marriage‑ and compatibility‑related questions, especially those involving partners in India or cross‑border unions.',
+    readingFocus:
+      'In a French‑based consultation the seventh house and its lord receive prominent attention, especially where marriage, long‑term partnership, or cross‑border relationships are concerned. The ninth house—luck, higher learning, and foreign travel—is also examined, since many clients have ties to India or are considering relocation. The tenth house and its lord reflect career, public reputation, and professional mobility, which is particularly relevant for clients navigating the French job market or considering a move abroad. The Dasha system is carefully mapped to the client\'s current period, looking for planetary periods that activate marriage‑related houses, career‑shifting influences, or family‑focused themes. Navamsha (D‑9) chart analysis is standard, especially for marriage‑related questions, as it provides a deeper layer of compatibility assessment. Transits of Jupiter (the great benefic) and Saturn (the taskmaster) are monitored for timing, as Jupiter often signals expansion, opportunity, and favourable windows, while Saturn may indicate delays, karmic lessons, or necessary restrictions. The astrologer will typically highlight periods that “favor” certain actions rather than guaranteeing outcomes, honoring the method\'s ethical language of tendencies and probabilities. For clients in France, the practical question is often “when is a good time to initiate this conversation, file this application, or have this difficult family discussion,” and the reading aims to provide a realistic window based on the chart rather than a deterministic prediction.',
+    scheduling: SCHEDULING_24_7,
+  },
+
+  'astrologer-in-germany': {
+    context:
+      'Germany’s Indian diaspora is concentrated in Berlin, Munich, Frankfurt, Hamburg, and Stuttgart.',
+    commonQuestions:
+      'Recurring questions from Germany include marriage proposals involving families in two countries and long-distance relationships.',
+    readingFocus:
+      'For German clients the 7th house is read with attention to cross-border ties, and the Dasha is examined for timing windows.',
+    scheduling: SCHEDULING_24_7,
+    localNuance:
+      'Clients often appreciate sessions confirmed in their local German time zone.',
+    closing:
+      'If you are in Germany and carrying a decision that affects people on both sides of the ocean, bring the decision.',
+  },
+
+  'astrologer-in-uae': {
+    context:
+      'The UAE Indian community in Dubai, Abu Dhabi, Sharjah, and Al Ain frequently consults on marriage timing and career moves.',
+    commonQuestions:
+      'Questions from the UAE commonly involve marriage timing, job changes, and family matters while managing expatriate life.',
+    readingFocus:
+      'The reading often examines the 9th and 12th houses alongside the 7th, since residence abroad is central.',
+    scheduling: SCHEDULING_24_7,
+    localNuance:
+      'Expatriate life often means decisions are made quickly and revisited later.',
+    closing:
+      'If you are in the UAE and the question involves a visa, a wedding, or both, bring the dates you are working with.',
+  },
+
+  'astrologer-in-kanpur': {
+    context:
+      'Kanpur’s mix of industrial, trading, and traditional families brings questions about marriage and business.',
+    commonQuestions:
+      'Marriage timing and Kundli matching are the most common questions, often with family deadlines attached.',
+    readingFocus:
+      'In Kanpur readings the 7th and 2nd houses are examined for marriage and money, with Mangal Dosha and family pressure coming up often.',
+    scheduling: SCHEDULING_24_7,
+    localNuance:
+      'A common pressure: a reading requested by a parent on behalf of an adult child, with the child not present.',
+    closing:
+      'If you are in Kanpur and the question has a deadline set by someone else, bring that deadline.',
+  },
+
+  'astrologer-in-nashik': {
+    context:
+      'Nashik’s blend of spiritual heritage and growing urban life produces questions about marriage and family.',
+    commonQuestions:
+      'Questions from Nashik commonly involve marriage matching and timing, family disputes, and children\'s education.',
+    readingFocus:
+      'Because many Nashik clients already have a priest relationship, the reading concentrates on explanation rather than ritual advice.',
+    scheduling: SCHEDULING_24_7,
+    localNuance:
+      'Family members often participate in the call here more than in metros, but the session keeps the chart discussion with the person whose chart it is.',
+    closing:
+      'If you are in Nashik and the family is involved in the question, say at the start who is taking part and who is not.',
+  },
+
+  'astrologer-in-karnataka': {
+    context:
+      'Karnataka combines a tech-driven Bangalore with traditional towns across the state.',
+    commonQuestions:
+      'Career and job switching questions dominate, often tied to layoffs or a startup\'s uncertain runway.',
+    readingFocus:
+      'Because so many clients are in technical and entrepreneurial work, the 10th, 6th and 11th houses are read with care.',
+    scheduling: SCHEDULING_24_7,
+    localNuance:
+      'Many clients here are doing well professionally and unhappy privately, and they book a "career" reading when the real question is relational.',
+    closing:
+      'If you are in Karnataka and the presentation of the problem does not match the feeling behind it, bring the feeling too.',
+  },
+
+  'astrologer-in-tamil-nadu': {
+    context:
+      'Tamil Nadu deep respect for tradition combines with modern career and family questions.',
+    commonQuestions:
+      'Marriage timing and horoscope matching with family consensus, career decisions, and children\'s education.',
+    readingFocus:
+      'Because many Tamil Nadu clients already have a temple or family priest relationship, the reading concentrates on explanation rather than ritual advice.',
+    scheduling: SCHEDULING_24_7,
+    localNuance:
+      'An engagement may be informally agreed and someone in the family wants the chart to confirm it.',
+    closing:
+      'If you are in Tamil Nadu and the family is already deeply involved, decide in advance what you will share with them.',
+  },
+
+  'astrologer-in-kolkata': {
+    context:
+      'Kolkata cultural richness and family-centred society bring questions about marriage and household harmony.',
+    commonQuestions:
+      'Marriage timing and Kundli matching are the most common questions, usually with family expectations attached.',
+    readingFocus:
+      'In Kolkata readings the 7th and 4th houses are read together, since marriage is often lived with family nearby.',
+    scheduling: SCHEDULING_24_7,
+    localNuance:
+      'Relatives often arrive at a reading with a verdict already prepared.',
+    closing:
+      'If you are in Kolkata and the question involves family expectations, an online reading gives you privacy without travel.',
+  },
+
+  'astrologer-in-andhra-pradesh': {
+    context:
+      'Andhra Pradesh combines coastal cities with traditional towns, bringing questions about marriage and family.',
+    commonQuestions:
+      'Marriage matching and timing, job changes, and overseas migration are recurring themes.',
+    readingFocus:
+      'The reading explains its method openly and gives reasons rather than verdicts. A second opinion on a dosha already named by a family priest is a legitimate reason to book.',
+    scheduling: SCHEDULING_24_7,
+    localNuance:
+      'A common request is a second opinion on a dosha that a family priest has already named.',
+    closing:
+      'If you are in Andhra Pradesh and already have a reading, bring its conclusions. It is easier to compare than to start again.',
+  },
+
+  'astrologer-in-telangana': {
+    context:
+      'Telangana blends Hyderabad tech sector with traditional family values across the state.',
+    commonQuestions:
+      'Marriage matching and timing, job changes in IT and pharma, and overseas migration are recurring themes.',
+    readingFocus:
+      'Telugu and Urdu-speaking clients sometimes have established references, and a session that does not acknowledge that tends to lose trust.',
+    scheduling: SCHEDULING_24_7,
+    localNuance:
+      'A common request is a second opinion on a dosha already named by a family priest.',
+    closing:
+      'If you are in Telangana and already have a reading, bring its conclusions. It is easier to compare than to start again.',
+  },
+
+  'astrologer-in-uttar-pradesh': {
+    context:
+      'Uttar Pradesh rich spiritual heritage combines with modern career and family questions.',
+    commonQuestions:
+      'Exam results and government job selection are among the most common topics, alongside marriage timing and property matters between brothers.',
+    readingFocus:
+      'The reading often deals with long waiting periods, and the honest conversation is about what to do during them rather than when they end.',
+    scheduling: SCHEDULING_24_7,
+    localNuance:
+      'A caution: exam astrologers sometimes promise selection. No chart guarantees an exam result.',
+    closing:
+      'If you are in Uttar Pradesh and waiting on something that feels out of your hands, bring what you have already done.',
+  },
 };

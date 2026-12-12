@@ -30,6 +30,9 @@ export const LOCATIONS_DROPDOWN: NavDropdownGroup = {
     { label: 'United Kingdom', href: '/astrologer-in-uk/' },
     { label: 'United States', href: '/astrologer-in-usa/' },
     { label: 'New Zealand', href: '/astrologer-in-new-zealand/' },
+    { label: 'France', href: '/astrologer-in-france/' },
+    { label: 'Germany', href: '/astrologer-in-germany/' },
+    { label: 'United Arab Emirates', href: '/astrologer-in-uae/' },
   ],
 };
 

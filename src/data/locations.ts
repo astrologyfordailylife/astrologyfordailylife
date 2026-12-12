@@ -369,6 +369,176 @@ export const LOCATIONS: LocationPageData[] = [
     ],
     published: true,
   },
+  {
+    slug: 'france',
+    urlSlug: 'astrologer-in-france',
+    name: 'France',
+    kind: 'country',
+    seoTitle: 'Vedic Astrologer in France | Astro Naveen Sharma',
+    seoDescription:
+      'Online Vedic astrology consultation in France for Paris, Lyon, Marseille, and Toulouse residents in English and Hindi.',
+    h1: 'Online Vedic Astrology Consultation in France',
+    heroEyebrow: 'ONLINE CONSULTATION FOR FRANCE',
+    intro:
+      'Residents across France—including Paris, Lyon, Marseille, Nice, and Toulouse—can book confidential online Vedic astrology consultations with Astro Naveen Sharma on marriage, career, family, and settlement questions.',
+    localContext:
+      'France’s Indian community is spread across Paris, Lyon, Marseille, and other cities, often balancing French careers with family ties in India. Online sessions let clients consult privately at CET/CEST hours without travel.',
+    timezoneSummary: 'CET / CEST (UTC+1 / UTC+2)',
+    schedulingNote: SCHEDULING_24_7,
+    languagesNote: 'Consultations are conducted in English and Hindi.',
+    keyFocusAreas: [
+      {
+        title: 'Marriage & Compatibility',
+        description: 'Kundli matching and marriage timing guidance for couples in France.',
+      },
+      {
+        title: 'Career & Settlement',
+        description: 'Vedic perspective on job changes, business ventures, and relocation timing.',
+      },
+      {
+        title: 'Family & Cross-Border Ties',
+        description: 'Guidance for balancing life in France with family responsibilities in India.',
+      },
+    ],
+    featuredServiceSlugs: [
+      'marriage-problem-solution',
+      'husband-wife-problem-solution',
+      'job-business-problem-solution',
+      'visa-pr-problem-guidance',
+    ],
+    relatedLocationSlugs: [
+      'astrologer-in-germany',
+      'astrologer-in-uk',
+      'astrologer-in-india',
+    ],
+    faqs: [
+      {
+        question: 'Can I book an online consultation from Paris or Lyon?',
+        answer:
+          'Yes. Online voice and video consultations are available across France at your local time zone.',
+      },
+      {
+        question: 'Are sessions available in English?',
+        answer:
+          'Yes. Astro Naveen Sharma conducts consultations fluently in English, with Hindi also available.',
+      },
+    ],
+    published: true,
+  },
+
+  {
+    slug: 'germany',
+    urlSlug: 'astrologer-in-germany',
+    name: 'Germany',
+    kind: 'country',
+    seoTitle: 'Vedic Astrologer in Germany | Astro Naveen Sharma',
+    seoDescription:
+      'Online Vedic astrology consultation in Germany for Berlin, Munich, Frankfurt, and Hamburg residents.',
+    h1: 'Online Vedic Astrology Consultation in Germany',
+    heroEyebrow: 'ONLINE CONSULTATION FOR GERMANY',
+    intro:
+      'Individuals and families across Germany—including Berlin, Munich, Frankfurt, Hamburg, and Cologne—can connect online with Astro Naveen Sharma for personalised Vedic astrology guidance.',
+    localContext:
+      'Germany’s Indian diaspora is concentrated in Berlin, Munich, Frankfurt, Hamburg, and Stuttgart. Clients often seek clarity on career, marriage, and family matters while managing life between two cultures.',
+    timezoneSummary: 'CET / CEST (UTC+1 / UTC+2)',
+    schedulingNote: SCHEDULING_24_7,
+    languagesNote: 'Sessions are conducted in English and Hindi.',
+    keyFocusAreas: [
+      {
+        title: 'Marriage & Kundli Matching',
+        description: 'Compatibility guidance for couples in Germany and cross-border proposals.',
+      },
+      {
+        title: 'Career & Business Timing',
+        description: 'Chart review for professionals navigating German workplace transitions.',
+      },
+      {
+        title: 'Family & Overseas Ties',
+        description: 'Supportive reflection for family connections between Germany and India.',
+      },
+    ],
+    featuredServiceSlugs: [
+      'marriage-problem-solution',
+      'love-problem-solution',
+      'job-business-problem-solution',
+      'visa-pr-problem-guidance',
+    ],
+    relatedLocationSlugs: [
+      'astrologer-in-france',
+      'astrologer-in-uk',
+      'astrologer-in-india',
+    ],
+    faqs: [
+      {
+        question: 'How are appointments coordinated for Berlin and Munich?',
+        answer:
+          'Share your city and time zone; the coordinator confirms an available slot in your local time before booking.',
+      },
+      {
+        question: 'Is the consultation confidential?',
+        answer:
+          'Yes. Every session is a private one-on-one call between you and Astro Naveen Sharma.',
+      },
+    ],
+    published: true,
+  },
+
+  {
+    slug: 'uae',
+    urlSlug: 'astrologer-in-uae',
+    name: 'United Arab Emirates',
+    kind: 'country',
+    seoTitle: 'Vedic Astrologer in UAE | Astro Naveen Sharma',
+    seoDescription:
+      'Online Vedic astrology consultation in the UAE for Dubai, Abu Dhabi, Sharjah, and Al Ain residents.',
+    h1: 'Online Vedic Astrology Consultation in the UAE',
+    heroEyebrow: 'ONLINE CONSULTATION FOR THE UAE',
+    intro:
+      'Residents across the UAE—including Dubai, Abu Dhabi, Sharjah, and Al Ain—can book private online Vedic astrology consultations with Astro Naveen Sharma on marriage, career, family, and settlement.',
+    localContext:
+      'The UAE’s Indian community in Dubai, Abu Dhabi, Sharjah, and Al Ain frequently consults on marriage timing, career moves, and family matters while managing expatriate life. Online sessions offer privacy and convenience at GST hours.',
+    timezoneSummary: 'GST (UTC+4)',
+    schedulingNote: SCHEDULING_24_7,
+    languagesNote: 'Consultations are available in English and Hindi.',
+    keyFocusAreas: [
+      {
+        title: 'Marriage & Compatibility',
+        description: 'Kundli matching and marriage timing guidance for couples in the UAE.',
+      },
+      {
+        title: 'Career & Overseas Settlement',
+        description: 'Vedic perspective on job transitions, business planning, and relocation.',
+      },
+      {
+        title: 'Family Harmony',
+        description: 'Guidance for maintaining family peace across distances.',
+      },
+    ],
+    featuredServiceSlugs: [
+      'marriage-problem-solution',
+      'husband-wife-problem-solution',
+      'job-business-problem-solution',
+      'visa-pr-problem-guidance',
+    ],
+    relatedLocationSlugs: [
+      'astrologer-in-india',
+      'astrologer-in-uk',
+      'astrologer-in-usa',
+    ],
+    faqs: [
+      {
+        question: 'Can Dubai and Abu Dhabi residents book online?',
+        answer:
+          'Yes. Online consultations are available across the UAE at your local time zone.',
+      },
+      {
+        question: 'Are sessions conducted in English?',
+        answer:
+          'Yes. Astro Naveen Sharma explains Vedic insights clearly in English, with Hindi also available.',
+      },
+    ],
+    published: true,
+  },
 
   // ========================
   // 10 INDIA CITIES & STATES
@@ -976,6 +1146,464 @@ export const LOCATIONS: LocationPageData[] = [
         question: 'Is Hindi supported for consultations?',
         answer:
           'Yes. You can choose either Hindi or English for your session.',
+      },
+    ],
+    published: true,
+  },
+  {
+    slug: 'kanpur',
+    urlSlug: 'astrologer-in-kanpur',
+    name: 'Kanpur',
+    alternateNames: ['Kanpur Nagar'],
+    kind: 'india-location',
+    parentCountryName: 'India',
+    parentCountryUrlSlug: 'astrologer-in-india',
+    seoTitle: 'Vedic Astrologer in Kanpur | Astro Naveen Sharma',
+    seoDescription:
+      'Online Vedic astrology consultation in Kanpur for marriage, career, family, and Kundli compatibility guidance.',
+    h1: 'Online Vedic Astrology Consultation in Kanpur',
+    heroEyebrow: 'ONLINE CONSULTATION IN KANPUR',
+    intro:
+      'Residents of Kanpur and nearby areas can connect online with Astro Naveen Sharma for confidential Vedic astrology consultations on marriage, career, family harmony, and Kundli reading.',
+    localContext:
+      'Kanpur’s mix of industrial, trading, and traditional families brings questions about marriage timing, business stability, and family expectations. Online sessions offer private access without needing to travel.',
+    timezoneSummary: 'IST (UTC+5:30)',
+    schedulingNote: SCHEDULING_24_7,
+    languagesNote: 'Consultations conducted in Hindi and English.',
+    keyFocusAreas: [
+      {
+        title: 'Marriage & Family',
+        description: 'Kundli matching and marriage timing guidance for Kanpur families.',
+      },
+      {
+        title: 'Career & Business',
+        description: 'Vedic perspective on job transitions, trade, and business decisions.',
+      },
+      {
+        title: 'Family Harmony',
+        description: 'Guidance for household peace and generational understanding.',
+      },
+    ],
+    featuredServiceSlugs: [
+      'marriage-problem-solution',
+      'husband-wife-problem-solution',
+      'job-business-problem-solution',
+      'family-problem-solution',
+    ],
+    relatedLocationSlugs: [
+      'astrologer-in-uttar-pradesh',
+      'astrologer-in-india',
+    ],
+    faqs: [
+      {
+        question: 'Can I book from Kanpur without visiting in person?',
+        answer:
+          'Yes. All consultations for Kanpur residents are conducted online via voice or video call.',
+      },
+      {
+        question: 'Is Hindi supported?',
+        answer:
+          'Yes, consultations are available in both Hindi and English.',
+      },
+    ],
+    published: true,
+  },
+  {
+    slug: 'nashik',
+    urlSlug: 'astrologer-in-nashik',
+    name: 'Nashik',
+    kind: 'india-location',
+    parentCountryName: 'India',
+    parentCountryUrlSlug: 'astrologer-in-india',
+    seoTitle: 'Vedic Astrologer in Nashik | Astro Naveen Sharma',
+    seoDescription:
+      'Online Vedic astrology consultation in Nashik for marriage compatibility, career, and family guidance.',
+    h1: 'Online Vedic Astrology Consultation in Nashik',
+    heroEyebrow: 'ONLINE CONSULTATION IN NASHIK',
+    intro:
+      'Residents of Nashik can consult Astro Naveen Sharma online for personalised Vedic astrology guidance on marriage, career, family, and Kundli compatibility.',
+    localContext:
+      'Nashik’s blend of spiritual heritage and growing urban life produces questions about marriage timing, career moves, and family harmony. Online consultations make traditional Jyotish accessible from home.',
+    timezoneSummary: 'IST (UTC+5:30)',
+    schedulingNote: SCHEDULING_24_7,
+    languagesNote: 'Consultations are available in English and Hindi.',
+    keyFocusAreas: [
+      {
+        title: 'Marriage & Kundli Matching',
+        description: 'Compatibility and timing guidance for couples in Nashik.',
+      },
+      {
+        title: 'Career & Work',
+        description: 'Chart review for job changes and business decisions.',
+      },
+      {
+        title: 'Family Peace',
+        description: 'Spiritual guidance for household harmony.',
+      },
+    ],
+    featuredServiceSlugs: [
+      'marriage-problem-solution',
+      'love-problem-solution',
+      'job-business-problem-solution',
+      'family-problem-solution',
+    ],
+    relatedLocationSlugs: [
+      'astrologer-in-mumbai',
+      'astrologer-in-india',
+    ],
+    faqs: [
+      {
+        question: 'Are online consultations available in Nashik?',
+        answer:
+          'Yes. Residents of Nashik can book private online voice or video sessions.',
+      },
+      {
+        question: 'Can I consult in Hindi?',
+        answer:
+          'Yes. Hindi and English are both supported.',
+      },
+    ],
+    published: true,
+  },
+  {
+    slug: 'karnataka',
+    urlSlug: 'astrologer-in-karnataka',
+    name: 'Karnataka',
+    alternateNames: ['Bangalore', 'Bengaluru', 'Mysore', 'Hubli', 'Mangalore'],
+    kind: 'india-location',
+    parentCountryName: 'India',
+    parentCountryUrlSlug: 'astrologer-in-india',
+    seoTitle: 'Vedic Astrologer in Karnataka | Astro Naveen Sharma',
+    seoDescription:
+      'Online Vedic astrology consultation across Karnataka including Bangalore, Mysore, Hubli, and Mangalore.',
+    h1: 'Online Vedic Astrology Consultation in Karnataka',
+    heroEyebrow: 'ONLINE CONSULTATION IN KARNATAKA',
+    intro:
+      'Individuals and families across Karnataka—including Bangalore, Mysore, Hubli, and Mangalore—can connect online with Astro Naveen Sharma for confidential Vedic astrology guidance.',
+    localContext:
+      'Karnataka combines a tech-driven Bangalore with traditional towns across the state. Clients seek clarity on career, marriage timing, and family matters while balancing modern and traditional life.',
+    timezoneSummary: 'IST (UTC+5:30)',
+    schedulingNote: SCHEDULING_24_7,
+    languagesNote: 'Consultations are conducted in English and Hindi.',
+    keyFocusAreas: [
+      {
+        title: 'Career & Tech Timing',
+        description: 'Chart review for IT professionals and startup entrepreneurs in Karnataka.',
+      },
+      {
+        title: 'Marriage & Compatibility',
+        description: 'Kundli matching and marriage timing guidance for families across the state.',
+      },
+      {
+        title: 'Family & Wellbeing',
+        description: 'Spiritual guidance for household peace and balance.',
+      },
+    ],
+    featuredServiceSlugs: [
+      'job-business-problem-solution',
+      'marriage-problem-solution',
+      'inter-caste-love-marriage-guidance',
+      'family-problem-solution',
+    ],
+    relatedLocationSlugs: [
+      'astrologer-in-bangalore',
+      'astrologer-in-india',
+    ],
+    faqs: [
+      {
+        question: 'Is online consultation available across Karnataka?',
+        answer:
+          'Yes. Residents anywhere in Karnataka can book an online session.',
+      },
+      {
+        question: 'Can I consult in English?',
+        answer:
+          'Yes. English and Hindi are both available.',
+      },
+    ],
+    published: true,
+  },
+  {
+    slug: 'tamil-nadu',
+    urlSlug: 'astrologer-in-tamil-nadu',
+    name: 'Tamil Nadu',
+    alternateNames: ['Chennai', 'Coimbatore', 'Madurai', 'Trichy', 'Salem'],
+    kind: 'india-location',
+    parentCountryName: 'India',
+    parentCountryUrlSlug: 'astrologer-in-india',
+    seoTitle: 'Vedic Astrologer in Tamil Nadu | Astro Naveen Sharma',
+    seoDescription:
+      'Online Vedic astrology consultation across Tamil Nadu including Chennai, Coimbatore, Madurai, and Trichy.',
+    h1: 'Online Vedic Astrology Consultation in Tamil Nadu',
+    heroEyebrow: 'ONLINE CONSULTATION IN TAMIL NADU',
+    intro:
+      'Residents across Tamil Nadu—including Chennai, Coimbatore, Madurai, Trichy, and Salem—can consult Astro Naveen Sharma online for personalised Vedic astrology guidance.',
+    localContext:
+      'Tamil Nadu’s deep respect for tradition combines with modern career and family questions. Online sessions offer private, clear English consultations for marriage, career, and family matters.',
+    timezoneSummary: 'IST (UTC+5:30)',
+    schedulingNote: SCHEDULING_24_7,
+    languagesNote: 'Clear English (and Hindi upon request).',
+    keyFocusAreas: [
+      {
+        title: 'Horoscope & Marriage Matching',
+        description: 'Thorough birth-chart and Navamsha compatibility evaluation.',
+      },
+      {
+        title: 'Career & IT Transitions',
+        description: 'Reflective timing guidance for job moves and overseas projects.',
+      },
+      {
+        title: 'Family Peace & Wellbeing',
+        description: 'Calm spiritual guidance aligned with traditional values.',
+      },
+    ],
+    featuredServiceSlugs: [
+      'marriage-problem-solution',
+      'job-business-problem-solution',
+      'family-problem-solution',
+    ],
+    relatedLocationSlugs: [
+      'astrologer-in-chennai',
+      'astrologer-in-india',
+    ],
+    faqs: [
+      {
+        question: 'Are consultations for Tamil Nadu clients conducted in English?',
+        answer:
+          'Yes. Astro Naveen Sharma conducts consultations fluently in English.',
+      },
+      {
+        question: 'Is online booking available in smaller Tamil Nadu towns?',
+        answer:
+          'Yes. Any resident with internet access can book an online session.',
+      },
+    ],
+    published: true,
+  },
+  {
+    slug: 'kolkata',
+    urlSlug: 'astrologer-in-kolkata',
+    name: 'Kolkata',
+    alternateNames: ['Calcutta'],
+    kind: 'india-location',
+    parentCountryName: 'India',
+    parentCountryUrlSlug: 'astrologer-in-india',
+    seoTitle: 'Vedic Astrologer in Kolkata | Astro Naveen Sharma',
+    seoDescription:
+      'Online Vedic astrology consultation in Kolkata for marriage, career, family, and Kundli compatibility guidance.',
+    h1: 'Online Vedic Astrology Consultation in Kolkata',
+    heroEyebrow: 'ONLINE CONSULTATION IN KOLKATA',
+    intro:
+      'Residents of Kolkata can connect online with Astro Naveen Sharma for confidential Vedic astrology consultations on marriage, career, family harmony, and Kundli reading.',
+    localContext:
+      'Kolkata’s cultural richness and family-centred society bring questions about marriage timing, career stability, and household harmony. Online sessions offer private access from home.',
+    timezoneSummary: 'IST (UTC+5:30)',
+    schedulingNote: SCHEDULING_24_7,
+    languagesNote: 'Consultations are conducted in English and Hindi.',
+    keyFocusAreas: [
+      {
+        title: 'Marriage & Family',
+        description: 'Kundli matching and marriage timing guidance for Kolkata families.',
+      },
+      {
+        title: 'Career & Business',
+        description: 'Vedic perspective on job transitions and business decisions.',
+      },
+      {
+        title: 'Family Harmony',
+        description: 'Guidance for household peace and generational understanding.',
+      },
+    ],
+    featuredServiceSlugs: [
+      'marriage-problem-solution',
+      'husband-wife-problem-solution',
+      'job-business-problem-solution',
+      'family-problem-solution',
+    ],
+    relatedLocationSlugs: [
+      'astrologer-in-india',
+    ],
+    faqs: [
+      {
+        question: 'Can I book from Kolkata without visiting in person?',
+        answer:
+          'Yes. All consultations for Kolkata residents are conducted online.',
+      },
+      {
+        question: 'Is Hindi supported?',
+        answer:
+          'Yes, consultations are available in both Hindi and English.',
+      },
+    ],
+    published: true,
+  },
+  {
+    slug: 'andhra-pradesh',
+    urlSlug: 'astrologer-in-andhra-pradesh',
+    name: 'Andhra Pradesh',
+    alternateNames: ['Visakhapatnam', 'Vijayawada', 'Guntur', 'Tirupati'],
+    kind: 'india-location',
+    parentCountryName: 'India',
+    parentCountryUrlSlug: 'astrologer-in-india',
+    seoTitle: 'Vedic Astrologer in Andhra Pradesh | Astro Naveen Sharma',
+    seoDescription:
+      'Online Vedic astrology consultation across Andhra Pradesh including Visakhapatnam, Vijayawada, and Guntur.',
+    h1: 'Online Vedic Astrology Consultation in Andhra Pradesh',
+    heroEyebrow: 'ONLINE CONSULTATION IN ANDHRA PRADESH',
+    intro:
+      'Individuals and families across Andhra Pradesh—including Visakhapatnam, Vijayawada, Guntur, and Tirupati—can connect online with Astro Naveen Sharma for confidential Vedic astrology guidance.',
+    localContext:
+      'Andhra Pradesh combines coastal cities with traditional towns, bringing questions about marriage matching, career moves, and family matters. Online sessions make Jyotish accessible statewide.',
+    timezoneSummary: 'IST (UTC+5:30)',
+    schedulingNote: SCHEDULING_24_7,
+    languagesNote: 'Consultations are conducted in English and Hindi.',
+    keyFocusAreas: [
+      {
+        title: 'Marriage & Kundli Matching',
+        description: 'Compatibility and timing guidance for couples across Andhra Pradesh.',
+      },
+      {
+        title: 'Career & Livelihood',
+        description: 'Chart review for job changes and business decisions.',
+      },
+      {
+        title: 'Family Peace',
+        description: 'Spiritual guidance for household harmony.',
+      },
+    ],
+    featuredServiceSlugs: [
+      'marriage-problem-solution',
+      'job-business-problem-solution',
+      'family-problem-solution',
+    ],
+    relatedLocationSlugs: [
+      'astrologer-in-hyderabad',
+      'astrologer-in-india',
+    ],
+    faqs: [
+      {
+        question: 'Is online consultation available across Andhra Pradesh?',
+        answer:
+          'Yes. Residents anywhere in Andhra Pradesh can book an online session.',
+      },
+      {
+        question: 'Can I consult in English?',
+        answer:
+          'Yes. English and Hindi are both available.',
+      },
+    ],
+    published: true,
+  },
+  {
+    slug: 'telangana',
+    urlSlug: 'astrologer-in-telangana',
+    name: 'Telangana',
+    alternateNames: ['Hyderabad', 'Warangal', 'Nizamabad', 'Karimnagar'],
+    kind: 'india-location',
+    parentCountryName: 'India',
+    parentCountryUrlSlug: 'astrologer-in-india',
+    seoTitle: 'Vedic Astrologer in Telangana | Astro Naveen Sharma',
+    seoDescription:
+      'Online Vedic astrology consultation across Telangana including Hyderabad, Warangal, and Nizamabad.',
+    h1: 'Online Vedic Astrology Consultation in Telangana',
+    heroEyebrow: 'ONLINE CONSULTATION IN TELANGANA',
+    intro:
+      'Residents across Telangana—including Hyderabad, Warangal, Nizamabad, and Karimnagar—can consult Astro Naveen Sharma online for personalised Vedic astrology guidance.',
+    localContext:
+      'Telangana blends Hyderabad’s tech sector with traditional family values across the state. Clients seek clarity on marriage, career, overseas plans, and family harmony through online consultations.',
+    timezoneSummary: 'IST (UTC+5:30)',
+    schedulingNote: SCHEDULING_24_7,
+    languagesNote: 'Consultations are conducted in English and Hindi.',
+    keyFocusAreas: [
+      {
+        title: 'Marriage & Family Alignment',
+        description: 'Thoughtful Kundli matching and marriage timing guidance.',
+      },
+      {
+        title: 'Global Career & Travel',
+        description: 'Vedic chart perspective for professionals planning international assignments.',
+      },
+      {
+        title: 'Business & Livelihood',
+        description: 'Clear astrological review of favourable work cycles.',
+      },
+    ],
+    featuredServiceSlugs: [
+      'marriage-problem-solution',
+      'visa-pr-problem-guidance',
+      'job-business-problem-solution',
+    ],
+    relatedLocationSlugs: [
+      'astrologer-in-hyderabad',
+      'astrologer-in-india',
+    ],
+    faqs: [
+      {
+        question: 'Can parents in Telangana join a consultation with a child abroad?',
+        answer:
+          'Yes. Online video sessions make it simple for family members to connect together.',
+      },
+      {
+        question: 'Which languages are available?',
+        answer:
+          'Consultations are available in English and Hindi.',
+      },
+    ],
+    published: true,
+  },
+  {
+    slug: 'uttar-pradesh',
+    urlSlug: 'astrologer-in-uttar-pradesh',
+    name: 'Uttar Pradesh',
+    alternateNames: ['Lucknow', 'Kanpur', 'Varanasi', 'Agra', 'Allahabad', 'Prayagraj'],
+    kind: 'india-location',
+    parentCountryName: 'India',
+    parentCountryUrlSlug: 'astrologer-in-india',
+    seoTitle: 'Vedic Astrologer in Uttar Pradesh | Astro Naveen Sharma',
+    seoDescription:
+      'Online Vedic astrology consultation across Uttar Pradesh including Lucknow, Kanpur, Varanasi, and Agra.',
+    h1: 'Online Vedic Astrology Consultation in Uttar Pradesh',
+    heroEyebrow: 'ONLINE CONSULTATION IN UTTAR PRADESH',
+    intro:
+      'Individuals and families across Uttar Pradesh—including Lucknow, Kanpur, Varanasi, Agra, and Prayagraj—can connect online with Astro Naveen Sharma for authentic Vedic astrology guidance.',
+    localContext:
+      'Uttar Pradesh’s rich spiritual heritage combines with modern career and family questions. Online consultations offer private access without needing to travel to a metro.',
+    timezoneSummary: 'IST (UTC+5:30)',
+    schedulingNote: SCHEDULING_24_7,
+    languagesNote: 'Hindi and English.',
+    keyFocusAreas: [
+      {
+        title: 'Marriage & Family Traditions',
+        description: 'Respectful Kundli analysis and guidance for family peace.',
+      },
+      {
+        title: 'Business & Trade Guidance',
+        description: 'Chart perspective on business cycles and steady decision-making.',
+      },
+      {
+        title: 'Child & Educational Focus',
+        description: 'Supportive Vedic perspective for parents and students.',
+      },
+    ],
+    featuredServiceSlugs: [
+      'family-problem-solution',
+      'marriage-problem-solution',
+      'job-business-problem-solution',
+    ],
+    relatedLocationSlugs: [
+      'astrologer-in-kanpur',
+      'astrologer-in-india',
+    ],
+    faqs: [
+      {
+        question: 'Is online consultation available in smaller towns across Uttar Pradesh?',
+        answer:
+          'Yes. Any resident in Uttar Pradesh with a phone or internet connection can book an online session.',
+      },
+      {
+        question: 'Can I speak in Hindi during the consultation?',
+        answer:
+          'Yes, Hindi is warmly supported alongside English.',
       },
     ],
     published: true,

@@ -49,7 +49,8 @@ export function SiteFooter() {
             </h2>
             <p className="mt-1.5 text-sm text-alabaster/90">
               Connect one-on-one with {SITE_CONFIG.astrologerName} — accommodated
-              across India, Canada, Australia, UK, USA &amp; New Zealand time zones.
+              across India, Canada, Australia, UK, USA, New Zealand,
+              France, Germany & United Arab Emirates time zones.
             </p>
           </div>
           <div className="relative flex flex-wrap items-center gap-3">

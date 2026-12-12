@@ -1,6 +1,6 @@
 import type { SiteConfig } from '@/types/site';
 
-const rawEmail = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? '';
+const rawEmail = process.env.NEXT_PUBLIC_CONTACT_EMAIL ?? 'astrologyfordailylife@gmail';
 const rawPhone = process.env.NEXT_PUBLIC_CONTACT_PHONE ?? '+91-7568699331';
 const rawWhatsapp = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '917568699331';
 
