@@ -14,7 +14,7 @@ import {
   createPersonSchema,
   createWebPageSchema,
 } from '@/lib/schema';
-import { serviceUrl } from '@/lib/urls';
+import { buildCanonicalUrl, serviceUrl } from '@/lib/urls';
 
 export const metadata = buildPageMetadata({
   title: 'About Astro Naveen Sharma | Vedic Astrologer',
@@ -53,6 +53,9 @@ export default function AboutPage() {
             path: '/about-astro-naveen-sharma/',
             image: '/images/vedic-astrologer-naveen-sharma-portrait.webp',
             about: 'Astro Naveen Sharma Vedic Astrologer Profile',
+            mainEntity: {
+              '@id': `${buildCanonicalUrl('/about-astro-naveen-sharma/')}#person`,
+            },
             speakableSelectors: ['h1', 'h2'],
           }),
           createPersonSchema(),

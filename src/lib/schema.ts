@@ -256,6 +256,7 @@ export function createWebPageSchema(options: {
   type?: string;
   image?: string;
   about?: string;
+  mainEntity?: { '@id': string };
   speakableSelectors?: string[];
 }) {
   const imageUrl = options.image
@@ -271,6 +272,7 @@ export function createWebPageSchema(options: {
     inLanguage: ['en', 'hi'],
     isPartOf: { '@id': `${base()}/#website` },
     publisher: { '@id': `${base()}/#organization` },
+    ...(options.mainEntity ? { mainEntity: options.mainEntity } : {}),
     ...(imageUrl ? { primaryImageOfPage: { '@type': 'ImageObject', url: imageUrl } } : {}),
     ...(options.about ? { about: { '@type': 'Thing', name: options.about } } : {}),
     ...(options.speakableSelectors && options.speakableSelectors.length > 0
