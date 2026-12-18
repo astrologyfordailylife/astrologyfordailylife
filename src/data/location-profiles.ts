@@ -182,16 +182,16 @@ export const LOCATION_PROFILES: Record<string, LocationSectionProfile> = {
 
   'astrologer-in-chandigarh': {
     context:
-      'Chandigarh and the surrounding Mohali, Panchkula and Punjab belt have a strong NRI culture. Almost every local family has relatives in Canada, Australia, the UK or the US, and migration is treated as a normal life stage rather than an exception. Property, agriculture and family business add another layer.',
+      'This page is for people in Chandigarh, Mohali, Panchkula, and nearby parts of the region who want an online Vedic astrology consultation. Sessions are held remotely, so clients can join from home without travelling to a local office.',
     commonQuestions:
-      'The dominant questions are overseas settlement timing, visa and IELTS pathways, marriage proposals where the partner is abroad, husband-wife problems in a migration context, and family disputes over land or business. Court cases are also frequent, and so are questions about a child’s education abroad.',
+      'People considering a consultation may want to discuss marriage and compatibility, family relationships, work, or a possible move abroad. A chart reading cannot determine an IELTS result, visa decision, court outcome, or another person’s choice; use the relevant official source or qualified professional for those decisions.',
     readingFocus:
-      'The reading here is often about the timing of a departure rather than the wisdom of it. The 9th and 12th houses are examined alongside the 7th and 10th, and the Dasha is read for windows that suit filing dates, contract signing or a wedding that must happen before a visa expires.',
+      'The chart discussion depends on the client’s actual question. If relocation is relevant, a practitioner may explain the traditional factors they use and how uncertain timing should be understood. If the question concerns family or work, the reading should focus on those topics instead. No chart can guarantee a move, visa, job, or relationship outcome.',
     scheduling: SCHEDULING_24_7,
     localNuance:
-      'A pressure worth naming: the assumption that going abroad is always the better outcome. Some charts support it and some do not, and the session says so plainly even when the family has spent years planning otherwise.',
+      'Chandigarh, Mohali, and Panchkula use Indian Standard Time (IST). Share the city and time zone where you will join from when enquiring so an online appointment can be discussed clearly.',
     closing:
-      'If you are in Chandigarh or the Punjab belt and the question involves a visa, a wedding or both, bring the dates. The overlap between the two is usually where the real decision sits.',
+      'Before a session, write down your main question and the decision or time period you are considering. Share your own birth date, recorded local birth time if known, and birthplace; mention any uncertainty rather than guessing.',
   },
 
   'astrologer-in-gujarat': {

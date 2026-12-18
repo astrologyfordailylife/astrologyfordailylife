@@ -162,8 +162,10 @@ export const BLOG_POSTS: BlogPost[] = [
       'love-problem-solution',
       'marriage-problem-solution',
       'husband-wife-problem-solution',
+      'divorce-separation-guidance',
     ],
     relatedPostSlugs: [
+      'husband-wife-conflict-separation-vedic-astrology',
       'how-kundli-matching-works-vedic-astrology',
       'understanding-marriage-delays-astrology',
     ],
@@ -354,7 +356,7 @@ export const BLOG_POSTS: BlogPost[] = [
         id: 'compatibility',
         heading: 'Compatibility Beyond the Score',
         paragraphs: [
-          'A Guna Milan score is one part of the picture. Two people may have a modest score yet share strong planetary friendship, balanced 7th-house strength, and supportive Dasha alignment—or the same may hold in reverse.',
+          'Use a chart comparison to start a conversation about the kind of partnership each person wants. Before deciding, discuss expectations about daily responsibilities, family involvement, work, location, and finances directly; a chart cannot confirm that two people agree on them.',
         ],
         bulletPoints: [
           'Evaluating Lagna (Ascendant) and Navamsha (D-9) chart strength for both individuals.',
@@ -423,9 +425,11 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
     relatedServiceSlugs: [
       'job-business-problem-solution',
+      'money-financial-concerns-astrology',
       'visa-pr-problem-guidance',
     ],
     relatedPostSlugs: [
+      'vedic-astrology-money-financial-stability-guide',
       'vedic-astrology-consultation-for-nris',
       'what-to-expect-online-astrology-consultation',
     ],
@@ -546,6 +550,204 @@ export const BLOG_POSTS: BlogPost[] = [
     relatedPostSlugs: [
       'what-to-expect-online-astrology-consultation',
       'career-professional-life-vedic-astrology',
+    ],
+  },
+  {
+    slug: 'vedic-astrology-family-problems-guide',
+    title: 'Astrology for Family Problems: What a Vedic Chart Can and Cannot Explain',
+    seoTitle: 'Vedic Astrology for Family Problems: A Practical Guide',
+    seoDescription:
+      'How Vedic astrology reads family patterns through the 2nd and 4th houses, communication, and timing, without treating a chart as a verdict.',
+    category: 'Family Matters',
+    publishedAt: '2026-12-17',
+    readingTime: '13 min read',
+    author: 'Astro Naveen Sharma',
+    authorRole: 'Vedic Astrologer & Spiritual Consultant',
+    coverImage: '/images/vedic-family-harmony-consultation.webp',
+    coverAlt: 'Family members discussing household concerns beside a Vedic birth chart',
+    excerpt:
+      'Vedic astrology can offer a traditional framework for reflecting on family patterns, but it cannot diagnose relatives or decide what a family must do. This guide explains the chart factors, questions, and practical limits to keep in view.',
+    sections: [],
+    faqs: [
+      {
+        question: 'Which houses are considered for family questions in Vedic astrology?',
+        answer:
+          'A traditional reading may consider the 2nd house for family resources and speech, the 4th for home and emotional foundations, and other houses according to the actual question. No single house gives a complete verdict.',
+      },
+      {
+        question: 'Can astrology tell me how another family member feels?',
+        answer:
+          'A person’s chart cannot replace asking them directly or give certainty about their private thoughts. A reading should focus on the client’s own chart and choices, with other people’s birth details shared only with permission.',
+      },
+      {
+        question: 'Can a Vedic reading solve a family dispute?',
+        answer:
+          'No reading can make another person change or guarantee a resolution. It may help someone reflect on timing and their own response, while respectful conversation and appropriate professional support remain important.',
+      },
+      {
+        question: 'Should I use astrology for urgent safety or health concerns?',
+        answer:
+          'No. For immediate danger, health concerns, abuse, or legal issues, contact qualified local support or emergency services. Astrology is not a substitute for medical, legal, or crisis advice.',
+      },
+    ],
+    relatedServiceSlugs: ['family-problem-solution', 'child-family-guidance'],
+    relatedPostSlugs: [
+      'husband-wife-conflict-separation-vedic-astrology',
+      'what-to-expect-online-astrology-consultation',
+      'inter-caste-love-marriage-family-guidance',
+    ],
+  },
+  {
+    slug: 'daily-horoscope-vs-personal-kundli',
+    title: 'Daily Horoscope vs Personal Kundli: Which Reading Fits Your Question?',
+    seoTitle: 'Daily Horoscope vs Personal Kundli Reading',
+    seoDescription:
+      'Compare daily horoscopes with personal Kundli readings, learn what birth details add, and use forecasts as reflection rather than certainty.',
+    category: 'Kundli & Horoscope',
+    publishedAt: '2026-12-17',
+    readingTime: '13 min read',
+    author: 'Astro Naveen Sharma',
+    authorRole: 'Vedic Astrologer & Spiritual Consultant',
+    coverImage: '/images/vedic-spiritual-consultation.webp',
+    coverAlt: 'Astrologer reviewing a personal Vedic birth chart during an online consultation',
+    excerpt:
+      'A daily horoscope is a broad reflection for a sign or group; a personal Kundli reading starts from your recorded birth details and considers your chart as a whole. Neither can guarantee what will happen today or make a decision for you.',
+    sections: [],
+    faqs: [
+      {
+        question: 'Is a daily horoscope the same as a personal Kundli reading?',
+        answer:
+          'No. A daily horoscope usually addresses a sign or general group, while a personal Kundli is calculated from an individual’s birth date, time, and place and interpreted with more chart context.',
+      },
+      {
+        question: 'Do I need an exact birth time for a personal horoscope?',
+        answer:
+          'An accurate recorded time helps calculate time-sensitive chart factors such as the Ascendant and houses. If the time is uncertain, share the uncertainty instead of guessing; the reading should explain what can and cannot be assessed.',
+      },
+      {
+        question: 'Can a daily horoscope predict exactly what will happen?',
+        answer:
+          'No. A horoscope is an interpretation within an astrological tradition, not a certain account of future events. Use it as optional reflection, not as the sole basis for important health, legal, financial, or relationship decisions.',
+      },
+      {
+        question: 'Which should I read: a daily horoscope or a personal chart?',
+        answer:
+          'A daily horoscope may suit a light general reflection. If you have a specific question and want a traditional chart-based discussion, a personal Kundli uses more birth context; it still cannot guarantee an outcome.',
+      },
+    ],
+    relatedServiceSlugs: ['grah-dasha-kaal-sarp-dosh-guidance'],
+    relatedPostSlugs: [
+      'what-to-expect-online-astrology-consultation',
+      'how-kundli-matching-works-vedic-astrology',
+    ],
+  },
+  {
+    slug: 'vedic-astrology-money-financial-stability-guide',
+    title: 'Vedic Astrology for Money, Debt, and Financial Stability: How Your Kundli Shows Wealth Timing',
+    seoTitle: 'Money & Financial Stability in Vedic Astrology | Kundli',
+    seoDescription:
+      'Learn how Vedic astrology reads the 2nd, 11th, 6th, and 12th houses, Dhana Yogas, and Dasha timing for income, debt, and financial clarity.',
+    category: 'Career & Business',
+    publishedAt: '2026-12-17',
+    readingTime: '14 min read',
+    author: 'Astro Naveen Sharma',
+    authorRole: 'Vedic Astrologer & Spiritual Consultant',
+    coverImage: '/images/vedic-career-business-consultation.webp',
+    coverAlt: 'Vedic career and financial astrology chart beside a calm consultation desk',
+    excerpt:
+      'Financial stress often feels personal, yet timing plays a major role in cashflow, savings, and business cycles. Discover how Jyotish reads the 2nd, 11th, 6th, 8th, and 12th houses alongside Dasha seasons without promising overnight wealth.',
+    sections: [],
+    faqs: [
+      {
+        question: 'Which houses in a Janam Kundli govern money, savings, and debt?',
+        answer:
+          'In Vedic astrology, the 2nd house governs accumulated savings and family resources, the 11th house governs regular income and gains, the 5th and 9th houses support fortune and discernment, while the 6th, 8th, and 12th houses reflect loans, sudden expenses, and financial leakage.',
+      },
+      {
+        question: 'Can Vedic astrology predict lottery wins or guaranteed stock market profits?',
+        answer:
+          'No. Ethical Jyotish never promises guaranteed speculative gains, lottery wins, or risk-free market returns. A chart reading helps you understand personal risk temperament and planetary timing so you make steadier financial decisions.',
+      },
+      {
+        question: 'Why does money feel blocked even when I work hard?',
+        answer:
+          'Effort and timing are two different layers. A challenging Saturn, Rahu, or 12th-lord Antardasha can increase expenses or delay payments even during dedicated work, signalling a season for consolidation and careful budgeting rather than aggressive risk.',
+      },
+      {
+        question: 'Do I need to buy expensive gemstones or rituals to improve my finances?',
+        answer:
+          'No. Astro Naveen Sharma does not sell gemstones, yantras, or paid rituals. Financial stability depends on practical planning, skill, and discipline, while optional spiritual practices are simple, free, and aimed at steadiness.',
+      },
+      {
+        question: 'Can online financial astrology consultations help NRIs managing cross-border finances?',
+        answer:
+          'Yes. Clients in India, the USA, Canada, the UK, the UAE, and Australia often consult online to review career transitions, property timing, and family financial responsibilities across time zones.',
+      },
+    ],
+    relatedServiceSlugs: [
+      'money-financial-concerns-astrology',
+      'job-business-problem-solution',
+      'grah-dasha-kaal-sarp-dosh-guidance',
+    ],
+    relatedPostSlugs: [
+      'career-professional-life-vedic-astrology',
+      'vedic-astrology-consultation-for-nris',
+      'what-to-expect-online-astrology-consultation',
+    ],
+  },
+  {
+    slug: 'husband-wife-conflict-separation-vedic-astrology',
+    title: 'Husband-Wife Conflict, Separation Worries, and Grah Dasha: A Calm Vedic Astrology Guide',
+    seoTitle: 'Husband-Wife Conflict & Separation | Vedic Astrology',
+    seoDescription:
+      'Understand why married life tension peaks during certain Grah Dasha periods, how the 7th house and Navamsha work, and when to seek calm guidance.',
+    category: 'Marriage & Compatibility',
+    publishedAt: '2026-12-17',
+    readingTime: '14 min read',
+    author: 'Astro Naveen Sharma',
+    authorRole: 'Vedic Astrologer & Spiritual Consultant',
+    coverImage: '/images/vedic-journal-family-guidance.webp',
+    coverAlt: 'Balanced scales and Vedic chart geometry representing calm married-life and separation guidance',
+    excerpt:
+      'When arguments repeat or separation feels close, couples often wonder whether they are facing a temporary planetary storm or a lasting divergence. Explore how Jyotish reads the 7th house, Navamsha, and Dasha transitions with dignity and realism.',
+    sections: [],
+    faqs: [
+      {
+        question: 'Can a birth chart show whether a marriage is in a temporary crisis or heading toward separation?',
+        answer:
+          'A careful comparison of both spouses’ 7th houses, Navamsha (D-9) charts, and active Vimshottari Dasha periods can indicate whether intense friction belongs to a finite Antardasha storm or reflects deeper long-term divergence. Final choices always belong to the couple.',
+      },
+      {
+        question: 'Do I need my spouse’s birth details for a married-life or separation consultation?',
+        answer:
+          'Having both birth charts deepens compatibility insight, but if you only have your own birth details, your Janam Kundli still reveals your emotional needs, active Dasha timing, and upcoming periods of steadiness.',
+      },
+      {
+        question: 'Are Kaal Sarp Dosh or Manglik Dosha responsible for every marital conflict?',
+        answer:
+          'No. Popular astrology often blames single doshas out of context. Classical Jyotish checks cancellations, Jupiter aspects, Navamsha strength, and communication patterns before drawing any conclusion.',
+      },
+      {
+        question: 'What if someone told me black magic is causing our husband-wife fights?',
+        answer:
+          'Fear-based claims of black magic are almost always unhelpful. Most marital strain stems from stress, communication mismatches, family pressures, and demanding planetary seasons—not curses or paid rituals.',
+      },
+      {
+        question: 'Should astrology replace marriage counselling or legal advice during separation?',
+        answer:
+          'Never. Where emotional or physical safety is at risk, or where legal rights are involved, qualified counsellors, support services, and lawyers must come first. Astrology is strictly a reflective perspective alongside professional care.',
+      },
+    ],
+    relatedServiceSlugs: [
+      'husband-wife-problem-solution',
+      'divorce-separation-guidance',
+      'grah-dasha-kaal-sarp-dosh-guidance',
+      'black-magic-spiritual-guidance',
+    ],
+    relatedPostSlugs: [
+      'understanding-relationship-compatibility-vedic-astrology',
+      'vedic-astrology-family-problems-guide',
+      'how-kundli-matching-works-vedic-astrology',
     ],
   },
 ];

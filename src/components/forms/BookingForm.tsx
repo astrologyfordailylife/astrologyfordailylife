@@ -1,9 +1,10 @@
 'use client';
 
 import { useState } from 'react';
-import {Calendar, CircleCheckBig, ChevronLeft, ChevronRight, LoaderCircle} from 'lucide-react';
+import { ChevronLeft, ChevronRight, MessageCircle } from 'lucide-react';
 import { SERVICES } from '@/data/services';
 import { SITE_CONFIG } from '@/data/site';
+import { createWhatsAppMessage, createWhatsAppUrl } from '@/lib/whatsapp';
 import {
   validateBookingInput,
   type BookingSubmissionInput,
@@ -54,12 +55,9 @@ export function BookingForm({
     website: '',
   });
   const [errors, setErrors] = useState<Record<string, string>>({});
-  const [submitting, setSubmitting] = useState(false);
-  const [serverError, setServerError] = useState<string | null>(null);
-  const [submittedResult, setSubmittedResult] = useState<{
-    message: string;
-    requestId?: string;
-  } | null>(null);
+  const [formError, setFormError] = useState<string | null>(null);
+  const [whatsAppUrl, setWhatsAppUrl] = useState<string | null>(null);
+  const selectedService = SERVICES.find((service) => service.slug === form.service);
 
   function validateCurrentStep(): boolean {
     const stepErrors: Record<string, string> = {};
@@ -101,9 +99,9 @@ export function BookingForm({
     }
   }
 
-  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setServerError(null);
+    setFormError(null);
 
     const check = validateBookingInput(form);
     if (!check.valid) {
@@ -112,69 +110,66 @@ export function BookingForm({
     }
 
     setErrors({});
-    setSubmitting(true);
+    const message = createWhatsAppMessage('New appointment enquiry', [
+      { label: 'Consultation topic', value: selectedService?.title ?? form.service },
+      { label: 'Name', value: form.name },
+      { label: 'Email', value: form.email },
+      { label: 'Phone / WhatsApp', value: form.phone },
+      { label: 'Country', value: form.country },
+      { label: 'Time zone', value: form.timezone },
+      { label: 'Preferred date', value: form.preferredDate },
+      { label: 'Preferred time window', value: form.preferredTimeSlot },
+      { label: 'Birth details and question summary', value: form.notes },
+    ]);
+    const url = createWhatsAppUrl(message);
 
-    try {
-      const response = await fetch('/api/booking/', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
-      });
-      const data = (await response.json()) as {
-        ok: boolean;
-        message?: string;
-        requestId?: string;
-        errors?: Record<string, string>;
-      };
-
-      if (!response.ok || !data.ok) {
-        if (data.errors) setErrors(data.errors);
-        setServerError(data.message ?? 'Please review your details.');
-      } else {
-        setSubmittedResult({
-          message:
-            data.message ??
-            'Your appointment request has been received (pending confirmation).',
-          requestId: data.requestId,
-        });
-      }
-    } catch {
-      setServerError('Network error while submitting request. Please try again.');
-    } finally {
-      setSubmitting(false);
+    if (!url) {
+      setFormError(
+        'WhatsApp is not configured. Please contact us using the details on this page.',
+      );
+      return;
     }
+
+    window.open(url, '_blank', 'noopener,noreferrer');
+    setWhatsAppUrl(url);
   }
 
-  if (submittedResult) {
+  if (whatsAppUrl) {
     return (
       <div
         role="status"
         className="rounded-3xl border border-teal-deep/25 bg-white p-8 text-center editorial-shadow sm:p-10"
       >
-        <CircleCheckBig
+        <MessageCircle
           className="mx-auto h-11 w-11 text-copper"
           aria-hidden="true"
         />
         <h2 className="mt-4 font-display text-3xl font-semibold text-teal-deep">
-          Appointment Request Submitted
+          WhatsApp Message Ready
         </h2>
         <p className="mx-auto mt-3 max-w-lg text-sm leading-relaxed text-slate-sage sm:text-base">
-          {submittedResult.message}
+          WhatsApp should open with your appointment enquiry prepared. Review
+          the details and tap Send in WhatsApp to submit it. Your appointment
+          is not confirmed until the coordinator agrees a slot.
         </p>
-        {submittedResult.requestId && (
-          <p className="mt-4 inline-block rounded-full bg-oat px-4 py-1.5 text-xs font-semibold uppercase tracking-widest text-copper">
-            Request ID: {submittedResult.requestId} &bull; Pending Confirmation
-          </p>
-        )}
-        <p className="mt-4 text-xs text-slate-sage">
-          Please note: A slot is only confirmed once our coordinator shares your
-          confirmed appointment time and session details.
-        </p>
+        <a
+          href={whatsAppUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="primary-cta mt-6 inline-flex rounded-full px-6 py-2.5 text-sm font-semibold"
+        >
+          Open WhatsApp message
+        </a>
+        <button
+          type="button"
+          onClick={() => setWhatsAppUrl(null)}
+          className="ml-3 mt-6 rounded-full border border-border-warm bg-alabaster px-6 py-2.5 text-sm font-semibold text-teal-deep hover:border-copper"
+        >
+          Review or edit request
+        </button>
       </div>
     );
   }
-
-  const selectedService = SERVICES.find((s) => s.slug === form.service);
 
   return (
     <form
@@ -220,12 +215,12 @@ export function BookingForm({
         </div>
       </div>
 
-      {serverError && (
+      {formError && (
         <div
           role="alert"
           className="mb-5 rounded-xl border border-copper/40 bg-copper-soft/30 px-4 py-3 text-sm text-teal-deep"
         >
-          {serverError}
+          {formError}
         </div>
       )}
 
@@ -443,11 +438,16 @@ export function BookingForm({
             <textarea
               id="book-notes"
               rows={3}
+              maxLength={2000}
               placeholder="Date, time, and place of birth (if known), plus a brief note on your question."
               value={form.notes}
               onChange={(e) => setForm({ ...form, notes: e.target.value })}
+              aria-invalid={Boolean(errors.notes)}
               className="mt-1.5 w-full rounded-xl border border-border-warm bg-alabaster px-4 py-2.5 text-sm text-ink focus:border-copper focus:outline-none"
             />
+            {errors.notes && (
+              <p className="mt-1 text-xs text-copper">{errors.notes}</p>
+            )}
           </div>
         </div>
       )}
@@ -482,13 +482,22 @@ export function BookingForm({
               type="checkbox"
               checked={form.consent}
               onChange={(e) => setForm({ ...form, consent: e.target.checked })}
+              aria-invalid={Boolean(errors.consent)}
               className="mt-1 h-4 w-4 rounded border-border-warm text-copper focus:ring-copper"
             />
             <span>
               I understand this submits an appointment enquiry (not an instant
-              confirmed booking), that consultations are belief-based spiritual
-              guidance, and that my details are handled privately under the
-              Privacy Policy.
+              confirmed booking), and opens WhatsApp with the details I entered.
+              The message is sent only if I tap Send in WhatsApp, which handles
+              it under its own privacy practices. Consultations are belief-based
+              spiritual guidance. See our{' '}
+              <a
+                href="/privacy-policy/"
+                className="font-semibold text-teal-deep underline"
+              >
+                Privacy Policy
+              </a>
+              .
             </span>
           </label>
           {errors.consent && (
@@ -524,20 +533,10 @@ export function BookingForm({
         ) : (
           <button
             type="submit"
-            disabled={submitting}
             className="primary-cta inline-flex items-center gap-2 rounded-full px-7 py-3 text-sm font-semibold"
           >
-            {submitting ? (
-              <>
-                <LoaderCircle className="h-4 w-4 animate-spin" aria-hidden="true" />
-                <span>Submitting...</span>
-              </>
-            ) : (
-              <>
-                <Calendar className="h-4 w-4" aria-hidden="true" />
-                <span>Submit Appointment Request</span>
-              </>
-            )}
+            <MessageCircle className="h-4 w-4" aria-hidden="true" />
+            <span>Continue to WhatsApp</span>
           </button>
         )}
       </div>

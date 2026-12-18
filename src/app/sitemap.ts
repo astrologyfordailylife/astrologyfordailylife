@@ -5,7 +5,6 @@ import { getServiceArtwork, SERVICES } from '@/data/services';
 import { SITE_CONFIG } from '@/data/site';
 import { blogUrl, buildCanonicalUrl, locationUrl, serviceUrl } from '@/lib/urls';
 
-const CONTENT_UPDATED = new Date('2026-12-11T00:00:00.000Z');
 const BASE_URL = SITE_CONFIG.siteUrl.replace(/\/+$/, '');
 const imageUrl = (path: string) => `${BASE_URL}${path}`;
 
@@ -51,7 +50,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/disclaimer/', priority: 0.5, changeFrequency: 'yearly' as const },
   ].map((r) => ({
     url: buildCanonicalUrl(r.path),
-    lastModified: CONTENT_UPDATED,
     changeFrequency: r.changeFrequency,
     priority: r.priority,
     ...(staticImages[r.path] ? { images: staticImages[r.path] } : {}),
@@ -59,7 +57,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const serviceRoutes = SERVICES.map((service) => ({
     url: buildCanonicalUrl(serviceUrl(service.slug)),
-    lastModified: CONTENT_UPDATED,
     changeFrequency: 'monthly' as const,
     priority: 0.92,
     images: [imageUrl(getServiceArtwork(service).src)],
@@ -67,7 +64,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const locationRoutes = LOCATIONS.filter((loc) => loc.published).map((loc) => ({
     url: buildCanonicalUrl(locationUrl(loc.urlSlug)),
-    lastModified: CONTENT_UPDATED,
     changeFrequency: 'monthly' as const,
     priority: loc.kind === 'country' ? 0.9 : 0.82,
     images: [

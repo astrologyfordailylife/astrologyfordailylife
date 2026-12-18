@@ -8,20 +8,55 @@ export interface BreadcrumbSchemaItem {
 }
 
 const base = () => SITE_CONFIG.siteUrl.replace(/\/+$/, '');
+const organizationId = `${base()}/#organization`;
+const websiteId = `${base()}/#website`;
+const personId = `${base()}/about-astro-naveen-sharma/#person`;
+const personUrl = buildCanonicalUrl('/about-astro-naveen-sharma/');
+
+function absoluteUrl(path: string) {
+  return /^https?:\/\//i.test(path)
+    ? path
+    : `${base()}${path.startsWith('/') ? path : `/${path}`}`;
+}
+
+function getSocialProfiles() {
+  return Object.values(SITE_CONFIG.social).filter(
+    (value): value is string =>
+      typeof value === 'string' && /^https?:\/\/[^\s]+$/i.test(value.trim()),
+  );
+}
+
+function getContactDetails() {
+  if (!SITE_CONFIG.isContactVerified) {
+    return {};
+  }
+
+  const email = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(SITE_CONFIG.email.trim())
+    ? SITE_CONFIG.email.trim()
+    : undefined;
+  const phoneDigits = SITE_CONFIG.phoneDisplay.replace(/\D/g, '');
+  const telephone =
+    phoneDigits.length >= 8 && phoneDigits.length <= 15
+      ? SITE_CONFIG.phoneDisplay.trim()
+      : undefined;
+
+  return {
+    ...(email ? { email } : {}),
+    ...(telephone ? { telephone } : {}),
+  };
+}
 
 export function createPersonSchema() {
-  const sameAs = Object.values(SITE_CONFIG.social).filter(
-    (value): value is string => Boolean(value && value.trim().length > 0),
-  );
+  const sameAs = getSocialProfiles();
   return {
     '@context': 'https://schema.org',
     '@type': 'Person',
-    '@id': `${base()}/about-astro-naveen-sharma/#person`,
+    '@id': personId,
     name: SITE_CONFIG.astrologerName,
     jobTitle: 'Vedic Astrologer & Spiritual Consultant',
-    url: buildCanonicalUrl('/about-astro-naveen-sharma/'),
-    image: `${base()}/images/vedic-astrologer-naveen-sharma-portrait.webp`,
-    worksFor: { '@type': 'Organization', '@id': `${base()}/#organization`, name: SITE_CONFIG.brandName, url: buildCanonicalUrl('/') },
+    url: personUrl,
+    image: absoluteUrl('/images/vedic-astrologer-naveen-sharma-portrait.webp'),
+    worksFor: { '@id': organizationId },
     description:
       'Vedic astrologer offering personalised online astrology consultations for love, marriage, husband-wife, family, health and career concerns.',
     knowsLanguage: SITE_CONFIG.languages,
@@ -30,10 +65,6 @@ export function createPersonSchema() {
       'Marriage Compatibility', 'Kundli Matching (Gun Milan)', 'Husband Wife Problem Solution',
       'Personalised Spiritual Guidance', 'Navamsha D-9', 'Dashamsha D-10', 'Vimshottari Dasha',
     ],
-    hasOccupation: {
-      '@type': 'Occupation', name: 'Vedic Astrologer',
-      occupationLocation: SITE_CONFIG.servedCountries.map((c) => ({ '@type': 'Country', name: c })),
-    },
     ...(sameAs.length > 0 ? { sameAs } : {}),
   };
 }
@@ -42,13 +73,13 @@ export function createWebSiteSchema() {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    '@id': `${base()}/#website`,
+    '@id': websiteId,
     name: SITE_CONFIG.brandName,
     alternateName: SITE_CONFIG.fullTitle,
     url: buildCanonicalUrl('/'),
     description: SITE_CONFIG.description,
-    inLanguage: ['en', 'hi'],
-    publisher: { '@id': `${base()}/#organization` },
+    inLanguage: 'en',
+    publisher: { '@id': organizationId },
     potentialAction: {
       '@type': 'SearchAction',
       target: { '@type': 'EntryPoint', urlTemplate: `${base()}/blog/?q={search_term_string}` },
@@ -58,39 +89,42 @@ export function createWebSiteSchema() {
 }
 
 export function createOrganizationSchema() {
-  const sameAs = Object.values(SITE_CONFIG.social).filter(
-    (value): value is string => Boolean(value && value.trim().length > 0),
-  );
+  const contactDetails = getContactDetails();
+  const sameAs = getSocialProfiles();
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    '@id': `${base()}/#organization`,
+    '@id': organizationId,
     name: SITE_CONFIG.brandName,
-    legalName: SITE_CONFIG.brandName,
     slogan: SITE_CONFIG.tagline,
     url: buildCanonicalUrl('/'),
-    logo: { '@type': 'ImageObject', url: `${base()}/images/vedic-om-symbol-logo.webp` },
+    logo: absoluteUrl('/images/vedic-om-symbol-logo.webp'),
     description: SITE_CONFIG.description,
-    knowsLanguage: SITE_CONFIG.languages,
     areaServed: SITE_CONFIG.servedCountries.map((c) => ({ '@type': 'Country', name: c })),
-    address: { '@type': 'PostalAddress', addressCountry: 'IN' },
-    ...(SITE_CONFIG.isContactVerified && SITE_CONFIG.email ? { email: SITE_CONFIG.email } : {}),
-    telephone: SITE_CONFIG.phoneDisplay,
-    contactPoint: [
-      {
-        '@type': 'ContactPoint', contactType: 'customer service',
-        telephone: SITE_CONFIG.phoneDisplay,
-        availableLanguage: SITE_CONFIG.languages, areaServed: SITE_CONFIG.servedCountries,
-      },
-    ],
+    ...contactDetails,
+    ...(Object.keys(contactDetails).length > 0
+      ? {
+          contactPoint: [
+            {
+              '@type': 'ContactPoint',
+              contactType: 'customer service',
+              ...contactDetails,
+              availableLanguage: SITE_CONFIG.languages,
+              areaServed: SITE_CONFIG.servedCountries,
+            },
+          ],
+        }
+      : {}),
     ...(sameAs.length > 0 ? { sameAs } : {}),
   };
 }
 
 export function createBreadcrumbSchema(items: BreadcrumbSchemaItem[]) {
+  const pageUrl = buildCanonicalUrl(items[items.length - 1]?.path ?? '/');
   return {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
+    '@id': `${pageUrl}#breadcrumb`,
     itemListElement: items.map((item, index) => ({
       '@type': 'ListItem', position: index + 1, name: item.name, item: buildCanonicalUrl(item.path),
     })),
@@ -101,8 +135,8 @@ export function createServiceSchema(options: {
   name: string; description: string; path: string; areaServed?: string[]; image?: string;
 }) {
   const imageUrl = options.image
-    ? (options.image.startsWith('http') ? options.image : `${base()}${options.image}`)
-    : `${base()}/images/vedic-astrologer-online-consultation.webp`;
+    ? absoluteUrl(options.image)
+    : absoluteUrl('/images/vedic-astrologer-online-consultation.webp');
   return {
     '@context': 'https://schema.org',
     '@type': 'Service',
@@ -112,48 +146,23 @@ export function createServiceSchema(options: {
     url: buildCanonicalUrl(options.path),
     image: imageUrl,
     serviceType: 'Vedic Astrology Consultation',
-    provider: { '@type': 'Person', '@id': `${base()}/about-astro-naveen-sharma/#person`, name: SITE_CONFIG.astrologerName, url: buildCanonicalUrl('/about-astro-naveen-sharma/') },
-    publisher: { '@id': `${base()}/#organization` },
+    provider: { '@type': 'Person', '@id': personId, name: SITE_CONFIG.astrologerName, url: personUrl },
     areaServed: options.areaServed ?? SITE_CONFIG.servedCountries.map((c) => ({ '@type': 'Country', name: c })),
     availableChannel: {
       '@type': 'ServiceChannel',
       serviceLocation: { '@type': 'VirtualLocation', name: 'Online voice/video consultation' },
+      serviceUrl: buildCanonicalUrl('/book-consultation/'),
       availableLanguage: SITE_CONFIG.languages,
     },
-    hasOfferCatalog: {
-      '@type': 'OfferCatalog', name: options.name,
-      itemListElement: [{
-        '@type': 'Offer', name: options.name, description: options.description,
-        availability: 'https://schema.org/InStock',
-        itemOffered: { '@type': 'Service', name: options.name },
-      }],
-    },
   };
 }
 
-export function createLocalBusinessSchema(options: { name: string; urlSlug: string; areaName: string; country?: string }) {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'ProfessionalService',
-    '@id': `${base()}/${options.urlSlug}/#localbusiness`,
-    name: `${SITE_CONFIG.astrologerName} – ${options.name}`,
-    url: buildCanonicalUrl(`/${options.urlSlug}/`),
-    image: `${base()}/images/vedic-astrologer-naveen-sharma-portrait.webp`,
-    telephone: SITE_CONFIG.phoneDisplay,
-    description: `Private online Vedic astrology consultations for clients in ${options.areaName}. Serving people searching for an astrologer near me in ${options.areaName} via secure voice and video call.`,
-    provider: { '@type': 'Person', '@id': `${base()}/about-astro-naveen-sharma/#person`, name: SITE_CONFIG.astrologerName },
-    publisher: { '@id': `${base()}/#organization` },
-    serviceType: 'Vedic Astrology Consultation',
-    areaServed: { '@type': 'AdministrativeArea', name: options.areaName },
-    ...(options.country ? { address: { '@type': 'PostalAddress', addressCountry: options.country } } : {}),
-    priceRange: 'INR',
-  };
-}
-
-export function createFaqSchema(faqs: FaqItem[]) {
+export function createFaqSchema(faqs: FaqItem[], path: string) {
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
+    '@id': `${buildCanonicalUrl(path)}#faq`,
+    url: buildCanonicalUrl(path),
     mainEntity: faqs.map((faq) => ({
       '@type': 'Question', name: faq.question,
       acceptedAnswer: { '@type': 'Answer', text: faq.answer },
@@ -171,9 +180,8 @@ export function createBlogPostingSchema(options: {
   image: string;
   imageAlt?: string;
   section?: string;
-  keywords?: string[];
 }) {
-  const imageUrl = options.image.startsWith('http') ? options.image : `${base()}${options.image}`;
+  const imageUrl = absoluteUrl(options.image);
   return {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
@@ -184,68 +192,91 @@ export function createBlogPostingSchema(options: {
     mainEntityOfPage: { '@type': 'WebPage', '@id': buildCanonicalUrl(options.path) },
     datePublished: options.publishedAt,
     dateModified: options.updatedAt ?? options.publishedAt,
-    author: { '@type': 'Person', '@id': `${base()}/about-astro-naveen-sharma/#person`, name: options.author },
-    publisher: { '@type': 'Organization', '@id': `${base()}/#organization`, name: SITE_CONFIG.brandName, logo: { '@type': 'ImageObject', url: `${base()}/images/vedic-om-symbol-logo.webp` } },
+    author: { '@type': 'Person', '@id': personId, name: options.author, url: personUrl },
+    publisher: {
+      '@type': 'Organization',
+      '@id': organizationId,
+      name: SITE_CONFIG.brandName,
+      logo: {
+        '@type': 'ImageObject',
+        url: absoluteUrl('/images/vedic-om-symbol-logo.webp'),
+      },
+    },
     image: [{
       '@type': 'ImageObject',
       url: imageUrl,
-      width: 1200,
-      height: 630,
-      ...(options.imageAlt ? { caption: options.imageAlt, description: options.imageAlt } : {}),
+      ...(options.imageAlt ? { caption: options.imageAlt } : {}),
     }],
     ...(options.section ? { articleSection: options.section } : {}),
-    ...(options.keywords && options.keywords.length > 0 ? { keywords: options.keywords.join(', ') } : {}),
-    speakable: { '@type': 'SpeakableSpecification', cssSelector: ['h1', 'article h2'] },
     inLanguage: 'en',
     isAccessibleForFree: true,
   };
 }
 
 export function createServiceItemListSchema(services: Array<{ title: string; slug: string; shortSummary: string }>) {
+  const path = buildCanonicalUrl('/services/');
   return {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
+    '@id': `${path}#service-list`,
+    url: path,
     name: `Vedic Astrology Consultation Services – ${SITE_CONFIG.brandName}`,
     itemListOrder: 'https://schema.org/ItemListUnordered',
     numberOfItems: services.length,
-    itemListElement: services.map((service, index) => ({
-      '@type': 'ListItem', position: index + 1, name: service.title, description: service.shortSummary, url: buildCanonicalUrl(`/services/${service.slug}/`),
-    })),
+    itemListElement: services.map((service, index) => {
+      const serviceUrl = buildCanonicalUrl(`/services/${service.slug}/`);
+      return {
+        '@type': 'ListItem',
+        position: index + 1,
+        item: {
+          '@type': 'Service',
+          '@id': `${serviceUrl}#service`,
+          name: service.title,
+          description: service.shortSummary,
+          url: serviceUrl,
+        },
+      };
+    }),
   };
 }
 
 export function createHowToConsultationSchema() {
+  const url = buildCanonicalUrl('/book-consultation/');
   return {
     '@context': 'https://schema.org',
     '@type': 'HowTo',
+    '@id': `${url}#booking-process`,
+    url,
+    mainEntityOfPage: { '@id': `${url}#webpage` },
     name: 'How to Book an Online Astrology Consultation with Astro Naveen Sharma',
-    description: 'Three simple steps to schedule a private online Vedic astrology and Janam Kundli consultation from India or worldwide.',
-    totalTime: 'PT10M',
+    description: 'Five steps to submit an online consultation enquiry and request an appointment.',
     step: [
-      { '@type': 'HowToStep', position: 1, name: 'Share Your Concern', text: 'Submit a private enquiry with your primary question, preferred service area, and birth details (date, time, and place of birth if known).', url: buildCanonicalUrl('/book-consultation/') },
-      { '@type': 'HowToStep', position: 2, name: 'Schedule Your Consultation', text: 'Our coordinator matches an appointment slot suited to your local time zone across India, Canada, Australia, the UK, USA, or New Zealand.', url: buildCanonicalUrl('/book-consultation/') },
-      { '@type': 'HowToStep', position: 3, name: 'Receive Personalised Guidance', text: 'Connect one-on-one via voice or video call for clear Janam Kundli insights, planetary timing context, and practical spiritual guidance.', url: buildCanonicalUrl('/services/') },
+      { '@type': 'HowToStep', position: 1, name: 'Choose a Consultation Topic', text: 'Select the service area that best matches the question you want to discuss.', url },
+      { '@type': 'HowToStep', position: 2, name: 'Enter Contact Information', text: 'Provide the contact details needed for the team to reply to your enquiry.', url },
+      { '@type': 'HowToStep', position: 3, name: 'Choose Your Country and Time Zone', text: 'Select your location and time zone so appointment options can be discussed in your local time.', url },
+      { '@type': 'HowToStep', position: 4, name: 'Choose a Preferred Date and Time', text: 'Share a preferred date and time window for the requested consultation.', url },
+      { '@type': 'HowToStep', position: 5, name: 'Review and Submit the Enquiry', text: 'Check the information you entered and submit the appointment enquiry. The team will follow up to confirm availability and fees.', url },
     ],
   };
 }
 
-export function createHomeWebPageSchema() {
+export function createHomeWebPageSchema(description: string) {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
     '@id': `${base()}/#webpage`,
     name: SITE_CONFIG.fullTitle,
     url: buildCanonicalUrl('/'),
-    description: SITE_CONFIG.description,
-    inLanguage: ['en', 'hi'],
-    isPartOf: { '@id': `${base()}/#website` },
-    publisher: { '@id': `${base()}/#organization` },
+    description,
+    inLanguage: 'en',
+    isPartOf: { '@id': websiteId },
+    publisher: { '@id': organizationId },
+    mainEntity: { '@id': organizationId },
     primaryImageOfPage: {
       '@type': 'ImageObject',
-      url: `${base()}/images/vedic-astrologer-online-consultation.webp`,
+      url: absoluteUrl('/images/vedic-astrologer-online-consultation.webp'),
     },
     about: { '@type': 'Thing', name: 'Vedic Astrology, Love & Marriage Problem Solutions' },
-    speakable: { '@type': 'SpeakableSpecification', cssSelector: ['#hero-heading', '#aeo-quick-answers', '#quick-answer'] },
   };
 }
 
@@ -257,10 +288,9 @@ export function createWebPageSchema(options: {
   image?: string;
   about?: string;
   mainEntity?: { '@id': string };
-  speakableSelectors?: string[];
 }) {
   const imageUrl = options.image
-    ? (options.image.startsWith('http') ? options.image : `${base()}${options.image}`)
+    ? absoluteUrl(options.image)
     : undefined;
   return {
     '@context': 'https://schema.org',
@@ -269,48 +299,64 @@ export function createWebPageSchema(options: {
     name: options.title,
     url: buildCanonicalUrl(options.path),
     description: options.description,
-    inLanguage: ['en', 'hi'],
-    isPartOf: { '@id': `${base()}/#website` },
-    publisher: { '@id': `${base()}/#organization` },
+    inLanguage: 'en',
+    isPartOf: { '@id': websiteId },
+    publisher: { '@id': organizationId },
     ...(options.mainEntity ? { mainEntity: options.mainEntity } : {}),
     ...(imageUrl ? { primaryImageOfPage: { '@type': 'ImageObject', url: imageUrl } } : {}),
     ...(options.about ? { about: { '@type': 'Thing', name: options.about } } : {}),
-    ...(options.speakableSelectors && options.speakableSelectors.length > 0
-      ? { speakable: { '@type': 'SpeakableSpecification', cssSelector: options.speakableSelectors } }
-      : {}),
   };
 }
 
-export function createLocationItemListSchema(locations: Array<{ name: string; urlSlug: string; heroEyebrow?: string }>) {
+export function createLocationItemListSchema(locations: Array<{ name: string; urlSlug: string }>) {
+  const path = buildCanonicalUrl('/locations/');
   return {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
+    '@id': `${path}#location-list`,
+    url: path,
     name: `Online Vedic Astrology Consultation Locations – ${SITE_CONFIG.brandName}`,
     itemListOrder: 'https://schema.org/ItemListUnordered',
     numberOfItems: locations.length,
-    itemListElement: locations.map((loc, index) => ({
-      '@type': 'ListItem',
-      position: index + 1,
-      name: `Astrologer in ${loc.name}`,
-      ...(loc.heroEyebrow ? { description: loc.heroEyebrow } : {}),
-      url: buildCanonicalUrl(`/${loc.urlSlug}/`),
-    })),
+    itemListElement: locations.map((loc, index) => {
+      const locationUrl = buildCanonicalUrl(`/${loc.urlSlug}/`);
+      return {
+        '@type': 'ListItem',
+        position: index + 1,
+        item: {
+          '@type': 'WebPage',
+          '@id': `${locationUrl}#webpage`,
+          name: `Astrologer in ${loc.name}`,
+          url: locationUrl,
+        },
+      };
+    }),
   };
 }
 
 export function createBlogItemListSchema(posts: Array<{ title: string; slug: string; excerpt: string }>) {
+  const path = buildCanonicalUrl('/blog/');
   return {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
+    '@id': `${path}#blog-list`,
+    url: path,
     name: `Vedic Astrology Articles & Guides – ${SITE_CONFIG.brandName}`,
-    itemListOrder: 'https://schema.org/ItemListDescending',
+    itemListOrder: 'https://schema.org/ItemListUnordered',
     numberOfItems: posts.length,
-    itemListElement: posts.map((post, index) => ({
-      '@type': 'ListItem',
-      position: index + 1,
-      name: post.title,
-      description: post.excerpt,
-      url: buildCanonicalUrl(`/blog/${post.slug}/`),
-    })),
+    itemListElement: posts.map((post, index) => {
+      const postUrl = buildCanonicalUrl(`/blog/${post.slug}/`);
+      return {
+        '@type': 'ListItem',
+        position: index + 1,
+        item: {
+          '@type': 'BlogPosting',
+          '@id': `${postUrl}#article`,
+          headline: post.title,
+          description: post.excerpt,
+          url: postUrl,
+        },
+      };
+    }),
   };
 }

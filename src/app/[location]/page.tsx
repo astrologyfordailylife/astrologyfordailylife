@@ -14,11 +14,10 @@ import { buildPageMetadata } from '@/lib/metadata';
 import {
   createBreadcrumbSchema,
   createFaqSchema,
-  createLocalBusinessSchema,
   createServiceSchema,
   createWebPageSchema,
 } from '@/lib/schema';
-import { locationUrl, serviceUrl } from '@/lib/urls';
+import { buildCanonicalUrl, locationUrl, serviceUrl } from '@/lib/urls';
 
 export const dynamicParams = false;
 
@@ -39,13 +38,11 @@ export async function generateMetadata({ params }: { params: Promise<{ location:
     description: data.seoDescription,
     path: locationUrl(data.urlSlug),
     keywords: [
-      `vedic astrologer in ${data.name.toLowerCase()}`,
-      `best astrologer in ${data.name.toLowerCase()}`,
-      `astrologer near me ${data.name.toLowerCase()}`,
-      `love problem solution in ${data.name.toLowerCase()}`,
-      `marriage astrologer in ${data.name.toLowerCase()}`,
-      'online astrology consultation',
-      'kundli reading',
+      `Vedic astrologer in ${data.name}`,
+      `online astrology consultation ${data.name}`,
+      'Kundli reading',
+      'marriage compatibility consultation',
+      'relationship astrology guidance',
       'Astro Naveen Sharma',
     ],
     ogImage: locationImage,
@@ -86,12 +83,11 @@ export default async function LocationLandingPage({ params }: { params: Promise<
           path,
           image: locationImage,
           about: `Vedic Astrology Consultation in ${data.name}`,
-          speakableSelectors: ['#hero-heading', 'h2'],
+          mainEntity: { '@id': `${buildCanonicalUrl(path)}#service` },
         }),
         createServiceSchema({ name: data.h1, description: data.seoDescription, path, areaServed: [data.name], image: locationImage }),
-        createLocalBusinessSchema({ name: data.h1, urlSlug: data.urlSlug, areaName: data.name, country: data.kind === 'country' ? (data.parentCountryName ?? data.name) : 'IN' }),
         createBreadcrumbSchema(breadcrumbSchemaItems),
-        createFaqSchema(content.faqs),
+        createFaqSchema(content.faqs, path),
       ]} />
 
       <section className="hero-mesh-bg relative overflow-hidden border-b border-border-warm py-12 lg:py-18">

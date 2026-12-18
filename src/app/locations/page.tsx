@@ -13,7 +13,7 @@ import {
   createLocationItemListSchema,
   createWebPageSchema,
 } from '@/lib/schema';
-import { locationUrl } from '@/lib/urls';
+import { buildCanonicalUrl, locationUrl } from '@/lib/urls';
 
 export const metadata = buildPageMetadata({
   title: 'Astrology Consultation Locations | Astrology For Daily Life',
@@ -51,14 +51,14 @@ export default function LocationsHubPage() {
             path: '/locations/',
             image: '/images/vedic-global-journey-consultation.webp',
             about: 'Global Online Vedic Astrology Consultation Locations',
-            speakableSelectors: ['h1', 'h2'],
+            mainEntity: { '@id': `${buildCanonicalUrl('/locations/')}#location-list` },
           }),
           createLocationItemListSchema([...countries, ...indiaCities]),
           createBreadcrumbSchema([
             { name: 'Home', path: '/' },
             { name: 'Locations', path: '/locations/' },
           ]),
-          createFaqSchema(LOCATIONS_HUB_FAQS),
+          createFaqSchema(LOCATIONS_HUB_FAQS, '/locations/'),
         ]}
       />
 

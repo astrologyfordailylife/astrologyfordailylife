@@ -43,13 +43,12 @@ export default function ContactPage() {
             path: '/contact/',
             image: '/images/vedic-astrologer-online-consultation.webp',
             about: 'Contact Astro Naveen Sharma',
-            speakableSelectors: ['h1', 'h2'],
           }),
           createBreadcrumbSchema([
             { name: 'Home', path: '/' },
             { name: 'Contact', path: '/contact/' },
           ]),
-          createFaqSchema(CONTACT_FAQS),
+          createFaqSchema(CONTACT_FAQS, '/contact/'),
         ]}
       />
 

@@ -80,7 +80,7 @@ const CUSTOM: Record<string, ServiceCustom> = {
     ],
   },
 
-  'kundli-and-marriage-compatibility': {
+  'marriage-problem-solution': {
     quick:
       'A serious Kundli matching consultation reads far more than point totals: both Janam Kundlis, the 7th-house and Venus – Moon factors, Navamsha compatibility, Ashtakoota Guna Milan as one input among many, and each partner\u2019s Dasha timing for marriage. Astro Naveen Sharma explains the full picture calmly — where the bond is naturally strong, where conscious care is needed, and when the coming years favour commitment — so families decide from understanding rather than score anxiety.',
     takeaways: [
@@ -141,65 +141,183 @@ const CUSTOM: Record<string, ServiceCustom> = {
     ],
   },
 
-  'marriage-timing-consultation': {
+  'husband-wife-problem-solution': {
     quick:
-      'Marriage timing is a Dasha question before it is a horoscope question. Astro Naveen Sharma reads your 7th house and lord, Venus and Jupiter periods, the Navamsha readiness, and transit triggers to identify the windows when marriage is genuinely favoured — and the seasons when commitment struggles for structural reasons — so engagements are planned by season rather than by pressure, privately online in English or Hindi.',
+      'Husband-wife friction usually builds from unspoken expectations, household stress, or shifting planetary seasons rather than a single flaw. Astro Naveen Sharma reads both spouses\u2019 7th, 2nd, and 4th houses, Moon and Venus placements, Navamsha (D-9) compatibility, and active Vimshottari Dasha periods to clarify why distance or arguments peaked now — privately online in English or Hindi, without blame or fear-based claims.',
     takeaways: [
-      'Marriage becomes likely when the 7th lord, Venus/Jupiter dignity, and a supportive Dasha converge',
-      'Excellent charts still wait through harsh Antardashas; modest charts can marry well inside golden seasons',
-      'Navamsha maturity distinguishes readiness from mere opportunity',
-      'Transit triggers (Jupiter over 7th, Venus transits) confirm windows the Dasha opens',
-      'Knowing your window converts family pressure into a calendar conversation',
-      'Private online consultation across time zones',
+      'The 7th house shows partnership conduct, the 2nd governs speech and family resources, and the 4th reflects domestic peace',
+      'Comparing both Moon signs and Nakshatras explains why one partner seeks reassurance while the other withdraws',
+      'Navamsha (D-9) reveals how two temperaments handle ordinary daily life years after the wedding',
+      'Saturn, Rahu, or Mars Antardashas often test patience temporarily without meaning the marriage is broken',
+      'Guidance focuses on calm communication, timing awareness, and optional spiritual steadiness — never controlling another person',
+      'Confidential 1-on-1 online session in English or Hindi across all global time zones',
     ],
-    introTitle: 'Why marriage arrives in seasons — and how to read yours',
+    introTitle: 'When marriage feels tense: how Vedic astrology reads husband-wife dynamics',
     introParas: [
-      'Every family knows the paradox: a suitable match appears during a chaotic year and dissolves in quarrels, while years later a simpler match arrives effortlessly in a calm one. Jyotish explains the paradox without mysticism. Marriage is one of life\u2019s largest undertakings, and the birth chart schedules large undertakings through planetary seasons. The 7th house describes what marriage asks of you; the Dasha sequence decides when life is inclined to grant it. Consulting timing separately from compatibility is therefore not superstition — it is scheduling with the only calendar the Vedic system claims to keep.',
-      'Three ingredients must converge for the classical \u201cmarriage window.\u201d First, chart promise: a functional 7th lord, decent Venus (and Jupiter for female charts in the traditional reckoning), and a Navamsha that shows readiness for sustained partnership. Second, Dasha activation: Venus, Jupiter, 7th-lord, or 5th-lord periods — or supportive sub-periods inside stronger Mahadashas — historically carry commitment themes to the foreground. Third, transit confirmation: Jupiter\u2019s passage over the 7th house or lagna, Saturn\u2019s sometimes-delaying course relaxing, and Venus transits activating the 7th. When all three align, engagements feel almost administratively easy; when the Dasha layer refuses, even fine charts wait.',
-      'This three-layer reading also dignifies waiting. Clients inside a Saturn or Rahu Antardasha who are urged by relatives to \u201cjust marry anyone suitable\u201d often believe their chart has failed them. In session, Astro Naveen Sharma shows the sequence on paper: the harsh Antardasha\u2019s remaining span, the forthcoming Venus or Jupiter sub-period, and the transit years that confirm it. Waiting with a dated map is psychologically different from waiting in the dark — families calm down, profiles improve, and the eventual marriage begins inside support rather than inside exhaustion. Timing counsel is frequently the most practical counsel Jyotish offers.',
+      'Even caring marriages go through seasons where small disagreements turn into heavy silences, or where external pressures — work hours, finances, extended-family expectations, or parenting fatigue — leave both spouses feeling unheard. In those moments, generic advice to \u201cjust communicate more\u201d often falls flat because neither partner understands why the same conversation keeps misfiring. A husband-wife consultation with Astro Naveen Sharma uses both Janam Kundlis to map how each spouse experiences stress, closeness, and responsibility.',
+      'In classical Jyotish, married life is never read from the 7th house alone. The 7th house and its lord describe partnership expectations; the 2nd house governs tone of speech and shared family values; the 4th house reflects emotional safety inside the home; and the 12th house speaks to private intimacy and rest. Venus and Jupiter show affection and goodwill, while the Moon reveals what each partner needs in order to feel emotionally settled at the end of an ordinary day.',
+      'Adding the Vimshottari Dasha layer turns a static portrait into a practical calendar. Two spouses who lived peacefully for years can suddenly clash when one enters a demanding Saturn or Rahu Antardasha, or when both experience overlapping transit strain. Recognising that a difficult season has a measurable span often lowers defensiveness immediately, making room for calmer conversation.',
     ],
     concernParas: [
-      'The presenting questions arrive in familiar shapes. \u201cMy matches keep collapsing at the final stage — is something wrong with my 7th house?\u201d Almost never; collapsing-at-the-end is the classic signature of a Dasha searching for activation — proposals rise during brief supportive sub-periods and dissolve when harsher lords resume. \u201cEveryone around me married at twenty-six; I am thirty-two and frightened.\u201d Common, human, and usually answerable with a dated sequence: your Saturn – Venus or Jupiter – 7th-lord window is simply scheduled later, which in classical reading often builds sturdier marriages than hurried early ones. \u201cShould we fix the wedding this December or next spring?\u201d — a pure timing question, answered by comparing Antardasha transitions and transit triggers.',
-      'A subtler presentation deserves naming: readiness anxiety disguised as timing anxiety. Some clients inside perfectly supportive windows still hesitate, because their Navamsha or 4th-house patterns are negotiating independence, career establishment, or care responsibilities for parents. Good timing counsel distinguishes \u201cthe season is wrong\u201d from \u201cthe season is right but one life-domain needs arranging first.\u201d The remedy differs — patience in the first case, practical preparation in the second — and confusing them wastes years in both directions.',
+      'Couples and individuals bring very real everyday patterns to these sessions: recurring arguments over household duties or money, feeling caught between a spouse and parents, growing emotional distance despite living under the same roof, or lingering hurt after a breach of trust. None of these are rare, and none are solved by slogans.',
+      'Often, the chart highlights an unspoken difference in emotional rhythm. One partner\u2019s Moon or Nakshatra may process stress by talking immediately, while the other needs quiet time before speaking — and each misreads the other\u2019s response as indifference or hostility. Naming that pattern clearly in session helps spouses stop fighting each other\u2019s nature and start working around it.',
     ],
-    factorTitle: 'The timing factors: Dasha first, transits as confirmation',
+    factorTitle: 'What Astro Naveen Sharma examines in a husband-wife reading',
     factorParas: [
-      'The Vimshottari sequence is the master clock. Venus Mahadasha and its sub-periods are the most romantic commitment carriers for most charts; Jupiter periods confer blessing and family approval; 7th-lord Mahadashas and Antardashas activate partnership directly; 5th-lord periods often initiate serious relationships that mature toward marriage. Saturn Mahadasha tends to delay or solemnise — marriages begun inside strong Saturn periods can be durable precisely because they are deliberate, but they rarely arrive by accident. Rahu periods inflate urgency and attractiveness while confusing discernment; commitments made inside Rahu intensity deserve extra due diligence, not romance-blind speed.',
-      'Jupiter\u2019s transit over the 7th house (roughly one year in twelve) is the traditional confirmation families ask about, and rightly: Jupiter both blesses and legitimises. Saturn\u2019s transit over the 7th or lagna often marks the quality-control year — relationships are tested for seriousness, and casual bonds dissolve while deliberate ones harden. Astro Naveen Sharma layers these transits over the Dasha map and identifies the twelve-to-twenty-four-month windows where Dasha activation and transit blessing overlap. Those overlaps are the dates around which engagements and weddings are most sensibly planned.',
-      'Navamsha readiness completes the picture. A Navamsha lagna afflicted in both charts of a prospective couple, or a 7th lord debilitated in D-9, can indicate that the person is being asked to mature partnership capacity before commitment — through career stability, emotional regulation, or family negotiation — even inside a good Dasha. Conversely, a dignified Navamsha 7th lord inside a Venus Antardasha is about as complete a \u201cgo\u201d as Jyotish issues. Reading all three layers together is what separates timing consultation from calendar superstition.',
+      'Every married-life consultation begins by checking both charts individually before comparing them. A spouse carrying heavy 4th-house or Moon pressure may bring tension home from work or family obligations that has little to do with the marriage itself. Separating personal chart weather from partnership friction prevents unnecessary blame.',
+      'Next comes the Navamsha (D-9) and house-lord interplay. The Navamsha shows inner patience, adaptability, and long-term companionship. Even when the birth chart shows sharp Mars or Rahu energy, supportive Jupiter aspects or steady Navamsha lords often indicate resilience that only needs conscious care during certain months.',
+      'Finally, the active Mahadasha and Antardasha timelines for both partners are placed side by side. Astro Naveen Sharma points out when a high-friction window is likely to soften, and when it is wiser to postpone sensitive family decisions until both charts move into steadier ground.',
     ],
     table: {
-      caption: 'Marriage-timing layers and their roles',
-      headers: ['Layer', 'Role', 'What Astro Naveen Sharma reports'],
+      caption: 'Key chart factors in husband-wife guidance',
+      headers: ['Chart Factor', 'What It Reflects', 'How It Helps in Session'],
       rows: [
-        ['7th house & lord promise', 'Capacity for partnership', 'Whether the chart is marriage-ready at all'],
-        ['Venus / Jupiter periods', 'Affection and blessing activation', 'Primary marriage windows with dates'],
-        ['7th/5th lord Antardashas', 'Direct commitment activation', 'Secondary windows inside any Mahadasha'],
-        ['Saturn/Rahu seasons', 'Delay or caution themes', 'What to do instead of forcing dates'],
-        ['Jupiter transit over 7th', 'Confirmation and family approval', 'Best engagement/wedding years'],
-        ['Navamsha readiness', 'Inner maturity for marriage', 'Preparation needed before committing'],
+        ['7th house & lord', 'Core partnership bond and expectations', 'Clarifies mutual roles and commitment style'],
+        ['2nd & 4th houses', 'Speech, family values, and home peace', 'Identifies triggers around tone and in-laws'],
+        ['Moon & Nakshatra', 'Emotional needs and stress response', 'Explains withdrawal vs. reassurance patterns'],
+        ['Venus & Jupiter', 'Warmth, forgiveness, and goodwill', 'Highlights strengths the couple can lean on'],
+        ['Navamsha (D-9)', 'Inner marital durability', 'Separates passing friction from structural issues'],
+        ['Joint Dasha timing', 'Current planetary season for both spouses', 'Shows when tension peaks and when it eases'],
       ],
     },
-    scenarioTitle: 'How timing guidance changes real decisions',
+    scenarioTitle: 'Practical situations where married-life guidance helps',
     scenarioParas: [
-      'Consider a thirty-one-year-old professional in Bengaluru whose proposals repeatedly reached family-meeting stage and dissolved. Her Dasha map showed Venus Antardasha brief windows inside a long Saturn Mahadasha — enough to attract matches, not enough, in that texture, to conclude them. Astro Naveen Sharma mapped the forthcoming Jupiter – Venus sequence with transit confirmation two years out. She used the interval to advance her career (her Navamsha asked for it), met her partner without deadline panic, and married inside the mapped window with both families calm. The chart did not \u201cgive\u201d her the marriage; it gave her a schedule that organised two years of life instead of two years of dread.',
-      'Couples already formed use timing consultation differently: choosing the wedding season. When both Dasha maps are read, the overlap year where neither partner is inside a brutal Antardasha is usually visible within a three-year horizon. Marrying then — rather than in a month chosen by venue availability alone — is the single most repeated piece of practical scheduling advice Astro Naveen Sharma gives. None of this guarantees marital ease; it simply starts the marriage inside seasonal support, which classical wisdom has always considered worth planning for.',
+      'Many clients book privately when a marriage feels strained after relocation, a new child, or career upheaval — times when extended-family support changes and expectations collide. Seeing both charts side by side helps clarify which tensions are temporary adjustment phases and which conversations need patient, structured boundaries.',
+      'Other clients consult together as a couple after years of silent distance. Rather than assigning fault, Astro Naveen Sharma walks through both temperaments and upcoming Dasha transitions so both partners leave with realistic patience and one or two grounded steps for daily life.',
     ],
     misconceptions: [
-      { q: 'If my marriage window is in two years, should I reject all matches until then?', a: 'No — and Astro Naveen Sharma will usually advise the opposite. Windows describe seasons when commitment concludes readily; they are not instructions to refuse human connection meanwhile. Serious relationships begun during preparation seasons frequently mature into the window and marry beautifully inside it. The practical counsel is: meet people, build relationships honestly, but avoid forcing weddings, elopements, or family ultimatums into seasons the map shows as obstructive. Timing wisdom governs pace, not possibility.' },
-      { q: 'Can I marry exactly on the predicted date by accelerating rituals?', a: 'Dates in Jyotish are windows, not triggers. A supportive Antardasha runs for months; transit blessing runs for a year. Within those spans, families choose days by practicality, muhurta preference, and venue reality. No ritual accelerates a Dasha, and no consultation should sell date-certainty. What timing guidance genuinely sells — gives, freely, as knowledge — is the map: which seasons to aim at, which to pass through patiently, and how not to mistake administrative delay for romantic failure.' },
-      { q: 'Does a late marriage window mean a weaker marriage?', a: 'Classically, the opposite is often true. Marriages concluded inside mature Jupiter or Saturn-tempered seasons, after deliberate preparation, frequently show greater durability than hasty early ones — the Navamsha has had time to build partnership capacity. Late is a scheduling fact, not a quality verdict. Clients relieved of the \u201clate equals lesser\u201d superstition usually make markedly wiser decisions in the waiting years.' },
+      { q: 'Can one spouse book a consultation alone if the other is unwilling?', a: 'Yes. Many people consult individually first to understand their own chart, emotional responses, and active Dasha timing. While having both birth details deepens compatibility insight, a single-chart reading still offers clear perspective on your side of the dynamic and the seasons ahead.' },
+      { q: 'Does Mars or Manglik dosha cause constant husband-wife fights?', a: 'Mars energy can add directness or impatience to communication, especially during Mars or Rahu sub-periods, but Manglik indications are widely overstated online. Classical Jyotish checks Jupiter aspects, Navamsha strength, and full-chart balance before treating any placement as a problem.' },
+      { q: 'Can astrology force a spouse to change their behaviour?', a: 'No. Ethical Vedic astrology never claims to control another person\u2019s mind or free will. It helps you understand patterns, choose better timing for serious discussions, and cultivate steadiness — while reminding you that safety and respect always require real-world boundaries or professional counselling where needed.' },
     ],
     decisionParas: [
-      'Bring your full birth details and, if a partner exists, theirs — combined Dasha maps overlap far more usefully than single ones. Note the years when proposals, relationships, or near-marriages actually happened; correlation with sub-periods is often the most convincing part of the session and the part families retain longest. State your real constraint honestly (family deadline, work relocation, partner\u2019s timeline) — Astro Naveen Sharma plans windows around real life, not around idealised charts.',
+      'Share both spouses\u2019 birth dates, times, and birthplaces if available, along with a brief note on what has felt hardest lately and when the shift began. If one birth time is approximate, mention that honestly so the reading stays grounded in reliable factors.',
     ],
     extraFaqs: [
-      { question: 'How far ahead can marriage timing be read?', answer: 'The Dasha sequence is calculable for decades, but practical guidance concentrates on the next three to five years, where Dasha, transit, and life circumstances can be weighed together. Beyond that horizon Astro Naveen Sharma gives sequence-level indications rather than year-certain promises.' },
-      { question: 'Both partners have different windows — what then?', answer: 'Overlaps are what matter. Astro Naveen Sharma maps both Dasha sequences and identifies the shared supportive spans, which almost always exist within a few years. Where windows genuinely diverge, the counsel addresses whose season should lead and what preparations protect the other partner\u2019s patience meanwhile.' },
-      { question: 'Does timing consultation include finding a match?', answer: 'No. Astro Naveen Sharma does not operate a matchmaking service. Timing consultation reads when marriage is favoured and how to recognise readiness; meeting people remains a human endeavour Astro Naveen Sharma respects and encourages during preparation seasons.' },
+      { question: 'Is my married-life consultation kept completely confidential?', answer: 'Yes. All sessions are private one-on-one voice or video calls, and personal details are never shared with family members or third parties.' },
+      { question: 'Can we discuss in-law or extended-family tension in the session?', answer: 'Yes. The 2nd, 4th, and 9th houses frequently reflect extended-family dynamics, and Astro Naveen Sharma addresses how to navigate them calmly without escalating household conflict.' },
+      { question: 'When should a couple consider marriage counselling alongside astrology?', answer: 'Whenever communication has broken down completely, or where emotional or physical safety is a concern, professional counselling or support services should come first. Astrology offers reflective perspective alongside qualified care, never instead of it.' },
     ],
   },
-  'family-peace-and-harmony': {
+
+  'inter-caste-love-marriage-guidance': {
+    quick:
+      'Inter-caste or inter-community love marriage brings two realities together: the couple\u2019s own compatibility and the timing of family conversations. Astro Naveen Sharma examines both partners\u2019 5th, 7th, and 9th houses, 4th-house family climate, Navamsha (D-9), and Dasha windows to help you assess readiness and plan respectful family dialogue — privately online in English or Hindi, with no false guarantees.',
+    takeaways: [
+      'The 5th-7th-9th house connection classically reflects love leading toward formal commitment across traditions',
+      '4th-house and Moon readings help understand parental fears, reputation concerns, and emotional pacing',
+      'Navamsha (D-9) tests whether shared values can hold steady after the wedding, not just during courtship',
+      'Dasha and Jupiter transit windows help identify calmer months for introducing partners to families',
+      'Astrology supports timing and patience; it never forces parental consent or predicts family decisions with certainty',
+      'Private online consultation for couples in India and NRI families worldwide',
+    ],
+    introTitle: 'Love across traditions: what a Vedic chart can and cannot tell you',
+    introParas: [
+      'When two people from different castes, regions, or faith backgrounds decide to marry, the hardest part is rarely their affection for each other — it is navigating the anxiety, cultural expectations, and timing of family approval. Couples often feel torn between rushing into a confrontation and waiting indefinitely out of fear. A focused Vedic consultation with Astro Naveen Sharma brings structure to both sides of the question: the strength of the couple\u2019s own bond, and the planetary timing surrounding family dialogue.',
+      'In Jyotish, love-to-marriage transitions are read through the relationship between the 5th house (romance and choice), the 7th house (marriage and public commitment), the 9th house (tradition, dharma, and elders\u2019 blessings), and the 11th house (fulfilment of hopes). Rahu or Venus links to the 5th and 7th houses often appear in charts of people who choose partners outside conventional community lines.',
+      'Equally important is the 4th house of home, mother, and emotional roots, along with Saturn and Jupiter placements. These factors do not decide whether your families will say yes — human beings make that choice — but they reveal where emotional resistance is likely to be sharpest and which upcoming Dasha or transit seasons favour calmer, more receptive conversations.',
+    ],
+    concernParas: [
+      'Couples seeking inter-caste love marriage guidance usually carry three urgent questions: whether their compatibility is genuinely strong enough for long-term life together, how to handle parents who fear social judgement or Kundli mismatch, and whether waiting a few months for a better planetary window makes practical sense.',
+      'Sometimes, a chart also reveals that one partner is ready for commitment while the other is still hesitating under family pressure. Naming that honestly in session helps couples have clearer conversations with each other before approaching either family.',
+    ],
+    factorTitle: 'Chart layers reviewed for inter-caste marriage planning',
+    factorParas: [
+      'First, Astro Naveen Sharma checks compatibility beyond superficial Guna Milan scores. Many inter-community couples panic over a low app-generated Ashtakoota score without realising that Navamsha (D-9) dignity, 7th-lord harmony, and mutual Moon-Jupiter support often matter far more for lived marital peace.',
+      'Second, both partners\u2019 4th and 9th houses are examined to understand family atmosphere. When either partner is inside a turbulent Rahu or Mars Antardasha, family discussions tend to turn defensive quickly; waiting for a Venus, Jupiter, or supportive Moon sub-period often changes the tone of the same conversation.',
+      'Third, practical timing is mapped across the next 12 to 24 months so couples can plan introductions, engagement discussions, or independent decisions thoughtfully rather than reacting to panic.',
+    ],
+    table: {
+      caption: 'Factors reviewed in inter-caste love marriage consultations',
+      headers: ['Chart Layer', 'What It Clarifies', 'Practical Session Value'],
+      rows: [
+        ['5th & 7th house link', 'Connection between love and marriage', 'Assesses commitment durability'],
+        ['4th & 9th houses', 'Family roots, elders, and tradition', 'Highlights likely areas of family sensitivity'],
+        ['Navamsha (D-9)', 'Long-term lifestyle & value alignment', 'Looks past courtship intensity to daily life'],
+        ['Ashtakoota + cancellations', 'Traditional matching in full context', 'Addresses parental Kundli-score worries calmly'],
+        ['Rahu / Venus / Jupiter', 'Unconventional choice vs. blessing', 'Balances bold steps with steady timing'],
+        ['Dasha & Jupiter transit', 'Timing of family conversations', 'Suggests calmer months to approach elders'],
+      ],
+    },
+    scenarioTitle: 'How couples use this consultation in real life',
+    scenarioParas: [
+      'For NRI couples living in Canada, the UK, Australia, or the USA while parents remain in India, time-zone distance and cultural worry often amplify misunderstandings. A joint or individual session helps prepare a calm, respectful plan before a family visit or video introduction.',
+      'For couples in India facing Manglik or Guna Milan objections from relatives, Astro Naveen Sharma explains any classical cancellations and broader chart strengths clearly so you can answer family concerns with grounded knowledge rather than fear.',
+    ],
+    misconceptions: [
+      { q: 'Does inter-caste marriage always fail if Guna Milan points are low?', a: 'No. Ashtakoota Guna Milan is a traditional screening tool, not a destiny verdict. Many happy marriages have moderate point totals backed by strong Navamsha compatibility, supportive 7th lords, and mature communication.' },
+      { q: 'Can an astrologer guarantee that my parents will agree?', a: 'No honest astrologer can guarantee another person\u2019s decision. A consultation can help you choose calmer timing, understand your own emotional readiness, and prepare patiently, while respecting your family\u2019s and your own free will.' },
+      { q: 'Are expensive rituals needed for family approval?', a: 'No. Astro Naveen Sharma does not sell rituals, yantras, or paid packages to influence parents. Any spiritual practice suggested is simple, optional, and aimed at your own patience and clarity.' },
+    ],
+    decisionParas: [
+      'Bring both partners\u2019 birth dates, times, and birthplaces, plus a realistic timeline of when you hope to speak with families. Mention any specific objections already raised (such as Manglik or Nadi concerns) so they can be addressed directly.',
+    ],
+    extraFaqs: [
+      { question: 'Can both partners join the online call together?', answer: 'Yes. Couples frequently join together on a private video or voice call, or one partner may consult first if that feels more comfortable.' },
+      { question: 'What if one partner does not know their exact birth time?', answer: 'Share whatever details are known honestly. Date-and-place factors still allow meaningful Moon-sign and broad planetary timing review, and Astro Naveen Sharma will clearly state where precision is limited.' },
+      { question: 'Do you support NRI couples coordinating with parents in India?', answer: 'Yes. Sessions are scheduled flexibly across IST and international time zones in English or Hindi.' },
+    ],
+  },
+
+  'divorce-separation-guidance': {
+    quick:
+      'Facing separation or divorce brings heavy emotional, family, and practical uncertainty. Astro Naveen Sharma reads both charts\u2019 6th, 7th, 8th, and 12th houses, Navamsha (D-9), and Vimshottari Dasha transitions to clarify whether a marriage is in a temporary crisis or a deeper parting season — privately online in English or Hindi, alongside respect for legal and counselling support.',
+    takeaways: [
+      'The 6th (conflict), 7th (partnership), 8th (upheaval), and 12th (separation/closure) houses are weighed together',
+      'Dasha timing separates acute temporary strain from long-term structural divergence',
+      'Navamsha (D-9) helps assess whether genuine reconciliation capacity remains',
+      'Astrology offers emotional perspective and timing context — never legal advice or pressure to stay in harm',
+      'Post-separation charts also address healing, stability, and future readiness without rush',
+      'Strictly confidential 1-on-1 online consultation in English or Hindi',
+    ],
+    introTitle: 'Clarity during separation: what a birth chart can honestly offer',
+    introParas: [
+      'Few life seasons feel as isolating as a marriage standing at the edge of separation or divorce. Friends and relatives often pull in opposite directions — some urging immediate legal action, others urging endless endurance — while the person living through it simply wants to know what is real. A Vedic consultation with Astro Naveen Sharma provides a calm, confidential space to look at the planetary timing behind the crisis without judgement.',
+      'Classical Jyotish examines separation themes through the interplay of the 7th house of marriage with the 6th house (disputes and daily strain), the 8th house (sudden upheaval and shared entanglement), and the 12th house (distance, letting go, and closure). Strong Saturn, Rahu, Ketu, or Mars activations across these houses often coincide with periods where a relationship feels unsustainable or emotionally exhausting.',
+      'Just as importantly, the Vimshottari Dasha sequence shows whether both partners are passing through a finite storm or entering long-term separate paths. Seeing the timeline clearly does not make the decision for you, but it replaces panic with steadiness so your next steps are deliberate rather than reactive.',
+    ],
+    concernParas: [
+      'Clients usually arrive at one of three crossroads: living separately and wondering if honest reconciliation is still possible; navigating prolonged legal or family negotiations; or recovering after a divorce and wondering when emotional stability and a fresh chapter may feel realistic.',
+      'In every case, Astro Naveen Sharma listens first to the lived reality — especially whether respect and safety exist — before turning to the chart. Astrology should never be used to guilt anyone into remaining in an abusive or unsafe marriage.',
+    ],
+    factorTitle: 'Chart factors examined in divorce & separation consultations',
+    factorParas: [
+      'When both birth charts are available, Astro Naveen Sharma compares the 7th lords, Venus, Moon, and Navamsha (D-9) placements to see whether the underlying bond has supportive Jupiter or benefic anchors left, or whether both charts show parallel separation timing.',
+      'When only your own chart is available, the focus shifts to your emotional resilience (Moon and 4th house), conflict/resolution timing (6th and 12th houses), and upcoming Dasha transitions that govern peace of mind, work stability, and personal rebuilding.',
+      'Transits of Saturn and Jupiter are layered as secondary confirmation to highlight months when difficult conversations or practical transitions tend to move more smoothly.',
+    ],
+    table: {
+      caption: 'Jyotish layers reviewed during separation guidance',
+      headers: ['Factor', 'What It Indicates', 'Role in Consultation'],
+      rows: [
+        ['7th house & D-9', 'Core partnership resilience', 'Evaluates remaining compatibility vs. divergence'],
+        ['6th & 12th houses', 'Conflict, distance, and closure', 'Clarifies legal/emotional strain patterns'],
+        ['8th house', 'Sudden shifts and shared stress', 'Explains intense turning points'],
+        ['Moon & 4th house', 'Emotional safety and home peace', 'Guides self-care and steadiness'],
+        ['Dasha transitions', 'Duration of the crisis season', 'Distinguishes temporary storms from lasting shifts'],
+        ['Future Antardashas', 'Post-transition stability', 'Helps plan rebuilding at an unhurried pace'],
+      ],
+    },
+    scenarioTitle: 'How this reading supports real-world decisions',
+    scenarioParas: [
+      'For couples in trial separation, a balanced reading helps separate wounded pride from genuine incompatibility, showing whether a calmer Antardasha ahead could support mediated counselling.',
+      'For individuals already moving through divorce proceedings, the session focuses on emotional grounding, patience during slow administrative months, and clarity about when life typically begins to feel lighter again.',
+    ],
+    misconceptions: [
+      { q: 'Can astrology predict the exact outcome or date of a divorce case?', a: 'No. Legal outcomes depend on law, evidence, mediation, and human decisions. Astro Naveen Sharma never gives legal advice or guarantees court timelines; the chart only highlights supportive or demanding planetary seasons.' },
+      { q: 'If my chart shows separation indications, does that mean I failed?', a: 'Not at all. Difficult 7th- or 12th-house periods reflect life transitions and lessons, not personal worth. Many people build far healthier, quieter lives after leaving a deeply mismatched partnership.' },
+      { q: 'Should I rely on astrology instead of a lawyer or therapist?', a: 'Never. Legal counsel protects your rights, and therapy or counselling supports your mental health. Vedic astrology is strictly a reflective spiritual perspective alongside qualified professionals.' },
+    ],
+    decisionParas: [
+      'Share your birth details (and your spouse\u2019s if available and appropriate), along with a brief summary of whether you are exploring reconciliation, navigating separation, or seeking post-divorce clarity.',
+    ],
+    extraFaqs: [
+      { question: 'Is it okay if I do not want to share my spouse\u2019s details or do not have them?', answer: 'Yes. Your own Janam Kundli is completely sufficient to discuss your emotional timing, stability, and upcoming life seasons.' },
+      { question: 'Can this consultation address second marriage or future readiness?', answer: 'Yes, when you feel ready. The chart can be read for emotional recovery and future partnership timing without any rush or pressure.' },
+      { question: 'How private is the session?', answer: 'Completely private. Nothing discussed in your consultation is ever shared with family members or external parties.' },
+    ],
+  },
+  'family-problem-solution': {
     quick:
       'Family peace collapses slowly \u2014 through property friction, sibling distance, parent\u2013child misunderstanding, and households where every small issue becomes a referendum. Astro Naveen Sharma examines the 4th house of home, the Moon and 4th lord, joint-chart family dynamics, and each member\u2019s Dasha seasons to separate what the stars explain from what practical repair can settle, privately online in English or Hindi.',
     takeaways: [
@@ -257,7 +375,7 @@ const CUSTOM: Record<string, ServiceCustom> = {
       { question: 'How confidential is a family consultation?', answer: 'Completely. The enquiring member\u2019s details and disclosures are never shared with other family members. If details of relatives are used in the reading, they are handled with the same discretion. What you decide to share with your family afterwards is entirely your choice.' },
     ],
   },
-  'health-wellness-and-healing': {
+  'health-wellbeing-astrology-guidance': {
     quick:
       'Your health chart speaks in seasons, not sentences. Astro Naveen Sharma reads the Lagna and Lagna lord, the 6th house of illness and recovery, the Moon\u2019s strength, Saturn\u2019s burden, and the active Dasha\u2019s effect on vitality \u2014 separating constitutional tendencies and vulnerable periods from medical facts that belong to your doctors, so you can time rest, treatment decisions, and lifestyle correction wisely, privately online in English or Hindi.',
     takeaways: [
@@ -315,7 +433,7 @@ const CUSTOM: Record<string, ServiceCustom> = {
       { question: 'Do you recommend specific remedies or treatments?', answer: 'No medical recommendations of any kind. Reflective practices discussed in session support steadiness and routine; they are never presented as substitutes for treatment, medication, or professional care, and no remedy is sold. Your doctors\u2019 guidance governs every clinical decision.' },
     ],
   },
-  'career-and-business-guidance': {
+  'job-business-problem-solution': {
     quick:
       'Career confusion is usually timing confusion. Astro Naveen Sharma reads your 10th house of profession, the 10th lord and Saturn – Sun – Mercury axis, Dasamsa (D-10) strengths, and the Dasha calendar of promotions, ventures, and transitions to show when to advance, when to build quietly, and when to change direction \u2014 privately online in English or Hindi, with no income guarantees and no blame attached to slow seasons.',
     takeaways: [
@@ -373,7 +491,7 @@ const CUSTOM: Record<string, ServiceCustom> = {
       { question: 'How far ahead does career timing read reliably?', answer: 'The Dasha sequence is computable for decades; practical counsel concentrates on the coming three to seven years, where direction, transit confirmation, and your real circumstances can be weighed together. Longer horizons are discussed at sequence level \u2014 themes and gates \u2014 rather than as dated promises.' },
     ],
   },
-  'financial-decisions-and-wealth': {
+  'money-financial-concerns-astrology': {
     quick:
       'Wealth in Jyotish is a timing-and-temperament subject: the 2nd house of accumulated funds, the 11th of gains, Dhana yogas in the chart, and above all the Dasha calendar that decides when money-making seasons open and speculative seasons close. Astro Naveen Sharma reads these together to time earnings, investments, ventures, and spending discipline \u2014 practical seasonal intelligence with no income promises, privately online in English or Hindi.',
     takeaways: [
@@ -431,9 +549,9 @@ const CUSTOM: Record<string, ServiceCustom> = {
       { question: 'Do you work alongside financial advisers?', answer: 'Gladly and explicitly. Astro Naveen Sharma will often recommend that seasonal conclusions be taken to your adviser for structuring. Astro Naveen Sharma offers no financial products or advice; the consultation is reflective timing intelligence, professionally bounded.' },
     ],
   },
-  'education-and-studies': {
+  'child-family-guidance': {
     quick:
-      'Education in the chart is a conversation between the 5th house of learning, Mercury\u2019s intellect, Jupiter\u2019s wisdom, and the Dasha seasons that decide when study flowers or stalls. Astro Naveen Sharma reads them together \u2014 with the Navamsa for inner aptitude \u2014 to time examinations, courses, and direction changes realistically for students and parents, privately online in English or Hindi, without any rank or outcome guarantees.',
+      'Child and family concerns often centre on a child\u2019s learning rhythm, emotional sensitivity, parent-child communication, and the 5th-house and 4th-house planetary seasons. Astro Naveen Sharma reads Mercury, Jupiter, the Moon, Navamsha (D-9), and Dasha periods to help parents understand temperament and timing calmly online in English or Hindi, without rank guarantees or pressure.',
     takeaways: [
       'The 5th house shows learning style and academic promise; Mercury shows analytical skill; Jupiter shows conceptual mastery',
       'Saraswati-type combinations describe absorption and expression strengths',
@@ -490,7 +608,7 @@ const CUSTOM: Record<string, ServiceCustom> = {
     ],
   },
 
-  'overseas-settlement-and-foreign-travel': {
+  'visa-pr-problem-guidance': {
     quick:
       'Foreign settlement in Jyotish is a 9th-and-12th-house subject activated by Dasha timing: when abroad calls strengtheningly, when it tests, and when staying put is wiser. Astro Naveen Sharma reads your 9th lord, 12th house, Rahu signatures, Dasamsa abroad texture, and the Dashas of relocation years to time moves, studies, and returns realistically \u2014 privately online from Canada to New Zealand, in English or Hindi, with no visa or outcome guarantees.',
     takeaways: [
@@ -548,9 +666,9 @@ const CUSTOM: Record<string, ServiceCustom> = {
       { question: 'Which countries do you consult across?', answer: 'Consultations are online and scheduled across time zones for clients in India, Canada, Australia, the UK, the USA, New Zealand, and beyond. The sole requirements are accurate birth details, a private connection, and honesty about the real question. English and Hindi are both available.' },
     ],
   },
-  'spiritual-guidance-and-remedies': {
+  'black-magic-spiritual-guidance': {
     quick:
-      'Spiritual guidance in the Vedic tradition is practical reflection, not fear management. Astro Naveen Sharma reads your chart\u2019s lesson-bearing houses \u2014 the 9th of dharma, the 5th ofPurvainka merit, the 12th of surrender \u2014 and its Dasha seasons to design simple, dignified practices (likewith reflection, mantra, charity, and conduct corrections) that support steadiness through difficult periods, privately online in English or Hindi, never sold as outcomes.',
+      'Concerns about negative energy or black magic often arise when several life areas feel strained at once. Astro Naveen Sharma reads your Janam Kundli, 6th, 8th, and 12th houses, Moon condition, and active Rahu-Ketu or Saturn Dasha periods to distinguish planetary timing from superstition — offering calm, dignified spiritual practices and mental steadiness online in English or Hindi, never fear-based claims.',
     takeaways: [
       'The 9th house shows dharma and the guru-principle; the 12th shows surrender and inner release practices',
       'Remedies in this practice are reflection, recitation, charity, and conduct \u2014 simple and uncommercial',
@@ -607,9 +725,9 @@ const CUSTOM: Record<string, ServiceCustom> = {
     ],
   },
 
-  'vedic-kundli-reading': {
+  'grah-dasha-kaal-sarp-dosh-guidance': {
     quick:
-      'A complete Vedic Kundli reading with Astro Naveen Sharma integrates Lagna and Moon-sign (Rashi) layers, all nine grahas, the Navamsha (D-9) inner chart, relevant divisional charts, and the Vimshottari Dasha timeline into one coherent life-map \u2014 personality, relationships, career, wealth, and timing explained calmly in English or Hindi, privately online, without fear-based predictions or fate verdicts.',
+      'Grah Dasha and Kaal Sarp Dosh are among the most misunderstood topics in popular astrology. Astro Naveen Sharma reads your full Janam Kundli — Lagna, Moon sign, all nine grahas, Rahu-Ketu placement, Navamsha (D-9), and your Vimshottari Dasha timeline — to separate genuine planetary timing from fear-based myths, privately online in English or Hindi.',
     takeaways: [
       'Lagna governs body and self-expression; Moon sign governs mind and emotional life \u2014 both matter, always',
       'The Navamsha (D-9) shows inner strength: whether birth-chart promise matures or stalls',
@@ -692,7 +810,7 @@ export function getServiceContent(service: ServiceItem, slug: string): PageConte
 
   sections.push(joinParas('How this concern usually shows up in daily life', [
     ...(c?.concernParas ?? []),
-    `Clients rarely arrive with a textbook description. They arrive with a pattern they can no longer ignore: the same argument returning in new clothes, a decision that keeps postponing itself, a feeling of distance that neither person can quite explain, or a life area that feels permanently “under review. ” In a ${short.toLowerCase()} session Astro Naveen Sharma first listens to that pattern in your own words, then maps it against the chart. Where your story and the chart agree, timing and confidence usually become clearer. Where they seem to disagree, that tension itself becomes useful information — it often points to a period that is ending, a Dasha changing texture, or a practical obstacle that has been mistaken for a planetary one. Both outcomes are progress, because both replace rumination with structure.`,
+    `Clients rarely arrive with a textbook description. They arrive with a pattern they can no longer ignore: the same argument returning in new clothes, a decision that keeps postponing itself, a feeling of distance that neither person can quite explain, or a life area that feels permanently “under review.” In a ${short.toLowerCase()} session Astro Naveen Sharma first listens to that pattern in your own words, then maps it against the chart. Where your story and the chart agree, timing and confidence usually become clearer. Where they seem to disagree, that tension itself becomes useful information — it often points to a period that is ending, a Dasha changing texture, or a practical obstacle that has been mistaken for a planetary one. Both outcomes are progress, because both replace rumination with structure.`,
     `It also helps to separate fact from interpretation before any remedy is discussed. Facts are observable: what was said, what changed, what date a phase began, what practical constraints exist. Interpretations are the stories built on top: motives, blame, worst-case futures. Vedic astrology speaks most honestly to the second layer — tendencies, timing, and meaning — while practical decisions still belong to you and, where relevant, to qualified professionals. A good ${short.toLowerCase()} consultation keeps those layers distinct, which is why Astro Naveen Sharma will sometimes spend more time clarifying the real question than naming planets.`,
   ], { bullets: { title: 'Patterns clients most often describe', items: service.concernsAddressed } }));
 
@@ -707,11 +825,11 @@ export function getServiceContent(service: ServiceItem, slug: string): PageConte
 
   sections.push(joinParas(c?.scenarioTitle ?? 'Real-life situations this consultation is suited to', [
     ...(c?.scenarioParas ?? []),
-    `Whatever your exact situation, the session follows the same discipline. Astro Naveen Sharma states what the chart shows, explains it in ordinary language, connects it to the dates and events you described, and only then discusses reflection practices or next steps. You are never rushed toward a decision, and you are never told that a ritual, object, or repeated payment will manufacture an outcome. If the honest answer is “wait, prepare, and gather information, ” that is the answer you will hear. If the chart shows a genuinely supportive window opening, that too will be explained with its conditions attached.`,
+    `Whatever your exact situation, the session follows the same discipline. Astro Naveen Sharma states what the chart shows, explains it in ordinary language, connects it to the dates and events you described, and only then discusses reflection practices or next steps. You are never rushed toward a decision, and you are never told that a ritual, object, or repeated payment will manufacture an outcome. If the honest answer is “wait, prepare, and gather information,” that is the answer you will hear. If the chart shows a genuinely supportive window opening, that too will be explained with its conditions attached.`,
   ]));
 
   sections.push(sec('How your consultation unfolds, step by step', [
-    `Every ${short.toLowerCase()} consultation follows the same transparent sequence, so you always know where you are in the process. Your birth details are studied before the call — houses, divisional charts, Dasha timeline, and relevant transits — which means precious session time is spent answering your real questions rather than doing arithmetic aloud. During the call, Astro Naveen Sharma explains findings in plain English or Hindi, pauses for your reactions, and distinguishes clearly between { “}the chart shows ” and { “}in my experience, clients in this pattern often find. ” That distinction protects you from mistaking interpretation for certainty.`,
+    `Every ${short.toLowerCase()} consultation follows the same transparent sequence, so you always know where you are in the process. Your birth details are studied before the call — houses, divisional charts, Dasha timeline, and relevant transits — which means precious session time is spent answering your real questions rather than doing arithmetic aloud. During the call, Astro Naveen Sharma explains findings in plain English or Hindi, pauses for your reactions, and distinguishes clearly between “the chart shows” and “in my experience, clients in this pattern often find.” That distinction protects you from mistaking interpretation for certainty.`,
   ], {
     steps: [
       { title: 'You share the concern and birth details', text: 'Submit your main question with date, time, and place of birth (or the best accurate information you have). Note openly if a birth time is uncertain — honesty here improves the reading more than any guessed precision.' },
@@ -732,7 +850,7 @@ export function getServiceContent(service: ServiceItem, slug: string): PageConte
 
   sections.push(joinParas('How to prepare so you get the most from the session', [
     ...(c?.decisionParas ?? []),
-    `Preparation is simple but not trivial. Write your priority questions in order — most clients gain more from two well-framed questions than from ten scattered ones. Note key dates: when the current pattern began, any turning points, and relevant family or life events. Keep birth information accurate and admit uncertainty where it exists. pregnancy of detail is not what helps — a calm, honest account of what is actually happening helps most. Finally, choose privacy for the call itself. ${short.toLowerCase()} matters are personal; a quiet room where you can speak freely changes the quality of everything said.`,
+    `Preparation is simple but not trivial. Write your priority questions in order — most clients gain more from two well-framed questions than from ten scattered ones. Note key dates: when the current pattern began, any turning points, and relevant family or life events. Keep birth information accurate and admit uncertainty where it exists. An excess of detail is not what helps — a calm, honest account of what is actually happening helps most. Finally, choose privacy for the call itself. ${short.toLowerCase()} matters are personal; a quiet room where you can speak freely changes the quality of everything said.`,
   ], {
     bullets: { title: 'Before you book', items: [
       'Date, time, and place of birth for yourself — and for the other person too, where the topic involves them and details are genuinely available',

@@ -317,7 +317,7 @@ export const LOCATIONS: LocationPageData[] = [
     kind: 'country',
     seoTitle: 'Vedic Astrologer in New Zealand | Astro Naveen Sharma',
     seoDescription:
-      'Online Vedic astrology consultation in New Zealand for Auckland, Wellington, Christchurch, and Hamilton.',
+      'Online Vedic astrology consultation in New Zealand for Auckland, Wellington, Christchurch, and Hamilton residents in English and Hindi across NZST/NZDT.',
     h1: 'Vedic Astrology Consultation in New Zealand',
     heroEyebrow: 'ONLINE CONSULTATION FOR NEW ZEALAND',
     intro:
@@ -433,7 +433,7 @@ export const LOCATIONS: LocationPageData[] = [
     kind: 'country',
     seoTitle: 'Vedic Astrologer in Germany | Astro Naveen Sharma',
     seoDescription:
-      'Online Vedic astrology consultation in Germany for Berlin, Munich, Frankfurt, and Hamburg residents.',
+      'Private online Vedic astrology consultation in Germany for Berlin, Munich, Frankfurt, and Hamburg residents covering love, marriage, career, and Kundli.',
     h1: 'Online Vedic Astrology Consultation in Germany',
     heroEyebrow: 'ONLINE CONSULTATION FOR GERMANY',
     intro:
@@ -490,7 +490,7 @@ export const LOCATIONS: LocationPageData[] = [
     kind: 'country',
     seoTitle: 'Vedic Astrologer in UAE | Astro Naveen Sharma',
     seoDescription:
-      'Online Vedic astrology consultation in the UAE for Dubai, Abu Dhabi, Sharjah, and Al Ain residents.',
+      'Personalised online Vedic astrology consultation in the UAE for Dubai, Abu Dhabi, Sharjah, and Al Ain residents on marriage, family, and career timing.',
     h1: 'Online Vedic Astrology Consultation in the UAE',
     heroEyebrow: 'ONLINE CONSULTATION FOR THE UAE',
     intro:
@@ -856,7 +856,7 @@ export const LOCATIONS: LocationPageData[] = [
     parentCountryUrlSlug: 'astrologer-in-india',
     seoTitle: 'Vedic Astrologer in Bangalore | Astro Naveen Sharma',
     seoDescription:
-      'Online Vedic astrology consultation in Bangalore (Bengaluru) for tech professionals, couples, and families.',
+      'Online Vedic astrology consultation in Bangalore (Bengaluru) for professionals, couples, and families seeking Kundli, marriage, and career clarity.',
     h1: 'Online Vedic Astrology Consultation in Bangalore (Bengaluru)',
     heroEyebrow: 'ONLINE CONSULTATION IN BENGALURU',
     intro:
@@ -1038,7 +1038,7 @@ export const LOCATIONS: LocationPageData[] = [
     parentCountryUrlSlug: 'astrologer-in-india',
     seoTitle: 'Vedic Astrologer in Gujarat | Astro Naveen Sharma',
     seoDescription:
-      'Online Vedic astrology consultation in Gujarat for Ahmedabad, Surat, Vadodara, and Rajkot residents.',
+      'Online Vedic astrology consultation in Gujarat for Ahmedabad, Surat, Vadodara, and Rajkot families seeking Kundli matching, marriage, and business guidance.',
     h1: 'Online Vedic Astrology Consultation in Gujarat',
     heroEyebrow: 'ONLINE CONSULTATION IN GUJARAT',
     intro:
@@ -1099,7 +1099,7 @@ export const LOCATIONS: LocationPageData[] = [
     parentCountryUrlSlug: 'astrologer-in-india',
     seoTitle: 'Vedic Astrologer in Chhattisgarh | Astro Naveen Sharma',
     seoDescription:
-      'Online Vedic astrology consultation across Chhattisgarh including Raipur, Bhilai, Bilaspur, and Korba.',
+      'Private online Vedic astrology consultation across Chhattisgarh including Raipur, Bhilai, Bilaspur, and Korba for marriage, family, and career timing.',
     h1: 'Online Vedic Astrology Consultation in Chhattisgarh',
     heroEyebrow: 'ONLINE CONSULTATION IN CHHATTISGARH',
     intro:
@@ -1217,7 +1217,7 @@ export const LOCATIONS: LocationPageData[] = [
     parentCountryUrlSlug: 'astrologer-in-india',
     seoTitle: 'Vedic Astrologer in Nashik | Astro Naveen Sharma',
     seoDescription:
-      'Online Vedic astrology consultation in Nashik for marriage compatibility, career, and family guidance.',
+      'Online Vedic astrology consultation in Nashik for Kundli matching, marriage compatibility, career decisions, and family guidance in Hindi and English.',
     h1: 'Online Vedic Astrology Consultation in Nashik',
     heroEyebrow: 'ONLINE CONSULTATION IN NASHIK',
     intro:
@@ -1275,7 +1275,7 @@ export const LOCATIONS: LocationPageData[] = [
     parentCountryUrlSlug: 'astrologer-in-india',
     seoTitle: 'Vedic Astrologer in Karnataka | Astro Naveen Sharma',
     seoDescription:
-      'Online Vedic astrology consultation across Karnataka including Bangalore, Mysore, Hubli, and Mangalore.',
+      'Private online Vedic astrology consultation across Karnataka including Bangalore, Mysore, Hubli, and Mangalore for relationship and career clarity.',
     h1: 'Online Vedic Astrology Consultation in Karnataka',
     heroEyebrow: 'ONLINE CONSULTATION IN KARNATAKA',
     intro:
@@ -1333,7 +1333,7 @@ export const LOCATIONS: LocationPageData[] = [
     parentCountryUrlSlug: 'astrologer-in-india',
     seoTitle: 'Vedic Astrologer in Tamil Nadu | Astro Naveen Sharma',
     seoDescription:
-      'Online Vedic astrology consultation across Tamil Nadu including Chennai, Coimbatore, Madurai, and Trichy.',
+      'Online Vedic astrology consultation across Tamil Nadu including Chennai, Coimbatore, Madurai, and Trichy for Kundli, marriage, and career guidance.',
     h1: 'Online Vedic Astrology Consultation in Tamil Nadu',
     heroEyebrow: 'ONLINE CONSULTATION IN TAMIL NADU',
     intro:
@@ -1447,7 +1447,7 @@ export const LOCATIONS: LocationPageData[] = [
     parentCountryUrlSlug: 'astrologer-in-india',
     seoTitle: 'Vedic Astrologer in Andhra Pradesh | Astro Naveen Sharma',
     seoDescription:
-      'Online Vedic astrology consultation across Andhra Pradesh including Visakhapatnam, Vijayawada, and Guntur.',
+      'Personalised online Vedic astrology consultation across Andhra Pradesh including Visakhapatnam, Vijayawada, and Guntur for Kundli and marriage timing.',
     h1: 'Online Vedic Astrology Consultation in Andhra Pradesh',
     heroEyebrow: 'ONLINE CONSULTATION IN ANDHRA PRADESH',
     intro:
@@ -1504,7 +1504,7 @@ export const LOCATIONS: LocationPageData[] = [
     parentCountryUrlSlug: 'astrologer-in-india',
     seoTitle: 'Vedic Astrologer in Telangana | Astro Naveen Sharma',
     seoDescription:
-      'Online Vedic astrology consultation across Telangana including Hyderabad, Warangal, and Nizamabad.',
+      'Online Vedic astrology consultation across Telangana including Hyderabad, Warangal, and Nizamabad for marriage compatibility, career, and family peace.',
     h1: 'Online Vedic Astrology Consultation in Telangana',
     heroEyebrow: 'ONLINE CONSULTATION IN TELANGANA',
     intro:
@@ -1561,7 +1561,7 @@ export const LOCATIONS: LocationPageData[] = [
     parentCountryUrlSlug: 'astrologer-in-india',
     seoTitle: 'Vedic Astrologer in Uttar Pradesh | Astro Naveen Sharma',
     seoDescription:
-      'Online Vedic astrology consultation across Uttar Pradesh including Lucknow, Kanpur, Varanasi, and Agra.',
+      'Online Vedic astrology consultation across Uttar Pradesh including Lucknow, Kanpur, Varanasi, and Agra for Kundli matching, marriage, and career.',
     h1: 'Online Vedic Astrology Consultation in Uttar Pradesh',
     heroEyebrow: 'ONLINE CONSULTATION IN UTTAR PRADESH',
     intro:

@@ -36,10 +36,10 @@ export const CONTACT_SECTIONS: ContentSection[] = [
     id: 'channel-choice',
     heading: 'Email, Phone or WhatsApp: Which to Use',
     paragraphs: [
-      "Use the form on this page for a first enquiry. It keeps your details in one place, prompts you for the information that matters, and gives the coordinator a clear record. It is also the most private option, because nothing is visible to anyone else.",
+      "Use the form on this page for a first enquiry. It prompts you for useful details and prepares a formatted WhatsApp message. Review it before sending; the practice receives it only if you tap Send in WhatsApp.",
       "Use email if you need to attach something small, such as a screenshot of birth details, or if you want a written record of the conversation. Keep attachments minimal and avoid sending identity documents.",
       "Use the phone number or WhatsApp for scheduling questions. Enquiries are welcome 24/7; if nobody is available to reply immediately, leave a message and the coordinator will follow up.",
-      "WhatsApp is convenient for short scheduling messages and is often the fastest route for international clients. It is not the right channel for a detailed personal history. Long, intimate messages sent by WhatsApp are harder to protect and easier to misread. Save the detail for the session.",
+      "WhatsApp is convenient for scheduling and first enquiries, but remember that WhatsApp processes messages under its own privacy practices. Share only details you are comfortable sending there; you can keep sensitive details for the session.",
       "Whichever channel you use, be cautious of anyone claiming to represent this practice and asking for payment to a personal account, a QR code or a wallet. Payment instructions are shared only after a slot and fee are confirmed in writing.",
     ],
   },
@@ -57,8 +57,8 @@ export const CONTACT_SECTIONS: ContentSection[] = [
     id: 'privacy-of-enquiry',
     heading: 'How Your Enquiry Is Kept Private',
     paragraphs: [
-      "The form is transmitted securely and is read only by the coordinator and the astrologer. It is not published, sold, or shared with advertisers. Your email address is used to reply to you and, if you consent, to send an occasional note about the practice. You can ask to be removed at any time.",
-      "The site uses a honeypot field to filter automated spam. It does not use invasive tracking to build a profile of your personal situation. Standard server logs may record the time of your visit and the pages viewed, but not the content of your message.",
+      "The form prepares a message in your browser and opens WhatsApp. It is not sent to the practice until you tap Send in WhatsApp; WhatsApp processes it under its own privacy practices. Messages received by the practice are handled confidentially and are not published or sold.",
+      "The site does not post the content of this form to its web server or use it to build a profile of your personal situation. Standard server logs may record technical request details, such as the time of your visit and pages viewed.",
       "If you book, your birth details and the notes taken during preparation are kept for as long as needed to support follow-up questions, and then archived or deleted in line with the privacy policy. They are not used as case studies, testimonials or marketing material without explicit written consent.",
       "You may enquire under a first name or initials. You do not have to explain why. If a family member later contacts the practice asking about you, they will be told only that no information can be shared.",
     ],
@@ -91,7 +91,7 @@ export const CONTACT_SECTIONS: ContentSection[] = [
       "Online enquiries can be sent at any time. Most receive a reply within one working day. Appointment options are coordinated in Indian Standard Time and confirmed in your local time zone before payment.",
       "During major festivals, the reply may take an extra day. This is noted on the site when it applies. If your question is urgent, say so in the first line and the coordinator will prioritise scheduling, though the reading itself cannot be rushed.",
       "International clients should expect replies at odd hours relative to their own day. A message sent from Toronto on Monday evening may be answered early Tuesday India time, which is late Monday night in Toronto. This is normal and not a sign that the enquiry has been missed.",
-      "If you have not received a reply within two working days, check your spam folder first, then send a short follow-up. Email filters occasionally treat form submissions as promotional mail.",
+      "If you have not received a reply within two working days after sending your message, send a short WhatsApp follow-up or use the contact details on this page.",
     ],
   },
   {
@@ -160,12 +160,12 @@ export const CONTACT_FAQS: FaqItem[] = [
   {
     question: 'How quickly will I receive a reply to my enquiry?',
     answer:
-      'Most enquiries receive a reply within one working day. Messages sent late in the evening in your local time are usually answered the following day. Replies include the fee, available slots and what to prepare, and no payment is requested before you confirm a slot.',
+      'After you review the prepared message and tap Send in WhatsApp, the coordinator can respond with available slots and next steps. Reply times vary; no appointment is reserved until a time is confirmed.',
   },
   {
     question: 'Should I send my birth details through the contact form?',
     answer:
-      'You may include your date, time and place of birth in the message. Do not send identity documents, passports or medical reports. If you are uncomfortable sharing details in writing, mention that and the coordinator will explain what is needed for the session.',
+      'You may include your date, time and place of birth in the prepared WhatsApp message if you are comfortable sharing them there. WhatsApp has its own privacy practices. Do not send identity documents, passports or medical reports.',
   },
   {
     question: 'Can I ask a quick question without booking a consultation?',
@@ -175,7 +175,7 @@ export const CONTACT_FAQS: FaqItem[] = [
   {
     question: 'Do you answer messages on WhatsApp?',
     answer:
-      'Yes, for short scheduling messages and confirmations. Detailed personal histories should go through the form or be saved for the session, because long messages are harder to protect and easier to misinterpret out of context.',
+      'Yes. The contact form prepares a message in WhatsApp for you to review and send. WhatsApp processes sent messages under its own privacy practices, so share only details you are comfortable sending there.',
   },
   {
     question: 'What if I need to reschedule?',
@@ -185,7 +185,7 @@ export const CONTACT_FAQS: FaqItem[] = [
   {
     question: 'Is my enquiry confidential?',
     answer:
-      'Yes. The form is read only by the coordinator and the astrologer. Your details are not published, sold or shared with third parties, and family members who enquire about you will not be given any information.',
+      'Messages received by the practice are handled confidentially and are not published or sold. If you send an enquiry through WhatsApp, WhatsApp processes it under its own privacy practices. Family members who enquire about you will not be given information.',
   },
   {
     question: 'Can I request a specific date or time?',
@@ -200,11 +200,11 @@ export const CONTACT_FAQS: FaqItem[] = [
   {
     question: 'Does sending the contact form reserve an appointment?',
     answer:
-      'No. The form sends an enquiry only; it does not reserve a time or collect payment. The coordinator will share the fee and available appointment options, and the session is confirmed only after you accept a slot.',
+      'No. The form prepares a WhatsApp enquiry; it is sent only if you tap Send there. It does not reserve a time or collect payment. An appointment is confirmed only after you and the coordinator agree on a slot.',
   },
   {
     question: 'What information should I send in my first message?',
     answer:
-      'Briefly describe the topic, the city or time zone you will be in, and your preferred language. You may include birth date, time, and place if you are comfortable, but never send identity documents, payment-card details, or medical reports through the form.',
+      'Briefly describe the topic, the city or time zone you will be in, and your preferred language. You may include birth date, time, and place if you are comfortable sending them through WhatsApp. Never send identity documents, payment-card details, or medical reports.',
   },
 ];

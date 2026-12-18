@@ -1,9 +1,10 @@
 'use client';
 
 import { useState } from 'react';
-import {CircleCheckBig, LoaderCircle, Send} from 'lucide-react';
+import { Send } from 'lucide-react';
 import { SERVICES } from '@/data/services';
 import { SITE_CONFIG } from '@/data/site';
+import { createWhatsAppMessage, createWhatsAppUrl } from '@/lib/whatsapp';
 import {
   validateContactInput,
   type ContactSubmissionInput,
@@ -18,20 +19,19 @@ const INITIAL_STATE: ContactSubmissionInput = {
   service: SERVICES[0]?.slug ?? '',
   preferredTime: '',
   message: '',
+  consent: false,
   website: '',
 };
 
 export function ContactForm() {
   const [form, setForm] = useState<ContactSubmissionInput>(INITIAL_STATE);
   const [errors, setErrors] = useState<Record<string, string>>({});
-  const [submitting, setSubmitting] = useState(false);
-  const [submittedMessage, setSubmittedMessage] = useState<string | null>(null);
-  const [referenceId, setReferenceId] = useState<string | null>(null);
-  const [serverError, setServerError] = useState<string | null>(null);
+  const [whatsAppUrl, setWhatsAppUrl] = useState<string | null>(null);
+  const [formError, setFormError] = useState<string | null>(null);
 
-  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setServerError(null);
+    setFormError(null);
 
     const clientCheck = validateContactInput(form);
     if (!clientCheck.valid) {
@@ -40,70 +40,67 @@ export function ContactForm() {
     }
 
     setErrors({});
-    setSubmitting(true);
+    const selectedService = SERVICES.find(
+      (service) => service.slug === form.service,
+    );
+    const message = createWhatsAppMessage('New consultation enquiry', [
+      { label: 'Name', value: form.name },
+      { label: 'Email', value: form.email },
+      { label: 'Phone / WhatsApp', value: form.phone },
+      { label: 'Country', value: form.country },
+      { label: 'City', value: form.city },
+      {
+        label: 'Consultation topic',
+        value: selectedService?.shortTitle ?? form.service,
+      },
+      { label: 'Preferred time and time zone', value: form.preferredTime },
+      { label: 'Question', value: form.message },
+    ]);
+    const url = createWhatsAppUrl(message);
 
-    try {
-      const response = await fetch('/api/contact/', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(form),
-      });
-      const data = (await response.json()) as {
-        ok: boolean;
-        message?: string;
-        referenceId?: string;
-        errors?: Record<string, string>;
-      };
-
-      if (!response.ok || !data.ok) {
-        if (data.errors) setErrors(data.errors);
-        setServerError(
-          data.message ?? 'Please check the form fields and try again.',
-        );
-      } else {
-        setSubmittedMessage(
-          data.message ?? 'Your enquiry has been received.',
-        );
-        setReferenceId(data.referenceId ?? null);
-        setForm(INITIAL_STATE);
-      }
-    } catch {
-      setServerError('Network error while submitting. Please try again.');
-    } finally {
-      setSubmitting(false);
+    if (!url) {
+      setFormError(
+        'WhatsApp is not configured. Please contact us using the details on this page.',
+      );
+      return;
     }
+
+    window.open(url, '_blank', 'noopener,noreferrer');
+    setWhatsAppUrl(url);
   }
 
-  if (submittedMessage) {
+  if (whatsAppUrl) {
     return (
       <div
         role="status"
         className="rounded-2xl border border-teal-deep/25 bg-white p-8 text-center editorial-shadow"
       >
-        <CircleCheckBig
+        <Send
           className="mx-auto h-10 w-10 text-copper"
           aria-hidden="true"
         />
         <h2 className="mt-4 font-display text-3xl font-semibold text-teal-deep">
-          Enquiry Received
+          WhatsApp Message Ready
         </h2>
         <p className="mt-2 text-sm leading-relaxed text-slate-sage sm:text-base">
-          {submittedMessage}
+          WhatsApp should open with your enquiry prepared. Review the details
+          and tap Send in WhatsApp to submit it. This website cannot confirm
+          whether you sent the message.
         </p>
-        {referenceId && (
-          <p className="mt-3 text-xs font-semibold uppercase tracking-widest text-copper">
-            Reference: {referenceId}
-          </p>
-        )}
+        <a
+          href={whatsAppUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="primary-cta mt-6 inline-flex rounded-full px-6 py-2.5 text-sm font-semibold"
+        >
+          Open WhatsApp message
+        </a>
         <button
           type="button"
-          onClick={() => {
-            setSubmittedMessage(null);
-            setReferenceId(null);
-          }}
-          className="mt-6 rounded-full border border-border-warm bg-alabaster px-6 py-2.5 text-sm font-semibold text-teal-deep hover:border-copper"
+          onClick={() => setWhatsAppUrl(null)}
+          className="ml-3 mt-6 rounded-full border border-border-warm bg-alabaster px-6 py-2.5 text-sm font-semibold text-teal-deep hover:border-copper"
         >
-          Send Another Message
+          Edit enquiry
         </button>
       </div>
     );
@@ -129,12 +126,12 @@ export function ContactForm() {
         />
       </div>
 
-      {serverError && (
+      {formError && (
         <div
           role="alert"
           className="rounded-xl border border-copper/40 bg-copper-soft/30 px-4 py-3 text-sm text-teal-deep"
         >
-          {serverError}
+          {formError}
         </div>
       )}
 
@@ -294,6 +291,7 @@ export function ContactForm() {
         <textarea
           id="contact-message"
           rows={4}
+          maxLength={2000}
           required
           value={form.message}
           onChange={(e) => setForm({ ...form, message: e.target.value })}
@@ -305,27 +303,42 @@ export function ContactForm() {
         )}
       </div>
 
+      <label className="flex items-start gap-3 text-xs leading-relaxed text-slate-sage">
+        <input
+          type="checkbox"
+          checked={form.consent}
+          onChange={(e) => setForm({ ...form, consent: e.target.checked })}
+          aria-invalid={Boolean(errors.consent)}
+          className="mt-1 h-4 w-4 rounded border-border-warm text-copper focus:ring-copper"
+        />
+        <span>
+          I understand this opens WhatsApp with my details prefilled. The
+          message is shared only if I tap Send in WhatsApp, which handles it
+          under its own privacy practices. See our{' '}
+          <a
+            href="/privacy-policy/"
+            className="font-semibold text-teal-deep underline"
+          >
+            Privacy Policy
+          </a>
+          .
+        </span>
+      </label>
+      {errors.consent && (
+        <p className="text-xs text-copper">{errors.consent}</p>
+      )}
+
       <p className="text-xs leading-relaxed text-slate-sage">
-        Privacy Notice: Your contact details and enquiry are used solely to
-        respond to your consultation request and are kept strictly confidential.
+        Do not include information you are uncomfortable sharing through
+        WhatsApp. Your form details are not sent until you press Send there.
       </p>
 
       <button
         type="submit"
-        disabled={submitting}
         className="primary-cta inline-flex w-full items-center justify-center gap-2 rounded-full px-7 py-3.5 text-sm font-semibold sm:w-auto"
       >
-        {submitting ? (
-          <>
-            <LoaderCircle className="h-4 w-4 animate-spin" aria-hidden="true" />
-            <span>Sending Enquiry...</span>
-          </>
-        ) : (
-          <>
-            <Send className="h-4 w-4" aria-hidden="true" />
-            <span>Send Consultation Enquiry</span>
-          </>
-        )}
+        <Send className="h-4 w-4" aria-hidden="true" />
+        <span>Continue to WhatsApp</span>
       </button>
     </form>
   );

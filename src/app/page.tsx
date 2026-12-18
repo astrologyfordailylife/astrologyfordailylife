@@ -1,10 +1,8 @@
 ﻿import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, BookOpen, Calendar, CircleCheckBig, Clock, Compass, Globe2, Heart, Lock, MapPin, MessageSquare, Phone, ShieldCheck, Sparkles, Star, UserCheck } from 'lucide-react';
-import { FaqAccordion } from '@/components/ui/FaqAccordion';
 import { ServiceIcon } from '@/components/ui/ServiceIcon';
 import { JsonLd } from '@/components/seo/JsonLd';
-import { HOMEPAGE_AEO_ANSWERS, HOMEPAGE_FAQS } from '@/data/faqs';
 import { HOME_GUIDE_SECTIONS } from '@/data/home-content';
 import { getCountryLocations, getIndiaLocations } from '@/data/locations';
 import { getServiceArtwork, SERVICES, getServiceBySlug } from '@/data/services';
@@ -13,11 +11,19 @@ import { VERIFIED_TESTIMONIALS } from '@/data/testimonials';
 import { buildPageMetadata } from '@/lib/metadata';
 import { blogUrl, locationUrl, serviceUrl } from '@/lib/urls';
 import { formatDate } from '@/lib/utils';
+import {
+  createHomeWebPageSchema,
+  createOrganizationSchema,
+  createPersonSchema,
+  createWebSiteSchema,
+} from '@/lib/schema';
+
+const HOME_PAGE_DESCRIPTION =
+  'Astrology guidance for love, marriage, family and career from Astro Naveen Sharma. Private online Vedic astrology consultations across India and worldwide.';
 
 export const metadata = buildPageMetadata({
   title: SITE_CONFIG.fullTitle,
-  description:
-    'Astrology guidance for love, marriage, family and career from Astro Naveen Sharma. Private online Vedic astrology consultations across India and worldwide.',
+  description: HOME_PAGE_DESCRIPTION,
   path: '/',
   keywords: [
     'astrology for daily life',
@@ -289,9 +295,9 @@ const HERO_SECTION = (
           </div>
         </div>
       </div>
-      </div>
-    </section>
-  );
+    </div>
+  </section>
+);
 
 // Trust Strip
 const TRUST_STRIP_SECTION = (
@@ -518,7 +524,7 @@ const SECTION2B = (
                   sizes={isFeaturedCard
                     ? '(max-width: 1023px) 100vw, 50vw'
                     : '(max-width: 767px) 100vw, (max-width: 1023px) 50vw, 25vw'}
-                className='object-cover transition-transform duration-700 group-hover:scale-105'
+                  className='object-cover transition-transform duration-700 group-hover:scale-105'
                 />
                 <div
                   aria-hidden='true'
@@ -567,15 +573,15 @@ const SECTION2B = (
                       />
                     </Link>
                   </div>
-                  </div>
-                </article>
-              );
-            })}
-          </div>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </div>
-    </section>
-  );
+    </div>
+  </section>
+);
 
 // Section 4: Why Choose
 const SECTION4 = (
@@ -769,7 +775,7 @@ const SECTION6B = (
           <article
             key={section.id}
             id={section.id}
-            className='mx-auto w-full max-w-3L scroll-mt-28 text-center lg:text-left'
+            className='mx-auto w-full max-w-3xl scroll-mt-28 text-center lg:text-left'
           >
             <h3 className='font-display text-2xl font-semibold leading-snug text-teal-deep sm:text-[1.7rem]'>
               {section.heading}
@@ -793,6 +799,14 @@ const SECTION6B = (
 export default function HomePage() {
   return (
     <>
+      <JsonLd
+        data={[
+          createWebSiteSchema(),
+          createOrganizationSchema(),
+          createPersonSchema(),
+          createHomeWebPageSchema(HOME_PAGE_DESCRIPTION),
+        ]}
+      />
       {HERO_SECTION}
       {TRUST_STRIP_SECTION}
       {SECTION2}

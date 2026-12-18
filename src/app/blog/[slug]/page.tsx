@@ -84,7 +84,7 @@ export default async function BlogDetailPage({
         data={[
           createBlogPostingSchema({
             title: post.title,
-            description: post.seoDescription,
+            description: post.excerpt,
             path,
             publishedAt: post.publishedAt,
             updatedAt: post.updatedAt,
@@ -92,14 +92,13 @@ export default async function BlogDetailPage({
             image: post.coverImage,
             imageAlt: post.coverAlt,
             section: post.category,
-            keywords: [post.category, post.title, 'Vedic astrology', 'Kundli', 'Astro Naveen Sharma', 'Jyotish Shastra'],
           }),
           createBreadcrumbSchema([
             { name: 'Home', path: '/' },
             { name: 'Blog', path: '/blog/' },
             { name: post.title, path },
           ]),
-          createFaqSchema(post.faqs),
+          createFaqSchema(post.faqs, path),
         ]}
       />
 
@@ -119,6 +118,9 @@ export default async function BlogDetailPage({
           <h1 className="mt-3 font-display text-3xl font-semibold leading-tight text-teal-deep sm:text-5xl">
             {post.title}
           </h1>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-slate-sage sm:text-lg">
+            {post.excerpt}
+          </p>
 
           <div className="mt-5 flex flex-wrap items-center gap-4 text-xs text-slate-sage sm:text-sm">
             <span className="inline-flex items-center gap-1.5">
@@ -131,6 +133,14 @@ export default async function BlogDetailPage({
                 {formatDate(post.publishedAt)}
               </time>
             </span>
+            {post.updatedAt && post.updatedAt !== post.publishedAt && (
+              <span className="inline-flex items-center gap-1.5">
+                <span>Updated</span>
+                <time dateTime={post.updatedAt}>
+                  {formatDate(post.updatedAt)}
+                </time>
+              </span>
+            )}
             <span className="inline-flex items-center gap-1.5">
               <Clock className="h-4 w-4 text-copper" aria-hidden="true" />
               <span>{post.readingTime}</span>
@@ -149,7 +159,7 @@ export default async function BlogDetailPage({
           </div>
 
           {/* Table of Contents */}
-          {post.sections.length > 1 && (
+          {allSections.length > 1 && (
             <nav
               aria-label="Table of contents"
               className="mt-8 rounded-2xl border border-border-warm bg-white p-6"

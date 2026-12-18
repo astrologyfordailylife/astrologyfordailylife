@@ -5,7 +5,7 @@ export const PRIVACY_SECTIONS: ContentSection[] = [
     id: 'what-we-collect',
     heading: 'What Information We Collect',
     paragraphs: [
-      "We collect only what is needed to answer your enquiry and prepare a consultation. That usually means your name, an email address, a phone or WhatsApp number, your country or city and time zone, the consultation area you selected, the question you described, and, if you choose to provide them, your birth date, time and place.",
+      "Contact and booking form details stay in your browser while you complete the form. Submitting the form opens a prefilled WhatsApp message; the details are sent to the practice only if you choose Send in WhatsApp. The message may include your name, email, phone number, country or city, time zone, selected consultation area, question, and any birth details you choose to provide.",
       "We do not ask for identity documents, passports, bank statements, medical records or court papers. If you send them anyway, they are not needed for the reading and will be deleted rather than stored. The minimum information needed to read a chart is a birth date, a birth time and a birth place.",
       "Our web server records standard technical data such as the time of a request, the pages viewed and the browser type. This is used for security and for understanding which pages are useful. It is not linked to the content of your message, and it is not used to build a personal profile of your situation.",
       "Payment details are handled by the payment provider you use, not by this website. We do not store card numbers, bank credentials or wallet identifiers.",
@@ -17,7 +17,7 @@ export const PRIVACY_SECTIONS: ContentSection[] = [
     paragraphs: [
       "Your details are used to reply to your enquiry, to propose available slots in your own time zone, to confirm an appointment, to prepare the chart before the session, and to answer a follow-up question afterwards.",
       "If you provide an email address, it may be used to send a booking confirmation, a reminder the day before the session and, only where you have agreed, an occasional note about new articles or services. Every such email includes a way to unsubscribe, and unsubscribing does not affect any appointment you have booked.",
-      "Your information is never sold, rented or traded. It is not shared with advertisers, data brokers or social media platforms. It is shared with a third party only where that is required to deliver the service you requested, such as a payment provider processing a transaction, or where the law compels disclosure.",
+      "We do not sell, rent or trade your information, or share it with advertisers or data brokers. If you choose to send a form message through WhatsApp, WhatsApp and its provider process that message under their own privacy practices. The website does not send it automatically, and the practice receives it only after you tap Send. Other disclosures are limited to what is needed to deliver a service you request or what the law requires.",
       "Notes taken during preparation and during the session are kept solely to support follow-up questions. They are not used as case studies, testimonials or marketing material without explicit written permission from you.",
     ],
   },
@@ -38,7 +38,7 @@ export const PRIVACY_SECTIONS: ContentSection[] = [
     paragraphs: [
       "The site uses only the cookies needed for it to function, such as remembering form state during a single visit. We do not use advertising cookies, cross-site tracking pixels or profile-building scripts.",
       "If analytics are used, they measure aggregate page views and referrers rather than individual behaviour. Analytics data does not include the content of your enquiry, and it is not combined with your contact details.",
-      "Embedded content, such as fonts, is served from this domain where possible, so that visiting a page does not disclose your request to a third-party service. Where an external link takes you to another site, that site has its own privacy practices, which we do not control.",
+      "Embedded content, such as fonts, is served from this domain where possible. Opening a WhatsApp link takes you to a third-party service; if you send a message there, WhatsApp handles it under its own privacy practices, which we do not control.",
       "You can block cookies in your browser settings. Blocking them may affect how forms behave, but it will not prevent you from contacting us by email or phone.",
     ],
   },
@@ -46,7 +46,7 @@ export const PRIVACY_SECTIONS: ContentSection[] = [
     id: 'retention',
     heading: 'How Long Information Is Kept',
     paragraphs: [
-      "Enquiries that do not become appointments are kept for up to twelve months so that a returning client does not have to repeat themselves, then deleted.",
+      "Enquiries received by the practice that do not become appointments are kept for up to twelve months so that a returning client does not have to repeat themselves, then deleted. Copies in WhatsApp may also be subject to WhatsApp's own retention and privacy practices.",
       "Consultation records are kept for as long as is useful for follow-up questions, typically up to two years from the last session, and then deleted or archived in an anonymised form. Birth details alone, without a name or contact address, are retained only if you have agreed to be contacted about a future session.",
       "Email correspondence is kept in the mailbox for up to three years for continuity, then deleted. Technical server logs are rotated on a shorter cycle, usually within ninety days.",
       "You can ask for earlier deletion at any time. See the section on your rights below.",
@@ -66,7 +66,7 @@ export const PRIVACY_SECTIONS: ContentSection[] = [
     id: 'security',
     heading: 'Security and Storage',
     paragraphs: [
-      "Enquiry forms are transmitted over an encrypted connection. Access to enquiry records is limited to the astrologer and the coordinator. Passwords and access credentials are not shared.",
+      "Form details are not posted to our web server. The form prepares a WhatsApp message in your browser, and no message is sent until you tap Send in WhatsApp. If you do, WhatsApp processes the message under its own security and privacy practices. Access to enquiry records received by the practice is limited to the astrologer and coordinator.",
       "No system is perfectly secure. We take reasonable technical and organisational measures to protect information, including limiting access, keeping software updated, and deleting records that are no longer needed. If a breach occurs that affects your information, you will be informed without undue delay.",
       "We do not store payment card details on this site. Payments are processed by a third-party provider whose own security controls apply.",
       "Because consultations involve personal matters, treat any email or message account you use as part of your own security. Where possible, use an account with two-factor authentication, and avoid sharing sensitive details in a shared or public device.",
@@ -316,7 +316,7 @@ export const TERMS_SECTIONS: ContentSection[] = [
     id: 'communications',
     heading: 'Communications and Marketing',
     paragraphs: [
-      "By submitting an enquiry, you agree to receive a reply by email or WhatsApp to the address or number you provided. Appointment confirmations and reminders are sent as part of the service and cannot be disabled while a booking is active.",
+      "If you choose to send an enquiry through WhatsApp, you ask the practice to reply about that enquiry using the contact details you provided. Appointment confirmations and reminders are sent as part of an active booking through an agreed contact channel.",
       "Marketing emails are sent only with your consent and can be stopped at any time using the unsubscribe link or by writing to the contact address. Unsubscribing does not affect an existing appointment.",
       "The practice does not send unsolicited bulk messages and does not purchase contact lists.",
     ],

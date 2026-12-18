@@ -605,7 +605,7 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Money & Financial Concerns',
     category: 'Career & Global',
     icon: 'Scale',
-    seoTitle: 'Money & Financial Concerns Astrology Guidance | Astro Naveen Sharma',
+    seoTitle: 'Money & Financial Astrology Guidance | Astro Naveen Sharma',
     seoDescription:
       'Reflective Vedic guidance for money concerns and financial decision timing, with no investment advice or guaranteed outcomes.',
     shortSummary:
@@ -709,7 +709,7 @@ export const SERVICES: ServiceItem[] = [
     icon: 'Briefcase',
     seoTitle: 'Job & Business Astrology Guidance | Astro Naveen Sharma',
     seoDescription:
-      'Online Vedic astrology consultation for career crossroads, workplace stability, and business timing clarity.',
+      'Personalised online Vedic astrology consultation for job changes, career crossroads, workplace stability, and business timing using your Dashamsha and Dasha.',
     shortSummary:
       'Strategic Vedic chart insight for career transitions, workplace stability, and entrepreneurial timing.',
     overview:

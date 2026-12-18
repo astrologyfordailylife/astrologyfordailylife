@@ -12,6 +12,7 @@ import {
   createHowToConsultationSchema,
   createWebPageSchema,
 } from '@/lib/schema';
+import { buildCanonicalUrl } from '@/lib/urls';
 
 export const metadata = buildPageMetadata({
   title: 'Book an Online Astrology Consultation',
@@ -48,14 +49,14 @@ export default async function BookConsultationPage({
             path: '/book-consultation/',
             image: '/images/vedic-astrologer-online-consultation.webp',
             about: 'Online Vedic Astrology Appointment Booking',
-            speakableSelectors: ['h1', 'h2'],
+            mainEntity: { '@id': `${buildCanonicalUrl('/book-consultation/')}#booking-process` },
           }),
           createHowToConsultationSchema(),
           createBreadcrumbSchema([
             { name: 'Home', path: '/' },
             { name: 'Book Consultation', path: '/book-consultation/' },
           ]),
-          createFaqSchema(BOOKING_FAQS),
+          createFaqSchema(BOOKING_FAQS, '/book-consultation/'),
         ]}
       />
 
@@ -103,8 +104,9 @@ export default async function BookConsultationPage({
             <div className="flex items-start gap-3 rounded-2xl border border-border-warm bg-white p-5">
               <Lock className="mt-0.5 h-5 w-5 shrink-0 text-copper" />
               <p className="text-xs leading-relaxed text-slate-sage">
-                All birth details and personal questions are kept strictly
-                confidential and never shared with third parties.
+                If you choose to send your enquiry, WhatsApp processes the
+                message under its own privacy practices. We keep the details
+                you share with the practice confidential.
               </p>
             </div>
             <div className="flex items-start gap-3 rounded-2xl border border-border-warm bg-white p-5">

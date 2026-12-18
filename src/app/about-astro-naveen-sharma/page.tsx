@@ -56,7 +56,6 @@ export default function AboutPage() {
             mainEntity: {
               '@id': `${buildCanonicalUrl('/about-astro-naveen-sharma/')}#person`,
             },
-            speakableSelectors: ['h1', 'h2'],
           }),
           createPersonSchema(),
           createBreadcrumbSchema([
@@ -66,7 +65,7 @@ export default function AboutPage() {
               path: '/about-astro-naveen-sharma/',
             },
           ]),
-          createFaqSchema(ABOUT_FAQS),
+          createFaqSchema(ABOUT_FAQS, '/about-astro-naveen-sharma/'),
         ]}
       />
 

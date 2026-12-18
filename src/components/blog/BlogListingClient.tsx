@@ -7,15 +7,11 @@ import { ArrowRight, Search } from 'lucide-react';
 import type { BlogCategory, BlogPost } from '@/types/blog';
 import { blogUrl } from '@/lib/urls';
 import { formatDate } from '@/lib/utils';
+import { BLOG_POSTS_PER_PAGE, getBlogListingPosts } from '@/lib/blog-listing';
 
 interface BlogListingClientProps {
   posts: BlogPost[];
 }
-
-const POSTS_PER_PAGE = 6;
-
-const listingPosts = (posts: BlogPost[]) =>
-  posts.filter((post) => !post.featured);
 
 export function BlogListingClient({ posts }: BlogListingClientProps) {
   const [selectedCategory, setSelectedCategory] = useState<'All' | BlogCategory>(
@@ -50,14 +46,14 @@ export function BlogListingClient({ posts }: BlogListingClientProps) {
 
   const categories = useMemo(() => {
     const unique = Array.from(
-      new Set(listingPosts(posts).map((post) => post.category)),
+      new Set(getBlogListingPosts(posts).map((post) => post.category)),
     );
     return ['All', ...unique] as const;
   }, [posts]);
 
   const filteredPosts = useMemo(() => {
     const q = query.trim().toLowerCase();
-    return listingPosts(posts).filter((post) => {
+    return getBlogListingPosts(posts).filter((post) => {
       const matchesCat =
         selectedCategory === 'All' || post.category === selectedCategory;
       const matchesQuery =
@@ -69,11 +65,11 @@ export function BlogListingClient({ posts }: BlogListingClientProps) {
     });
   }, [posts, selectedCategory, query]);
 
-  const totalPages = Math.max(1, Math.ceil(filteredPosts.length / POSTS_PER_PAGE));
+  const totalPages = Math.max(1, Math.ceil(filteredPosts.length / BLOG_POSTS_PER_PAGE));
   const safePage = Math.min(page, totalPages);
   const paginated = filteredPosts.slice(
-    (safePage - 1) * POSTS_PER_PAGE,
-    safePage * POSTS_PER_PAGE,
+    (safePage - 1) * BLOG_POSTS_PER_PAGE,
+    safePage * BLOG_POSTS_PER_PAGE,
   );
 
   return (

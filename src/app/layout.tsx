@@ -3,13 +3,7 @@ import '@/styles/globals.css';
 import { SiteHeader } from '@/components/header/SiteHeader';
 import { SiteFooter } from '@/components/footer/SiteFooter';
 import { WhatsAppButton } from '@/components/ui/WhatsAppButton';
-import { JsonLd } from '@/components/seo/JsonLd';
 import { SITE_CONFIG } from '@/data/site';
-import {
-  createOrganizationSchema,
-  createPersonSchema,
-  createWebSiteSchema,
-} from '@/lib/schema';
 import { buildCanonicalUrl } from '@/lib/urls';
 
 export const metadata: Metadata = {
@@ -30,23 +24,18 @@ export const metadata: Metadata = {
     google: 'wamSaNPgIsScM93bFGmGuwGqAJYf60xkbK99Z2u9cx0',
   },
   keywords: [
-    'astrology for daily life',
-    'astrology guidance',
+    'Astrology For Daily Life',
     'Astro Naveen Sharma',
-    'astrologer near me',
+    'Vedic astrology consultation',
     'online astrologer in India',
     'NRI astrology consultation',
-    'best astrologer in India',
-    'online astrologer consultation',
-    'love problem solution',
-    'marriage problem solution',
-    'husband wife problem solution',
-    'online astrology consultation',
-    'Vedic astrologer',
     'Kundli reading',
     'Kundli matching',
     'Janam Kundli',
-    'Vedic astrology consultation',
+    'love and marriage astrology guidance',
+    'husband wife problem guidance',
+    'career and family astrology',
+    'Jyotish Shastra',
   ],
   formatDetection: {
     telephone: true,
@@ -123,13 +112,6 @@ export default function RootLayout({
         >
           Skip to main content
         </a>
-        <JsonLd
-          data={[
-            createWebSiteSchema(),
-            createOrganizationSchema(),
-            createPersonSchema(),
-          ]}
-        />
         <SiteHeader />
         <main id="main-content" className="flex-1">
           {children}

@@ -9,13 +9,14 @@ import { JsonLd } from '@/components/seo/JsonLd';
 import { BLOG_HUB_FAQS, BLOG_HUB_SECTIONS } from '@/data/blog-hub-content';
 import { BLOG_POSTS } from '@/data/blog';
 import { buildPageMetadata } from '@/lib/metadata';
+import { BLOG_POSTS_PER_PAGE, getBlogListingPosts } from '@/lib/blog-listing';
 import {
   createBlogItemListSchema,
   createBreadcrumbSchema,
   createFaqSchema,
   createWebPageSchema,
 } from '@/lib/schema';
-import { blogUrl } from '@/lib/urls';
+import { blogUrl, buildCanonicalUrl } from '@/lib/urls';
 import { formatDate } from '@/lib/utils';
 
 export const metadata = buildPageMetadata({
@@ -39,6 +40,12 @@ export const metadata = buildPageMetadata({
 
 export default function BlogPage() {
   const featured = BLOG_POSTS.find((p) => p.featured) ?? BLOG_POSTS[0];
+  const visiblePosts = [
+    ...(featured ? [featured] : []),
+    ...getBlogListingPosts(BLOG_POSTS)
+      .filter((post) => post.slug !== featured?.slug)
+      .slice(0, BLOG_POSTS_PER_PAGE),
+  ];
 
   return (
     <>
@@ -52,14 +59,14 @@ export default function BlogPage() {
             path: '/blog/',
             image: '/blogs-images/Vedic Astrology Relationship Harmony.webp',
             about: 'Vedic Astrology Articles & Kundli Guides',
-            speakableSelectors: ['h1', 'h2'],
+            mainEntity: { '@id': `${buildCanonicalUrl('/blog/')}#blog-list` },
           }),
-          createBlogItemListSchema(BLOG_POSTS),
+          createBlogItemListSchema(visiblePosts),
           createBreadcrumbSchema([
             { name: 'Home', path: '/' },
             { name: 'Blog', path: '/blog/' },
           ]),
-          createFaqSchema(BLOG_HUB_FAQS),
+          createFaqSchema(BLOG_HUB_FAQS, '/blog/'),
         ]}
       />
 

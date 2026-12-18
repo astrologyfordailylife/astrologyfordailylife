@@ -53,7 +53,7 @@ export const SERVICES_HUB_SECTIONS: ContentSection[] = [
     id: 'what-happens-in-a-session',
     heading: 'What Happens in a Service Consultation',
     paragraphs: [
-      "Every service follows the same structure. You submit an enquiry with your birth details and a description of the situation. The coordinator confirms the fee and a slot in your time zone. The astrologer studies the chart before the call, so the session begins with understanding rather than calculation.",
+      "Every service follows the same structure. You can prepare an enquiry with your birth details and a description of the situation; the booking form opens WhatsApp and the practice receives the message only if you tap Send there. The coordinator can then discuss the fee and a slot in your time zone. The astrologer studies the chart before the call, so the session begins with understanding rather than calculation.",
       "During the call you describe the matter in your own words. The astrologer then explains what the chart shows, which houses and periods are involved, and where the reading is clear and where it is not. You are encouraged to ask questions and to correct anything that does not match your experience.",
       "The last part of the session is practical. You leave with a timeline, a small number of suggestions, and a clear sense of what is within your control. No service includes a guarantee, a promise to influence another person, or a recommendation to buy objects or rituals.",
       "If the enquiry suggests that a different service would serve you better, you will be told before you pay. It is better to lose a booking than to read the wrong chart for the right fee.",

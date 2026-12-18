@@ -15,7 +15,7 @@ import {
   createServiceItemListSchema,
   createWebPageSchema,
 } from '@/lib/schema';
-import { serviceUrl } from '@/lib/urls';
+import { buildCanonicalUrl, serviceUrl } from '@/lib/urls';
 
 export const metadata = buildPageMetadata({
   title: 'Astrology Services – Love, Marriage & Family Solutions',
@@ -61,14 +61,14 @@ export default function ServicesOverviewPage() {
             path: '/services/',
             image: '/images/vedic-kundli-compatibility-guidance.webp',
             about: 'Vedic Astrology Consultation Services',
-            speakableSelectors: ['h1', 'h2'],
+            mainEntity: { '@id': `${buildCanonicalUrl('/services/')}#service-list` },
           }),
           createServiceItemListSchema(SERVICES),
           createBreadcrumbSchema([
             { name: 'Home', path: '/' },
             { name: 'Services', path: '/services/' },
           ]),
-          createFaqSchema(SERVICES_HUB_FAQS),
+          createFaqSchema(SERVICES_HUB_FAQS, '/services/'),
         ]}
       />
 

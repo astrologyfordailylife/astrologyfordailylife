@@ -8,10 +8,10 @@ export const BOOKING_SECTIONS: ContentSection[] = [
     paragraphs: [
       "The form is deliberately short, but each step has a purpose. Understanding why the information is asked for makes the process less tedious and reduces the chance of a booking error.",
       "Step one is the service. Choosing an area such as love, marriage, family, career or overseas settlement tells the astrologer which houses and periods to prepare. If you are unsure, choose the closest option and describe the situation in the notes. The service can be adjusted before the session.",
-      "Step two is your birth details. Date, time and place of birth are the foundation of the chart. The time matters because it fixes the ascendant and the house structure. The place matters because it converts local clock time into the sidereal positions used in Vedic astrology.",
-      "Step three is your location and time zone. This is not marketing information. It determines which slot can be offered and helps the astrologer understand the family and cultural context of the question.",
-      "Step four is your preferred date or window. Consultation enquiries are accepted 24/7. Share a date and time that works for you, and the coordinator will confirm current availability before booking.",
-      "Step five is your question and contact details. Two or three sentences are enough. The form does not ask for documents, and payment is not collected here.",
+      "Step two asks for your name and contact details so the coordinator can identify your enquiry and reply after you send the prepared WhatsApp message.",
+      "Step three asks for your country and time zone. This determines which appointment windows may work for you and helps avoid confusion when discussing a time.",
+      "Step four is your preferred date and time window, with an optional note for birth details or your question. Share only information you are comfortable sending through WhatsApp, which has its own privacy practices.",
+      "Step five lets you review the enquiry and acknowledge the handoff. Submitting opens WhatsApp with a prepared message; it is sent only if you tap Send there. The form does not ask for documents, and payment is not collected here.",
     ],
   },
   {
@@ -110,17 +110,17 @@ export const BOOKING_FAQS: FaqItem[] = [
   {
     question: 'Is payment required to submit the booking form?',
     answer:
-      'No. The form registers your enquiry only. The coordinator replies with the fee and available slots, and payment is made after you confirm a time. No card details are collected on this site.',
+      'No. The form prepares a WhatsApp enquiry, which is sent only if you tap Send in WhatsApp. The coordinator can then discuss fees and available slots. No card details are collected on this site.',
   },
   {
     question: 'How soon can I get an appointment?',
     answer:
-      'You can submit an enquiry at any time. The coordinator will reply with current appointment options and confirm the selected time in your local time zone before booking.',
+      'You can prepare an enquiry at any time. After you send it in WhatsApp, the coordinator can reply with current appointment options. The selected time is confirmed in your local time zone before booking.',
   },
   {
     question: 'What if I do not know my birth time?',
     answer:
-      'Say so in the notes. The reading can often proceed using the date and place with the ascendant treated as uncertain, or a birth-time rectification discussion can be arranged first. Never invent a time to complete the form.',
+      'Say so in the optional notes if you choose to send them through WhatsApp. The reading can often proceed using the date and place with the ascendant treated as uncertain, or a birth-time rectification discussion can be arranged first. Never invent a time.',
   },
   {
     question: 'Can I book for someone else, such as my spouse or child?',

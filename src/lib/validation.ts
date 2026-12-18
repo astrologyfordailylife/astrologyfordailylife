@@ -7,6 +7,7 @@ export interface ContactSubmissionInput {
   service: string;
   preferredTime: string;
   message: string;
+  consent: boolean;
   website?: string; // honeypot
 }
 
@@ -30,11 +31,6 @@ export interface ValidationResult {
 }
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-export function sanitizeText(value: unknown, maxLength = 1000): string {
-  if (typeof value !== 'string') return '';
-  return value.trim().slice(0, maxLength);
-}
 
 export function validateContactInput(
   input: ContactSubmissionInput,
@@ -64,6 +60,12 @@ export function validateContactInput(
   if (input.message.trim().length < 10) {
     errors.message =
       'Please share a brief overview of your concern (at least 10 characters).';
+  } else if (input.message.length > 2000) {
+    errors.message = 'Please keep your message under 2,000 characters.';
+  }
+  if (!input.consent) {
+    errors.consent =
+      'Please acknowledge the WhatsApp handoff and privacy terms.';
   }
 
   return {
@@ -108,7 +110,10 @@ export function validateBookingInput(
   }
   if (!input.consent) {
     errors.consent =
-      'Please acknowledge the privacy and consultation enquiry terms.';
+      'Please acknowledge the WhatsApp handoff and consultation enquiry terms.';
+  }
+  if (input.notes.length > 2000) {
+    errors.notes = 'Please keep your notes under 2,000 characters.';
   }
 
   return {

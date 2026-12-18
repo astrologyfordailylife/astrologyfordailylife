@@ -16,7 +16,7 @@ import {
   createServiceSchema,
   createWebPageSchema,
 } from '@/lib/schema';
-import { serviceUrl } from '@/lib/urls';
+import { buildCanonicalUrl, serviceUrl } from '@/lib/urls';
 
 export const dynamicParams = false;
 
@@ -63,11 +63,11 @@ export default async function ServiceDetailPage({ params }: { params: Promise<{ 
           path,
           image: artwork.src,
           about: service.title,
-          speakableSelectors: ['#hero-heading', 'h2'],
+          mainEntity: { '@id': `${buildCanonicalUrl(path)}#service` },
         }),
         createServiceSchema({ name: service.title, description: service.seoDescription, path, image: artwork.src }),
         createBreadcrumbSchema([{ name: 'Home', path: '/' }, { name: 'Services', path: '/services/' }, { name: service.shortTitle, path }]),
-        createFaqSchema(content.faqs),
+        createFaqSchema(content.faqs, path),
       ]} />
 
       <section className="hero-mesh-bg relative overflow-hidden border-b border-border-warm py-12 lg:py-18">

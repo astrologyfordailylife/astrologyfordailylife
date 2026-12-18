@@ -1,6 +1,6 @@
 # Astrology For Daily Life — Vedic Astrology, Love & Marriage Guidance
 
-Production-ready Next.js (App Router, TypeScript strict mode, Tailwind CSS v4) website for **Astrology For Daily Life**, the online consultation practice of Vedic astrologer **Astro Naveen Sharma**.
+Next.js (App Router, TypeScript strict mode, Tailwind CSS v4) website for **Astrology For Daily Life**, the online consultation practice of Vedic astrologer **Astro Naveen Sharma**.
 
 - **Brand:** Astrology For Daily Life
 - **Consulting astrologer:** Astro Naveen Sharma
@@ -20,14 +20,14 @@ Production-ready Next.js (App Router, TypeScript strict mode, Tailwind CSS v4) w
 
 ## Routes Included
 
-- `/` — Homepage: hero with the brand H1, trust strip, Love & Marriage Problem Solutions spotlight, 11 services, differentiators, 3-step process, international reach, brand story, ethical review policy, AEO answers, FAQs, latest articles and final CTA
+- `/` — Homepage: hero, trust content, service spotlight, consultation process, international reach, articles and contact calls to action
 - `/about-astro-naveen-sharma/` — Astrologer profile & consultation philosophy
-- `/services/` & `/services/[slug]/` — 11 dedicated SEO service landing pages
+- `/services/` & `/services/[slug]/` — 13 dedicated service landing pages
 - `/locations/` — International & India consultation hub
-- `/astrologer-in-[location]/` — 6 country pages (`india`, `canada`, `australia`, `uk`, `usa`, `new-zealand`) and 10 India city/state pages
-- `/blog/` & `/blog/[slug]/` — Filterable article listing + full article pages with Table of Contents
-- `/contact/` — Contact page with client + server validation (`/api/contact/`)
-- `/book-consultation/` — 5-step appointment enquiry workflow (`/api/booking/`)
+- `/astrologer-in-[location]/` — 27 published consultation-area pages
+- `/blog/` & `/blog/[slug]/` — Filterable article listing + 10 article pages with Table of Contents
+- `/contact/` — Contact form with client-side validation and a WhatsApp message handoff
+- `/book-consultation/` — 5-step appointment enquiry workflow with a WhatsApp message handoff
 - `/privacy-policy/`, `/terms-and-conditions/`, `/disclaimer/`, custom `not-found.tsx`
 - `/icon.svg`, `/manifest.webmanifest`, `/sitemap.xml`, `/robots.txt` — generated automatically
 
@@ -45,7 +45,7 @@ Production-ready Next.js (App Router, TypeScript strict mode, Tailwind CSS v4) w
    npm install
    ```
 
-2. **Configure environment variables**:
+2. **Use Node.js 20.9 or newer and configure environment variables**:
    Copy `.env.example` to `.env.local` and populate verified business contact details:
    ```bash
    cp .env.example .env.local
@@ -65,7 +65,20 @@ Production-ready Next.js (App Router, TypeScript strict mode, Tailwind CSS v4) w
 
 ## Deployment
 
-Deploy to Vercel, Netlify, or any Node.js host supporting Next.js 16 App Router. Set `NEXT_PUBLIC_SITE_URL=https://www.astrologyfordailylife.com` and the verified `NEXT_PUBLIC_*` contact variables in the hosting dashboard before building so canonicals, Open Graph URLs and structured data resolve correctly.
+Next.js 16 requires Node.js 20.9 or newer. Vercel supports Next.js directly; other platforms must provide a compatible Next.js server/runtime (this app uses a server route and is not a static export).
+
+Before building, configure `NEXT_PUBLIC_SITE_URL` to the canonical production origin and set only verified contact/social values in the hosting dashboard. Set `NEXT_PUBLIC_WHATSAPP_NUMBER` to the business number in international format using digits only. These public variables are embedded at build time, so update them before triggering a deployment. Never commit `.env.local` or provider credentials.
+
+Run the deployment checks and production build:
+```bash
+npm ci
+npm run lint
+npm run typecheck
+npm run build
+npm start
+```
+
+**Enquiry delivery:** Contact and booking forms prepare a formatted message and open WhatsApp. The visitor must review it and tap Send; the website does not send or confirm delivery automatically. Verify the configured WhatsApp number before deployment.
 
 ## Content Integrity Policy
 
